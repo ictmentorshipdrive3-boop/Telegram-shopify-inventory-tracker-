@@ -3487,7 +3487,7 @@
     "variant_title": "Default Title",
     "sku": "898",
     "price": 2499.0,
-    "stock": 50,
+    "stock": 49,
     "url": "https://www.daivik.in/products/3-line-multicolour-mala-with-earrings?variant=gid://shopify/ProductVariant/44212089585886",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_8b415e5f-a762-4a7e-b286-dcb2b1ac28ec.heic?v=1685632032"
   },
@@ -14053,7 +14053,7 @@
     "variant_title": "8 Inches String - Half Moolam",
     "sku": "3502",
     "price": 1299.0,
-    "stock": 21,
+    "stock": 20,
     "url": "https://www.daivik.in/products/elegant-bloomed-jasmine-flower-artificial-gajra-16-inches?variant=gid://shopify/ProductVariant/47542601154782",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0354.heic?v=1758199815"
   },
@@ -14989,7 +14989,7 @@
     "variant_title": "Default Title",
     "sku": "3515",
     "price": 499.0,
-    "stock": 32,
+    "stock": 31,
     "url": "https://www.daivik.in/products/real-look-alike-foam-handmade-malli-pink-shade-hair-clip-price-for-1-pc?variant=gid://shopify/ProductVariant/47686676512990",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_7501_68903b02-9aa1-4c16-9cd1-fd3f688f16c4.heic?v=1763301518"
   },
@@ -15718,7 +15718,7 @@
     "variant_title": "Default Title",
     "sku": "1780",
     "price": 399.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.daivik.in/products/peacock-saree-pin?variant=gid://shopify/ProductVariant/47821117423838",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/70474FE3-7456-4708-887E-FC1CC0F03E2D.jpg?v=1768225021"
   },
@@ -22957,6 +22957,15 @@
     "stock": 10,
     "url": "https://www.daivik.in/products/antique-kemp-kids-adult-jhumkas-in-2-colours?variant=gid://shopify/ProductVariant/49516801753310",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-DD1DCFD7-2634-4429-A7DE-67DA04B73984-L0-001.jpg?v=1795865989"
+  },
+  "gid://shopify/ProductVariant/49518887633118": {
+    "product_title": "AD Floral Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "703",
+    "price": 599.0,
+    "stock": 56,
+    "url": "https://www.daivik.in/products/ad-floral-necklace-with-earrings?variant=gid://shopify/ProductVariant/49518887633118",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8978.jpg?v=1795888252"
   },
   "gid://shopify/ProductVariant/32600557649979": {
     "product_title": "Brass Guttapusalu Short Necklace With Earrings",
@@ -36385,14 +36394,5 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/untitled-oct24_09-41-32?variant=gid://shopify/ProductVariant/49275794030814",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4BD7C784-014B-41FA-9BD4-54980C153E51.jpg?v=1792840599"
-  },
-  "gid://shopify/ProductVariant/49518887633118": {
-    "product_title": "AD Floral Necklace with Earrings",
-    "variant_title": "Default Title",
-    "sku": "703",
-    "price": 599.0,
-    "stock": 0,
-    "url": "https://www.daivik.in/products/ad-floral-necklace-with-earrings?variant=gid://shopify/ProductVariant/49518887633118",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8978.jpg?v=1795888252"
   }
 }
