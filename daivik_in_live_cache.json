@@ -12271,7 +12271,7 @@
     "variant_title": "Default Title",
     "sku": "1677",
     "price": 799.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.daivik.in/products/ad-pearl-flower-freesize-kada?variant=gid://shopify/ProductVariant/47505585012958",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/882CB0EF-8B46-4FD2-B0AE-B3CE9403F92A.jpg?v=1757135809"
   },
@@ -14053,7 +14053,7 @@
     "variant_title": "8 Inches String - Half Moolam",
     "sku": "3502",
     "price": 1299.0,
-    "stock": 22,
+    "stock": 21,
     "url": "https://www.daivik.in/products/elegant-bloomed-jasmine-flower-artificial-gajra-16-inches?variant=gid://shopify/ProductVariant/47542601154782",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0354.heic?v=1758199815"
   },
@@ -15412,7 +15412,7 @@
     "variant_title": "Default Title",
     "sku": "282",
     "price": 1199.0,
-    "stock": 24,
+    "stock": 23,
     "url": "https://www.daivik.in/products/carved-moissanite-necklace-with-earrings?variant=gid://shopify/ProductVariant/47758182514910",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8481.heic?v=1765891457"
   },
@@ -22355,15 +22355,6 @@
     "url": "https://www.daivik.in/products/kids-floral-green-bangle-combo-in-4-sizes-copy?variant=gid://shopify/ProductVariant/49212054077662",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/B0A7CC88-4F82-441A-9280-B21336E9429F.jpg?v=1791971224"
   },
-  "gid://shopify/ProductVariant/49219095167198": {
-    "product_title": "Victorian Hipchain",
-    "variant_title": "Default Title",
-    "sku": "1992",
-    "price": 3799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/hipchain?variant=gid://shopify/ProductVariant/49219095167198",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/38C926B1-9D55-4D9F-BAD5-764F553AECBF.jpg?v=1791971406"
-  },
   "gid://shopify/ProductVariant/49219097985246": {
     "product_title": "Ruby Green Moissanite HipChain",
     "variant_title": "Default Title",
@@ -22711,7 +22702,7 @@
     "variant_title": "Default Title",
     "sku": "2015",
     "price": 499.0,
-    "stock": 30,
+    "stock": 29,
     "url": "https://www.daivik.in/products/ad-droplet-earrings?variant=gid://shopify/ProductVariant/49428003848414",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-BC294F45-13B3-4C08-8361-0016035795E5-L0-001.jpg?v=1794500826"
   },
@@ -36349,6 +36340,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/diwali-sale-earrings-d26395?variant=gid://shopify/ProductVariant/49183624298718",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_7352.jpg?v=1791627002"
+  },
+  "gid://shopify/ProductVariant/49219095167198": {
+    "product_title": "Victorian Hipchain",
+    "variant_title": "Default Title",
+    "sku": "1992",
+    "price": 3799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/hipchain?variant=gid://shopify/ProductVariant/49219095167198",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/38C926B1-9D55-4D9F-BAD5-764F553AECBF.jpg?v=1791971406"
   },
   "gid://shopify/ProductVariant/49230125564126": {
     "product_title": "AD Ruby Green Balis",
