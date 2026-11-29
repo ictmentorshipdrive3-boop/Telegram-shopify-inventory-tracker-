@@ -5701,7 +5701,7 @@
     "variant_title": "Default Title",
     "sku": "934",
     "price": 999.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/long-leaf-earrings?variant=gid://shopify/ProductVariant/44966322634974",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/568111F7-D0A0-4F55-AD1D-6E827A36D795.jpg?v=1711117114"
   },
@@ -8590,7 +8590,7 @@
     "variant_title": "Ruby Green",
     "sku": "1133",
     "price": 2599.0,
-    "stock": 24,
+    "stock": 23,
     "url": "https://www.daivik.in/products/ad-ruby-green-pendant-long-haram?variant=gid://shopify/ProductVariant/46264545280222",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/0A564539-7321-42FF-8391-5FEC27583520.jpg?v=1730993718"
   },
@@ -10597,7 +10597,7 @@
     "variant_title": "Ruby",
     "sku": "1255",
     "price": 1199.0,
-    "stock": 11,
+    "stock": 10,
     "url": "https://www.daivik.in/products/ad-elephant-choker-with-earrings-in-two-colors?variant=gid://shopify/ProductVariant/46648538366174",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3D767861-FBDC-45A0-B791-84EAF7E9C6F1.jpg?v=1745940643"
   },
@@ -18130,7 +18130,7 @@
     "variant_title": "Default Title",
     "sku": "1391",
     "price": 1999.0,
-    "stock": 8,
+    "stock": 7,
     "url": "https://www.daivik.in/products/lotus-ruby-green-invisible-chain-with-earrings?variant=gid://shopify/ProductVariant/48308560658654",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3AF4828D-ADA0-4FE0-B1FA-C6BC7EE0AD33.jpg?v=1780659624"
   },
@@ -22932,13 +22932,49 @@
     "image_url": null
   },
   "gid://shopify/ProductVariant/49523228410078": {
-    "product_title": "Pearl Mattals",
+    "product_title": "AD Mattals",
     "variant_title": "Default Title",
     "sku": null,
     "price": 299.0,
     "stock": 50,
     "url": "https://www.daivik.in/products/pearl-mattals-add-on?variant=gid://shopify/ProductVariant/49523228410078",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/dv-mattal.webp?v=1795933481"
+    "image_url": null
+  },
+  "gid://shopify/ProductVariant/49523771801822": {
+    "product_title": "Kid's Lakshmi Bangle Combo",
+    "variant_title": "1/10",
+    "sku": "1991",
+    "price": 1699.0,
+    "stock": 2,
+    "url": "https://www.daivik.in/products/kids-lakshmi-bangle-combo?variant=gid://shopify/ProductVariant/49523771801822",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8910.jpg?v=1795968666"
+  },
+  "gid://shopify/ProductVariant/49523771834590": {
+    "product_title": "Kid's Lakshmi Bangle Combo",
+    "variant_title": "1/12",
+    "sku": "1991",
+    "price": 1699.0,
+    "stock": 4,
+    "url": "https://www.daivik.in/products/kids-lakshmi-bangle-combo?variant=gid://shopify/ProductVariant/49523771834590",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8910.jpg?v=1795968666"
+  },
+  "gid://shopify/ProductVariant/49523771867358": {
+    "product_title": "Kid's Lakshmi Bangle Combo",
+    "variant_title": "1/14",
+    "sku": "1991",
+    "price": 1699.0,
+    "stock": 5,
+    "url": "https://www.daivik.in/products/kids-lakshmi-bangle-combo?variant=gid://shopify/ProductVariant/49523771867358",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8910.jpg?v=1795968666"
+  },
+  "gid://shopify/ProductVariant/49523771900126": {
+    "product_title": "Kid's Lakshmi Bangle Combo",
+    "variant_title": "2",
+    "sku": "1991",
+    "price": 1699.0,
+    "stock": 7,
+    "url": "https://www.daivik.in/products/kids-lakshmi-bangle-combo?variant=gid://shopify/ProductVariant/49523771900126",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8910.jpg?v=1795968666"
   },
   "gid://shopify/ProductVariant/32600557649979": {
     "product_title": "Brass Guttapusalu Short Necklace With Earrings",
