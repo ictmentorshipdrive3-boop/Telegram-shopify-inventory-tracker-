@@ -8833,7 +8833,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-104-1755",
     "price": 15900.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/modishi-diamond-design-pendant-set?variant=gid://shopify/ProductVariant/45326589853923",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-1755.jpg?v=1721979493"
   },
@@ -42424,15 +42424,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/grandeur-stone-long-necklace?variant=gid://shopify/ProductVariant/47754205200611",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13533.jpg?v=1766411503"
-  },
-  "gid://shopify/ProductVariant/47754225254627": {
-    "product_title": "Grand Luxe Stone Long Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-13535",
-    "price": 125827.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/grand-luxe-stone-long-necklace?variant=gid://shopify/ProductVariant/47754225254627",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13535.jpg?v=1766412375"
   },
   "gid://shopify/ProductVariant/47757250592995": {
     "product_title": "Liyana Stone Long Necklace",
@@ -111833,6 +111824,15 @@
     "url": "https://www.theamethyststore.com/products/jeshmikaa-nagas-studs-1?variant=gid://shopify/ProductVariant/68984790909155",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17378.jpg?v=1795956303"
   },
+  "gid://shopify/ProductVariant/68984793170147": {
+    "product_title": "Shasha  Nagas Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17384",
+    "price": 3905.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/shasha-nagas-studs?variant=gid://shopify/ProductVariant/68984793170147",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17384.jpg?v=1795956806"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -128122,6 +128122,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/spark-charm-stone-short-necklace?variant=gid://shopify/ProductVariant/47754104897763",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13556.jpg?v=1766405351"
+  },
+  "gid://shopify/ProductVariant/47754225254627": {
+    "product_title": "Grand Luxe Stone Long Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-13535",
+    "price": 125827.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/grand-luxe-stone-long-necklace?variant=gid://shopify/ProductVariant/47754225254627",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13535.jpg?v=1766412375"
   },
   "gid://shopify/ProductVariant/47756716736739": {
     "product_title": "Layer Spark Stone Long Necklace",
