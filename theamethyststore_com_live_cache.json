@@ -16861,7 +16861,7 @@
     "variant_title": "2.4\"",
     "sku": "AMS-107-1963-2.4\"",
     "price": 60000.0,
-    "stock": 1,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/moissanite-pair-bangles-1?variant=gid://shopify/ProductVariant/49695950668003",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1963-_2.jpg?v=1746776747"
   },
@@ -32575,7 +32575,7 @@
     "variant_title": "2.8\"",
     "sku": "AMS-107-2583-2.8\"",
     "price": 42400.0,
-    "stock": 1,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/magizhini-stone-pair-bangle?variant=gid://shopify/ProductVariant/47206072254691",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2583.jpg?v=1758806805"
   },
@@ -75919,7 +75919,7 @@
     "variant_title": "2.4\"",
     "sku": "AMS-107-3402-2.4\"",
     "price": 31400.0,
-    "stock": 2,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/charming-diamond-design-pair-bangles?variant=gid://shopify/ProductVariant/49527876223203",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3402_2.jpg?v=1786622516"
   },
@@ -111508,6 +111508,15 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/daisy-nagas-studs?variant=gid://shopify/ProductVariant/68980762706147",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17343.jpg?v=1795872531"
+  },
+  "gid://shopify/ProductVariant/68982961537251": {
+    "product_title": "Sacred Allure Nagas Drops",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17346",
+    "price": 10114.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/sacred-allure-nagas-drops?variant=gid://shopify/ProductVariant/68982961537251",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17346.jpg?v=1795927102"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
@@ -159037,15 +159046,6 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/bloom-mugappu-chain?variant=gid://shopify/ProductVariant/67660735119587",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2373.jpg?v=1791698318"
-  },
-  "gid://shopify/ProductVariant/67660740821219": {
-    "product_title": "Radiantly Shines Mugappu Chain",
-    "variant_title": "Default Title",
-    "sku": "AMS-105-2371",
-    "price": 15629.0,
-    "stock": 0,
-    "url": "https://www.theamethyststore.com/products/radiantly-shines-mugappu-chain?variant=gid://shopify/ProductVariant/67660740821219",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2371.jpg?v=1791698878"
   },
   "gid://shopify/ProductVariant/67660768674019": {
     "product_title": "Opulent Mugappu Chain",
