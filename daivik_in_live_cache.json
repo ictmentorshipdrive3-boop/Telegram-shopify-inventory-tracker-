@@ -14395,7 +14395,7 @@
     "variant_title": "2.4",
     "sku": "1707",
     "price": 2299.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.daivik.in/products/elephant-antique-kada?variant=gid://shopify/ProductVariant/47583925371102",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/455E82D2-A0C5-41F2-941C-994989ED0B68.jpg?v=1759594229"
   },
@@ -22813,6 +22813,15 @@
     "stock": 25,
     "url": "https://www.daivik.in/products/lakshmi-ricepearl-layered-necklace-with-earrings?variant=gid://shopify/ProductVariant/49501373300958",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6005_cf9b6e8b-e320-4423-a6e0-b44926cbd844.jpg?v=1795690909"
+  },
+  "gid://shopify/ProductVariant/49503841616094": {
+    "product_title": "Moissanite AD Earrings/ Studs with Mattals",
+    "variant_title": "Default Title",
+    "sku": "2021",
+    "price": 999.0,
+    "stock": 30,
+    "url": "https://www.daivik.in/products/moissanite-ad-earrings-studs-with-mattal?variant=gid://shopify/ProductVariant/49503841616094",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8975.jpg?v=1795708199"
   },
   "gid://shopify/ProductVariant/49508955554014": {
     "product_title": "Simple Pearl AD Necklace with Earrings",
@@ -36430,14 +36439,5 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/ghungroo-beads-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/49477109383390",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5783.jpg?v=1795154861"
-  },
-  "gid://shopify/ProductVariant/49503841616094": {
-    "product_title": "Moissanite AD Earrings/ Studs with Mattals",
-    "variant_title": "Default Title",
-    "sku": "2021",
-    "price": 999.0,
-    "stock": 0,
-    "url": "https://www.daivik.in/products/moissanite-ad-earrings-studs-with-mattal?variant=gid://shopify/ProductVariant/49503841616094",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8975.jpg?v=1795708199"
   }
 }
