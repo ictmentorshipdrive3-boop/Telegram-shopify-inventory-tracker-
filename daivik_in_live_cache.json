@@ -4720,7 +4720,7 @@
     "variant_title": "Default Title",
     "sku": "597",
     "price": 499.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.daivik.in/products/ad-changable-studs-with-4-colours?variant=gid://shopify/ProductVariant/44457066922206",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/5A2D909A-A4FF-4190-B232-2EA58342B2E0.jpg?v=1698508255"
   },
@@ -22814,15 +22814,6 @@
     "url": "https://www.daivik.in/products/lakshmi-ricepearl-layered-necklace-with-earrings?variant=gid://shopify/ProductVariant/49501373300958",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6005_cf9b6e8b-e320-4423-a6e0-b44926cbd844.jpg?v=1795690909"
   },
-  "gid://shopify/ProductVariant/49503841616094": {
-    "product_title": "Moissanite AD Earrings/ Studs with Mattals",
-    "variant_title": "Default Title",
-    "sku": "2021",
-    "price": 999.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/moissanite-ad-earrings-studs-with-mattal?variant=gid://shopify/ProductVariant/49503841616094",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8975.jpg?v=1795708199"
-  },
   "gid://shopify/ProductVariant/49508955554014": {
     "product_title": "Simple Pearl AD Necklace with Earrings",
     "variant_title": "Default Title",
@@ -36439,5 +36430,14 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/ghungroo-beads-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/49477109383390",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5783.jpg?v=1795154861"
+  },
+  "gid://shopify/ProductVariant/49503841616094": {
+    "product_title": "Moissanite AD Earrings/ Studs with Mattals",
+    "variant_title": "Default Title",
+    "sku": "2021",
+    "price": 999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/moissanite-ad-earrings-studs-with-mattal?variant=gid://shopify/ProductVariant/49503841616094",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8975.jpg?v=1795708199"
   }
 }
