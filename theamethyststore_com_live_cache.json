@@ -1570,7 +1570,7 @@
     "variant_title": "2.4\"",
     "sku": "AMS-107-0533-2.4\"",
     "price": 33200.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/steller-swarovski-bangles?variant=gid://shopify/ProductVariant/49674849353955",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-107-0533.jpg?v=1657694404"
   },
@@ -12274,15 +12274,6 @@
     "stock": 2,
     "url": "https://www.theamethyststore.com/products/srinisha-long-earrings?variant=gid://shopify/ProductVariant/45751186686179",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-7075.jpg?v=1732624161"
-  },
-  "gid://shopify/ProductVariant/45751199170787": {
-    "product_title": "Shivya Short Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-7766",
-    "price": 56900.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/shivya-short-necklace-set?variant=gid://shopify/ProductVariant/45751199170787",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-7766.jpg?v=1732624849"
   },
   "gid://shopify/ProductVariant/45753792594147": {
     "product_title": "Nivisha Stone Earrings",
@@ -99341,15 +99332,6 @@
     "url": "https://www.theamethyststore.com/products/scintillating-diamond-design-short-necklace-set?variant=gid://shopify/ProductVariant/67834303152355",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19183.jpg?v=1793168419"
   },
-  "gid://shopify/ProductVariant/67834374095075": {
-    "product_title": "Twinkling Diamond Design Short Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-19184",
-    "price": 23400.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/twinkling-diamond-design-short-necklace-set?variant=gid://shopify/ProductVariant/67834374095075",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19184.jpg?v=1793169040"
-  },
   "gid://shopify/ProductVariant/67834431340771": {
     "product_title": "Crafted Vibrancy Avikam Short Necklace Set",
     "variant_title": "Default Title",
@@ -106126,15 +106108,6 @@
     "stock": 2,
     "url": "https://www.theamethyststore.com/products/pretty-wear-pair-bangles?variant=gid://shopify/ProductVariant/68739073507555",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3865-2.4.jpg?v=1794890808"
-  },
-  "gid://shopify/ProductVariant/68740023255267": {
-    "product_title": "Grace Pair Bangles",
-    "variant_title": "2.4",
-    "sku": "AMS-107-3866-2.4\"",
-    "price": 21200.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/grace-pair-bangles?variant=gid://shopify/ProductVariant/68740023255267",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3866-2.4.jpg?v=1794891327"
   },
   "gid://shopify/ProductVariant/68740825972963": {
     "product_title": "Elegantly Formed  Pair Bangles",
@@ -116296,6 +116269,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/rasiya-kundan-maangtikka?variant=gid://shopify/ProductVariant/45751168598243",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1214.jpg?v=1732623533"
+  },
+  "gid://shopify/ProductVariant/45751199170787": {
+    "product_title": "Shivya Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-7766",
+    "price": 56900.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/shivya-short-necklace-set?variant=gid://shopify/ProductVariant/45751199170787",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-7766.jpg?v=1732624849"
   },
   "gid://shopify/ProductVariant/45756109914339": {
     "product_title": "Shivyaa Stone Studs",
@@ -160379,6 +160361,15 @@
     "url": "https://www.theamethyststore.com/products/brilliant-shine-diamond-design-ring?variant=gid://shopify/ProductVariant/67833942671587",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2421.jpg?v=1793165108"
   },
+  "gid://shopify/ProductVariant/67834374095075": {
+    "product_title": "Twinkling Diamond Design Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-19184",
+    "price": 23400.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/twinkling-diamond-design-short-necklace-set?variant=gid://shopify/ProductVariant/67834374095075",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19184.jpg?v=1793169040"
+  },
   "gid://shopify/ProductVariant/67835427356899": {
     "product_title": "Shining Radiant Avikam Pendant",
     "variant_title": "Default Title",
@@ -160747,6 +160738,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/regal-blue-bloom-kundan-stud?variant=gid://shopify/ProductVariant/68644968825059",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17073.jpg?v=1794833912"
+  },
+  "gid://shopify/ProductVariant/68740023255267": {
+    "product_title": "Grace Pair Bangles",
+    "variant_title": "2.4",
+    "sku": "AMS-107-3866-2.4\"",
+    "price": 21200.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/grace-pair-bangles?variant=gid://shopify/ProductVariant/68740023255267",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3866-2.4.jpg?v=1794891327"
   },
   "gid://shopify/ProductVariant/68856772722915": {
     "product_title": "Hanisha Nagas Studs",
