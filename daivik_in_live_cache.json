@@ -989,15 +989,6 @@
     "url": "https://www.daivik.in/products/dashavatar-bridal-necklace-with-jhumkas?variant=gid://shopify/ProductVariant/40321510473881",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_578301b6-c736-4097-b0c2-7443e72b68ab.jpg?v=1623600810"
   },
-  "gid://shopify/ProductVariant/40353148895385": {
-    "product_title": "Set of Pearl Balis and Mattals",
-    "variant_title": "Default Title",
-    "sku": "749",
-    "price": 1899.0,
-    "stock": 46,
-    "url": "https://www.daivik.in/products/set-of-pearl-balis-and-mattals?variant=gid://shopify/ProductVariant/40353148895385",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_591bb99a-07cd-4a22-9333-68692e46aa53.jpg?v=1623942454"
-  },
   "gid://shopify/ProductVariant/40392151400601": {
     "product_title": "Kemp Bridal Mattals",
     "variant_title": "Default Title",
@@ -2875,7 +2866,7 @@
     "variant_title": "Default Title",
     "sku": "101",
     "price": 5999.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.daivik.in/products/a-58?variant=gid://shopify/ProductVariant/43712658505950",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_23f120be-2b7f-45b5-8c33-d2d45f0a2d91.heic?v=1669993245"
   },
@@ -18850,7 +18841,7 @@
     "variant_title": "Default Title",
     "sku": "1401",
     "price": 1699.0,
-    "stock": 32,
+    "stock": 31,
     "url": "https://www.daivik.in/products/diamond-look-alike-hasli-necklace-with-earrings-1?variant=gid://shopify/ProductVariant/48542645551326",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_56062.jpg?v=1785659057"
   },
@@ -23290,6 +23281,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/changeable-pearl-studs?variant=gid://shopify/ProductVariant/39960882217113",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_38408906-c42c-4f9f-b3f3-21055cbe9149.jpg?v=1620059196"
+  },
+  "gid://shopify/ProductVariant/40353148895385": {
+    "product_title": "Set of Pearl Balis and Mattals",
+    "variant_title": "Default Title",
+    "sku": "749",
+    "price": 1899.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/set-of-pearl-balis-and-mattals?variant=gid://shopify/ProductVariant/40353148895385",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_591bb99a-07cd-4a22-9333-68692e46aa53.jpg?v=1623942454"
   },
   "gid://shopify/ProductVariant/40371317997721": {
     "product_title": "AD flower Anklets",
