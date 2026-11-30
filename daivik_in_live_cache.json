@@ -20155,7 +20155,7 @@
     "variant_title": "Default Title",
     "sku": "D26303",
     "price": 249.0,
-    "stock": 41,
+    "stock": 40,
     "url": "https://www.daivik.in/products/diwali-sale-earrings-d26303?variant=gid://shopify/ProductVariant/49155188523230",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6537_49667f70-b467-4e29-8f33-209e2e5516e8.jpg?v=1791377508"
   },
@@ -22531,7 +22531,7 @@
     "variant_title": "Default Title",
     "sku": "1022",
     "price": 1399.0,
-    "stock": 45,
+    "stock": 44,
     "url": "https://www.daivik.in/products/panchaloha-coral-mala-with-earrings?variant=gid://shopify/ProductVariant/49365764407518",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_28852.jpg?v=1793895027"
   },
@@ -22670,15 +22670,6 @@
     "url": "https://www.daivik.in/products/ad-leaf-jhumkas-in-2-colors?variant=gid://shopify/ProductVariant/49467519566046",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-899788FB-7C17-441A-AA3F-95113C7E52D3-L0-001.jpg?v=1795020307"
   },
-  "gid://shopify/ProductVariant/49477109383390": {
-    "product_title": "Asthapelu Ghungroo Beads Pearl Choker with Earrings",
-    "variant_title": "Default Title",
-    "sku": "358",
-    "price": 699.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/ghungroo-beads-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/49477109383390",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5783.jpg?v=1795154861"
-  },
   "gid://shopify/ProductVariant/49479681048798": {
     "product_title": "Designer Victorian Necklace with Earrings",
     "variant_title": "Default Title",
@@ -22810,7 +22801,7 @@
     "variant_title": "Default Title",
     "sku": "2021",
     "price": 999.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.daivik.in/products/moissanite-ad-earrings-studs-with-mattal?variant=gid://shopify/ProductVariant/49503841616094",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8975.jpg?v=1795708199"
   },
@@ -36439,5 +36430,14 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/untitled-oct24_09-41-32?variant=gid://shopify/ProductVariant/49275794030814",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4BD7C784-014B-41FA-9BD4-54980C153E51.jpg?v=1792840599"
+  },
+  "gid://shopify/ProductVariant/49477109383390": {
+    "product_title": "Asthapelu Ghungroo Beads Pearl Choker with Earrings",
+    "variant_title": "Default Title",
+    "sku": "358",
+    "price": 699.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/ghungroo-beads-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/49477109383390",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5783.jpg?v=1795154861"
   }
 }
