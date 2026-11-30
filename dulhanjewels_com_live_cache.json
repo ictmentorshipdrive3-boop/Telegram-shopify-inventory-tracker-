@@ -2758,7 +2758,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 1500.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.dulhanjewels.com/products/floral-design-jadau-kundan-chandbali-earrings-with-emerald-beads?variant=gid://shopify/ProductVariant/51336766619954",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/FullSizeRender_05fb4367-3f52-4793-b78a-d51976fb4c3b.jpg?v=1788247789"
   },
@@ -2851,15 +2851,6 @@
     "stock": 3,
     "url": "https://www.dulhanjewels.com/products/gold-finish-jadau-kundan-bangles-with-floral-center-motif?variant=gid://shopify/ProductVariant/51473044537650",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/792329B2-6933-46CA-B95A-AE2E679EC7A7.jpg?v=1783418017"
-  },
-  "gid://shopify/ProductVariant/51442441158962": {
-    "product_title": "Classic Jadau Kundan Pearl Mala With Swarovski Pearls",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 3000.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/classic-jadau-kundan-pearl-mala-with-swarovski-pearls?variant=gid://shopify/ProductVariant/51442441158962",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG-8503.jpg?v=1783504422"
   },
   "gid://shopify/ProductVariant/51443057393970": {
     "product_title": "Traditional Temple Style Peacock Kundan Stud Earrings",
@@ -4391,15 +4382,6 @@
     "url": "https://www.dulhanjewels.com/products/stylish-floral-jadau-kundan-choker-with-emerald-beads?variant=gid://shopify/ProductVariant/68728583979314",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_4914.jpg?v=1794995900"
   },
-  "gid://shopify/ProductVariant/68729124258098": {
-    "product_title": "Traditional Long Jadau Kundan Kasulu Haram With Strawberry Beads",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 4900.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/traditional-long-jadau-kundan-kasulu-haram-with-strawberry-beads?variant=gid://shopify/ProductVariant/68729124258098",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_4925.jpg?v=1794999545"
-  },
   "gid://shopify/ProductVariant/48813700612402": {
     "product_title": "Moissanite Victorian Choker Set with maang tikka & earrings",
     "variant_title": "Light green",
@@ -4597,6 +4579,15 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/gold-finish-jadau-kundan-bangles-with-floral-center-motif?variant=gid://shopify/ProductVariant/68097858142514",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/792329B2-6933-46CA-B95A-AE2E679EC7A7.jpg?v=1783418017"
+  },
+  "gid://shopify/ProductVariant/51442441158962": {
+    "product_title": "Classic Jadau Kundan Pearl Mala With Swarovski Pearls",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 3000.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/classic-jadau-kundan-pearl-mala-with-swarovski-pearls?variant=gid://shopify/ProductVariant/51442441158962",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG-8503.jpg?v=1783504422"
   },
   "gid://shopify/ProductVariant/51443057426738": {
     "product_title": "Traditional Temple Style Peacock Kundan Stud Earrings",
@@ -4876,5 +4867,14 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/unique-design-jadau-kundan-kasulu-necklace-with-earrings?variant=gid://shopify/ProductVariant/68727232102706",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/MG_0898.jpg?v=1794990956"
+  },
+  "gid://shopify/ProductVariant/68729124258098": {
+    "product_title": "Traditional Long Jadau Kundan Kasulu Haram With Strawberry Beads",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 4900.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/traditional-long-jadau-kundan-kasulu-haram-with-strawberry-beads?variant=gid://shopify/ProductVariant/68729124258098",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_4925.jpg?v=1794999545"
   }
 }
