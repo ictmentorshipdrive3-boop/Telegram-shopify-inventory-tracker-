@@ -8086,7 +8086,7 @@
     "variant_title": "Default Title",
     "sku": "D24337",
     "price": 1449.0,
-    "stock": 8,
+    "stock": 7,
     "url": "https://www.daivik.in/products/diwali-sale-earrings-d24337?variant=gid://shopify/ProductVariant/45947692941534",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1652.jpg?v=1728652247"
   },
@@ -14017,7 +14017,7 @@
     "variant_title": "8 Inches String - Half Moolam",
     "sku": "3501",
     "price": 1299.0,
-    "stock": 27,
+    "stock": 26,
     "url": "https://www.daivik.in/products/jathi-malli-pink-shade-flower-reusable-gajra-16-inches?variant=gid://shopify/ProductVariant/47542602006750",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0342.heic?v=1758199868"
   },
@@ -14035,7 +14035,7 @@
     "variant_title": "8 Inches String - Half Moolam",
     "sku": "3502",
     "price": 1299.0,
-    "stock": 20,
+    "stock": 19,
     "url": "https://www.daivik.in/products/elegant-bloomed-jasmine-flower-artificial-gajra-16-inches?variant=gid://shopify/ProductVariant/47542601154782",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0354.heic?v=1758199815"
   },
@@ -14107,7 +14107,7 @@
     "variant_title": "8 Inches String - Half Moolam",
     "sku": "3507",
     "price": 1299.0,
-    "stock": 19,
+    "stock": 18,
     "url": "https://www.daivik.in/products/elegant-jasmine-mullai-flower-artificial-gajra-16-inches?variant=gid://shopify/ProductVariant/47542601515230",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0344.heic?v=1758199863"
   },
@@ -16028,15 +16028,6 @@
     "url": "https://www.daivik.in/products/pure-kemp-brass-jadau-navarathna-choker-with-earrings?variant=gid://shopify/ProductVariant/47889172824286",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D66B1F8F-7D06-452D-A28A-D5861941600C.jpg?v=1770701749"
   },
-  "gid://shopify/ProductVariant/47892019314910": {
-    "product_title": "Pichi Malli(Jasmine )with Kanakamaram Flower Reusable Gajra",
-    "variant_title": "8 Inches String",
-    "sku": "3534",
-    "price": 1499.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/mallijasmine-with-kanakamaram-flower-reusable-gajra-1?variant=gid://shopify/ProductVariant/47892019314910",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3114.heic?v=1770827024"
-  },
   "gid://shopify/ProductVariant/47893842526430": {
     "product_title": "Pure Kemp Brass Jadau Cluster Pearl Pendant Necklace with Earrings",
     "variant_title": "Default Title",
@@ -16420,7 +16411,7 @@
     "variant_title": "Default Title",
     "sku": "571",
     "price": 1299.0,
-    "stock": 39,
+    "stock": 38,
     "url": "https://www.daivik.in/products/lakshmi-pendant-beads-choker-with-earrings?variant=gid://shopify/ProductVariant/47950387085534",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/714FE7F9-2484-4B71-87EE-D2E7981905EC.jpg?v=1772728689"
   },
@@ -32578,6 +32569,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/mullai-with-kanakamaram-flower-reusable-gajra?variant=gid://shopify/ProductVariant/47892008501470",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3103.heic?v=1770826395"
+  },
+  "gid://shopify/ProductVariant/47892019314910": {
+    "product_title": "Pichi Malli(Jasmine )with Kanakamaram Flower Reusable Gajra",
+    "variant_title": "8 Inches String",
+    "sku": "3534",
+    "price": 1499.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/mallijasmine-with-kanakamaram-flower-reusable-gajra-1?variant=gid://shopify/ProductVariant/47892019314910",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3114.heic?v=1770827024"
   },
   "gid://shopify/ProductVariant/47892019347678": {
     "product_title": "Pichi Malli(Jasmine )with Kanakamaram Flower Reusable Gajra",
