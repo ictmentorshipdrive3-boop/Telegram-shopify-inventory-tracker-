@@ -15686,15 +15686,6 @@
     "url": "https://www.rasasilver.com/products/solitaire-spark-cz-ring?variant=gid://shopify/ProductVariant/53286180323625",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_17Jun5730_resized.jpg?v=1782298375"
   },
-  "gid://shopify/ProductVariant/53286192906537": {
-    "product_title": "Opulent Ring",
-    "variant_title": "Default Title",
-    "sku": "R31527",
-    "price": 1190.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/opulent-cz-ring?variant=gid://shopify/ProductVariant/53286192906537",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_17Jun5719_resized.jpg?v=1782299038"
-  },
   "gid://shopify/ProductVariant/53286206996777": {
     "product_title": "Couple Ring",
     "variant_title": "Women",
@@ -16348,7 +16339,7 @@
     "variant_title": "Default Title",
     "sku": "R31489",
     "price": 2465.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.rasasilver.com/products/panna-manik-stone-studs?variant=gid://shopify/ProductVariant/53296613753129",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_25Jun2230_resized.jpg?v=1782826064"
   },
@@ -45808,6 +45799,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/mystic-snake-cz-ring?variant=gid://shopify/ProductVariant/53286167675177",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_17Jun5740_resized.jpg?v=1782297759"
+  },
+  "gid://shopify/ProductVariant/53286192906537": {
+    "product_title": "Opulent Ring",
+    "variant_title": "Default Title",
+    "sku": "R31527",
+    "price": 1190.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/opulent-cz-ring?variant=gid://shopify/ProductVariant/53286192906537",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_17Jun5719_resized.jpg?v=1782299038"
   },
   "gid://shopify/ProductVariant/53286206964009": {
     "product_title": "Couple Ring",
