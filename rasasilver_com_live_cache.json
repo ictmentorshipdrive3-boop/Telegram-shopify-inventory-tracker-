@@ -7789,7 +7789,7 @@
     "variant_title": "2.4",
     "sku": "R20179",
     "price": 21440.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.rasasilver.com/products/ratna-harini-bangles?variant=gid://shopify/ProductVariant/52209708990761",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0205copy_resized_fbd98776-4e70-471d-b5a7-c1f430b633dc.jpg?v=1764661858"
   },
@@ -10951,15 +10951,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/moti-phool-kundan-danglers?variant=gid://shopify/ProductVariant/52664698175785",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_11Feb4260.jpg?v=1771095635"
-  },
-  "gid://shopify/ProductVariant/52664770265385": {
-    "product_title": "Phoolvati Kundan Danglers",
-    "variant_title": "Default Title",
-    "sku": "R24675",
-    "price": 38505.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/kundan-danglers?variant=gid://shopify/ProductVariant/52664770265385",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_11Feb4268.jpg?v=1771095205"
   },
   "gid://shopify/ProductVariant/52664893669673": {
     "product_title": "Flora Antique Haath Phool",
@@ -15379,15 +15370,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/pear-sparkle-cz-pendant?variant=gid://shopify/ProductVariant/53282830287145",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_May_262242_resized.jpg?v=1782123985"
-  },
-  "gid://shopify/ProductVariant/53282879242537": {
-    "product_title": "Shiner CZ Pendant Set",
-    "variant_title": "GREEN",
-    "sku": "R29533",
-    "price": 5440.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/shiner-cz-pendant-set?variant=gid://shopify/ProductVariant/53282879242537",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_May_262318_resized.jpg?v=1782125755"
   },
   "gid://shopify/ProductVariant/53282879275305": {
     "product_title": "Shiner CZ Pendant Set",
@@ -20708,15 +20690,6 @@
     "url": "https://www.rasasilver.com/products/pakshi-pushp-nakshi-maang-tikka?variant=gid://shopify/ProductVariant/67542188917033",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_48_108Pics_10Sep20973.jpg?v=1790410838"
   },
-  "gid://shopify/ProductVariant/67542215033129": {
-    "product_title": "Moriya Nakshi Matil",
-    "variant_title": "Default Title",
-    "sku": "R37294",
-    "price": 6375.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/moriya-nakshi-matil?variant=gid://shopify/ProductVariant/67542215033129",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_48_108Pics_10Sep20977.jpg?v=1790412592"
-  },
   "gid://shopify/ProductVariant/67542439461161": {
     "product_title": "Balaji Temple Bangles",
     "variant_title": "2.6",
@@ -21811,7 +21784,7 @@
     "variant_title": "Default Title",
     "sku": "R39756",
     "price": 8160.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.rasasilver.com/products/elarina-gold-necklace?variant=gid://shopify/ProductVariant/67832131649833",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Cat_54_34Pics_13Nov219711A.jpg?v=1795426603"
   },
@@ -37718,6 +37691,15 @@
     "url": "https://www.rasasilver.com/products/mayurima-kundan-oddiyanam?variant=gid://shopify/ProductVariant/52664648794409",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_11Feb4341.jpg?v=1771092928"
   },
+  "gid://shopify/ProductVariant/52664770265385": {
+    "product_title": "Phoolvati Kundan Danglers",
+    "variant_title": "Default Title",
+    "sku": "R24675",
+    "price": 38505.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/kundan-danglers?variant=gid://shopify/ProductVariant/52664770265385",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_11Feb4268.jpg?v=1771095205"
+  },
   "gid://shopify/ProductVariant/52664903172393": {
     "product_title": "Kusum Antique Haath Phool",
     "variant_title": "Default Title",
@@ -45098,6 +45080,15 @@
     "url": "https://www.rasasilver.com/products/pear-drops-cz-necklace?variant=gid://shopify/ProductVariant/53282874523945",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_May_262356_resized.jpg?v=1782124704"
   },
+  "gid://shopify/ProductVariant/53282879242537": {
+    "product_title": "Shiner CZ Pendant Set",
+    "variant_title": "GREEN",
+    "sku": "R29533",
+    "price": 5440.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/shiner-cz-pendant-set?variant=gid://shopify/ProductVariant/53282879242537",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_May_262318_resized.jpg?v=1782125755"
+  },
   "gid://shopify/ProductVariant/53282891596073": {
     "product_title": "Oval Floral CZ Pendant Set",
     "variant_title": "GREEN",
@@ -49561,6 +49552,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/kalasha-phool-nakshi-necklace?variant=gid://shopify/ProductVariant/67542024421673",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_48_108Pics_10Sep20958A.jpg?v=1790403572"
+  },
+  "gid://shopify/ProductVariant/67542215033129": {
+    "product_title": "Moriya Nakshi Matil",
+    "variant_title": "Default Title",
+    "sku": "R37294",
+    "price": 6375.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/moriya-nakshi-matil?variant=gid://shopify/ProductVariant/67542215033129",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_48_108Pics_10Sep20977.jpg?v=1790412592"
   },
   "gid://shopify/ProductVariant/67542346531113": {
     "product_title": "Ishika Temple Bangles",
