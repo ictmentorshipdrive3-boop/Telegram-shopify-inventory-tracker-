@@ -535,7 +535,7 @@
     "variant_title": "Default Title",
     "sku": "402",
     "price": 849.0,
-    "stock": 24,
+    "stock": 23,
     "url": "https://www.daivik.in/products/golden-pearl-peacock-balis?variant=gid://shopify/ProductVariant/36692498677913",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/golden-pearl-peacock-balis-earrings-519.jpg?v=1602599466"
   },
@@ -3703,7 +3703,7 @@
     "variant_title": "Default Title",
     "sku": "179",
     "price": 1699.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.daivik.in/products/ad-diamond-finish-changeable-necklace-with-changeable-earrings?variant=gid://shopify/ProductVariant/44256207110366",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_8e759e4f-1015-4fae-b41c-827d2360d8ff.heic?v=1688455550"
   },
@@ -4012,15 +4012,6 @@
     "stock": 41,
     "url": "https://www.daivik.in/products/untitled-sep7_21-09?variant=gid://shopify/ProductVariant/44338668208350",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D54EFA73-AB4B-4A50-8663-86F80E2924BA.jpg?v=1694101215"
-  },
-  "gid://shopify/ProductVariant/44338671747294": {
-    "product_title": "Simple Gold finish necklace with earrings",
-    "variant_title": "Default Title",
-    "sku": "919",
-    "price": 799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/untitled-sep7_21-10?variant=gid://shopify/ProductVariant/44338671747294",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/88F79A78-9A2E-4FE2-93D9-5F3C2F113359.jpg?v=1694101328"
   },
   "gid://shopify/ProductVariant/44348886843614": {
     "product_title": "Premium Gold Plated Rice pearl Jadau Brass Haram with Earrings",
@@ -7123,7 +7114,7 @@
     "variant_title": "Green",
     "sku": "1503",
     "price": 1299.0,
-    "stock": 21,
+    "stock": 20,
     "url": "https://www.daivik.in/products/mossanite-kundan-balis-in-2-colours?variant=gid://shopify/ProductVariant/45889343553758",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4D32A516-1DA2-4CD3-AA62-C24EB5B9B866.jpg?v=1726379854"
   },
@@ -18445,7 +18436,7 @@
     "variant_title": "Default Title",
     "sku": "485",
     "price": 899.0,
-    "stock": 44,
+    "stock": 43,
     "url": "https://www.daivik.in/products/elakkathali-ruby-choker-with-earrings?variant=gid://shopify/ProductVariant/48403799408862",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/6A18C555-AF72-4C73-B410-F4E8C48D53A0.jpg?v=1782993326"
   },
@@ -26386,6 +26377,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/untitled-aug26_21-06?variant=gid://shopify/ProductVariant/44325395202270",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/40444A61-227E-4657-9970-950AC5A0109C.jpg?v=1693064257"
+  },
+  "gid://shopify/ProductVariant/44338671747294": {
+    "product_title": "Simple Gold finish necklace with earrings",
+    "variant_title": "Default Title",
+    "sku": "919",
+    "price": 799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/untitled-sep7_21-10?variant=gid://shopify/ProductVariant/44338671747294",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/88F79A78-9A2E-4FE2-93D9-5F3C2F113359.jpg?v=1694101328"
   },
   "gid://shopify/ProductVariant/44341843886302": {
     "product_title": "AD Star Necklace with earrings in 2 colours",
