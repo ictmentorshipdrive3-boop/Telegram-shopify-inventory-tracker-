@@ -39937,7 +39937,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-103-1007",
     "price": 30200.0,
-    "stock": 3,
+    "stock": 4,
     "url": "https://www.theamethyststore.com/products/lekisha-bracelet?variant=gid://shopify/ProductVariant/47569671422179",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1007_26b1d6fc-4b00-4658-a698-d955a3616efb.jpg?v=1763451891"
   },
@@ -109565,15 +109565,6 @@
     "url": "https://www.theamethyststore.com/products/stone-pendant?variant=gid://shopify/ProductVariant/68911399403747",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5932.jpg?v=1795516530"
   },
-  "gid://shopify/ProductVariant/68911405170915": {
-    "product_title": "Vibrant Hues Stone Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-5967",
-    "price": 6784.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/vibrant-hues-stone-pendant?variant=gid://shopify/ProductVariant/68911405170915",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5967.jpg?v=1795516594"
-  },
   "gid://shopify/ProductVariant/68911440756963": {
     "product_title": "Dhanvikha  Stone Pendant",
     "variant_title": "Default Title",
@@ -112039,6 +112030,24 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/vibrant-hues-nagas-jhumkas?variant=gid://shopify/ProductVariant/69024832913635",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17095.jpg?v=1796105029"
+  },
+  "gid://shopify/ProductVariant/69024944488675": {
+    "product_title": "Heritage Sway Nagas Jhumkas",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17094",
+    "price": 8179.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/heritage-sway-nagas-jhumkas?variant=gid://shopify/ProductVariant/69024944488675",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17094.jpg?v=1796105998"
+  },
+  "gid://shopify/ProductVariant/69024997343459": {
+    "product_title": "Godly Elegance 3D SPL Jhumkas",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17079",
+    "price": 17500.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/godly-elegance-3d-spl-jhumkas?variant=gid://shopify/ProductVariant/69024997343459",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17079.jpg?v=1796106478"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
@@ -160981,5 +160990,14 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/endless-allure-3d-spl-short-necklace?variant=gid://shopify/ProductVariant/68879395913955",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19200.jpg?v=1795168376"
+  },
+  "gid://shopify/ProductVariant/68911405170915": {
+    "product_title": "Vibrant Hues Stone Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-5967",
+    "price": 6784.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/vibrant-hues-stone-pendant?variant=gid://shopify/ProductVariant/68911405170915",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5967.jpg?v=1795516594"
   }
 }
