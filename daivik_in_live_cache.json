@@ -4855,7 +4855,7 @@
     "variant_title": "Default Title",
     "sku": "490",
     "price": 2799.0,
-    "stock": 36,
+    "stock": 35,
     "url": "https://www.daivik.in/products/changeable?variant=gid://shopify/ProductVariant/44551102529758",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/1DF004A1-DB1E-4F72-97E6-50D308963DF0.heic?v=1700842120"
   },
@@ -6313,7 +6313,7 @@
     "variant_title": "Ruby",
     "sku": "740",
     "price": 2499.0,
-    "stock": 7,
+    "stock": 6,
     "url": "https://www.daivik.in/products/untitled-jun8_20-19?variant=gid://shopify/ProductVariant/45510606979294",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/554D43F6-817C-4799-9F7B-C39C881BA886.jpg?v=1717858372"
   },
@@ -6736,7 +6736,7 @@
     "variant_title": "Default Title",
     "sku": "732",
     "price": 1899.0,
-    "stock": 20,
+    "stock": 19,
     "url": "https://www.daivik.in/products/designer-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/45760593232094",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/F8D9EC28-3003-4838-A594-D43701BB5328.jpg?v=1721832645"
   },
@@ -8617,7 +8617,7 @@
     "variant_title": "Green",
     "sku": "1147",
     "price": 3999.0,
-    "stock": 21,
+    "stock": 20,
     "url": "https://www.daivik.in/products/designer-invisible-stone-peacock-necklace-with-earrings?variant=gid://shopify/ProductVariant/46021522718942",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/2DBDA0B9-0172-49BC-9AB6-4260AA7DBF83.jpg?v=1731075186"
   },
@@ -10975,7 +10975,7 @@
     "variant_title": "Default Title",
     "sku": "1616",
     "price": 1099.0,
-    "stock": 54,
+    "stock": 53,
     "url": "https://www.daivik.in/products/ad-floral-mattal?variant=gid://shopify/ProductVariant/47012293279966",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/6722FAC3-696D-4A91-90FC-F3CB700CB2CA.jpg?v=1749829007"
   },
@@ -11581,15 +11581,6 @@
     "stock": 9,
     "url": "https://www.daivik.in/products/ad-flower-hipchain-in-4-colors-price-for-each?variant=gid://shopify/ProductVariant/47088042836190",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4634CE82-09C8-4263-B83B-572078760513.jpg?v=1752775999"
-  },
-  "gid://shopify/ProductVariant/47088044998878": {
-    "product_title": "Simple AD Flower Teeka in 4 Colors (Price for Each)",
-    "variant_title": "Pink",
-    "sku": "1635",
-    "price": 999.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/simple-ad-flower-teeka-in-4-colors-price-for-each?variant=gid://shopify/ProductVariant/47088044998878",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/760A58BB-F07C-4019-9C28-8DC8B0E079FC.jpg?v=1752775998"
   },
   "gid://shopify/ProductVariant/47088045097182": {
     "product_title": "Bridal Kemp Ruby Bangles (Price for Both Hands)",
@@ -17635,7 +17626,7 @@
     "variant_title": "Default Title",
     "sku": "1384",
     "price": 3799.0,
-    "stock": 24,
+    "stock": 23,
     "url": "https://www.daivik.in/products/designer-mossanite-hydrodoublet-necklace-with-earrings?variant=gid://shopify/ProductVariant/48167605141726",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/DB53F2B6-1C97-43F4-BB5F-852EC8D3706A.jpg?v=1777307348"
   },
@@ -30480,6 +30471,15 @@
     "price": 999.0,
     "stock": 0,
     "url": "https://www.daivik.in/products/simple-ad-flower-teeka-in-4-colors-price-for-each?variant=gid://shopify/ProductVariant/47088044966110",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/760A58BB-F07C-4019-9C28-8DC8B0E079FC.jpg?v=1752775998"
+  },
+  "gid://shopify/ProductVariant/47088044998878": {
+    "product_title": "Simple AD Flower Teeka in 4 Colors (Price for Each)",
+    "variant_title": "Pink",
+    "sku": "1635",
+    "price": 999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/simple-ad-flower-teeka-in-4-colors-price-for-each?variant=gid://shopify/ProductVariant/47088044998878",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/760A58BB-F07C-4019-9C28-8DC8B0E079FC.jpg?v=1752775998"
   },
   "gid://shopify/ProductVariant/47088045031646": {
