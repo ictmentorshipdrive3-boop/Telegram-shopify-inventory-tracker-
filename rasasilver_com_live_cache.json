@@ -2371,7 +2371,7 @@
     "variant_title": "GREEN",
     "sku": "R20364",
     "price": 4320.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/21-1?variant=gid://shopify/ProductVariant/52279182229801",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Untitled-1-6_57c28a5f-b6b0-4127-98ca-bf2c9cc67662.jpg?v=1754913752"
   },
@@ -7978,7 +7978,7 @@
     "variant_title": "Default Title",
     "sku": "R20945",
     "price": 98640.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.rasasilver.com/products/gajessa-pallais-necklace-set?variant=gid://shopify/ProductVariant/52279411081513",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_16Dec36210.jpg?v=1766137579"
   },
@@ -10543,7 +10543,7 @@
     "variant_title": "Default Title",
     "sku": "R22288",
     "price": 10960.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.rasasilver.com/products/violette-cz-pendant-set?variant=gid://shopify/ProductVariant/52559937601833",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0211copy_resized_8a9b997b-b3b7-4c13-86c1-f6fc63c744f0.jpg?v=1770199182"
   },
@@ -11299,7 +11299,7 @@
     "variant_title": "Default Title",
     "sku": "R25062",
     "price": 22100.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.rasasilver.com/products/ember-gold-cz-necklace-set?variant=gid://shopify/ProductVariant/52682093461801",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_11Feb4528_resized.jpg?v=1771655874"
   },
@@ -11896,15 +11896,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/haripriya-temple-kada?variant=gid://shopify/ProductVariant/52872329429289",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK00247copy_resized.jpg?v=1772784281"
-  },
-  "gid://shopify/ProductVariant/52759908581673": {
-    "product_title": "Antique Kasu Bangles",
-    "variant_title": "Default Title",
-    "sku": "R24608",
-    "price": 50320.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/antique-kasu-bangles?variant=gid://shopify/ProductVariant/52759908581673",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK00283copy_resized.jpg?v=1772791529"
   },
   "gid://shopify/ProductVariant/52797803299113": {
     "product_title": "Navarangi Antique Bangles",
@@ -16555,7 +16546,7 @@
     "variant_title": "Default Title",
     "sku": "R31312",
     "price": 24100.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/necklace-11?variant=gid://shopify/ProductVariant/53308713992489",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_24Jun40186_resized.jpg?v=1783679648"
   },
@@ -19174,7 +19165,7 @@
     "variant_title": "Default Title",
     "sku": "R30484",
     "price": 4300.0,
-    "stock": 38,
+    "stock": 36,
     "url": "https://www.rasasilver.com/products/back-chain?variant=gid://shopify/ProductVariant/53426656870697",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/ChatGPTImageAug24_2026_12_36_13PM.png?v=1787555201"
   },
@@ -39319,6 +39310,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/floralya-stone-bangles?variant=gid://shopify/ProductVariant/52797773447465",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK00175copy_resized.jpg?v=1772790106"
+  },
+  "gid://shopify/ProductVariant/52759908581673": {
+    "product_title": "Antique Kasu Bangles",
+    "variant_title": "Default Title",
+    "sku": "R24608",
+    "price": 50320.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/antique-kasu-bangles?variant=gid://shopify/ProductVariant/52759908581673",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK00283copy_resized.jpg?v=1772791529"
   },
   "gid://shopify/ProductVariant/52797816635689": {
     "product_title": "Luminia Stone Bangles",
