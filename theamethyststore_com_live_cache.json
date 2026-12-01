@@ -35981,15 +35981,6 @@
     "url": "https://www.theamethyststore.com/products/dazzling-stone-pendant?variant=gid://shopify/ProductVariant/47328449757411",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-3439.jpg?v=1760526394"
   },
-  "gid://shopify/ProductVariant/47328453132515": {
-    "product_title": "Chithra Nagas Tikka",
-    "variant_title": "Default Title",
-    "sku": "AMS-109-1926",
-    "price": 6622.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/chithra-nagas-tikka?variant=gid://shopify/ProductVariant/47328453132515",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1926.jpg?v=1760526485"
-  },
   "gid://shopify/ProductVariant/47328546750691": {
     "product_title": "Nasima Stone Pendant",
     "variant_title": "Default Title",
@@ -90179,15 +90170,6 @@
     "url": "https://www.theamethyststore.com/products/varmikaa-stone-studs?variant=gid://shopify/ProductVariant/67595165106403",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16298.jpg?v=1790596681"
   },
-  "gid://shopify/ProductVariant/67595184734435": {
-    "product_title": "Ishvaya  Stone Studs",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-16301",
-    "price": 5773.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/ishvaya-stone-studs?variant=gid://shopify/ProductVariant/67595184734435",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16301.jpg?v=1790596966"
-  },
   "gid://shopify/ProductVariant/67595196530915": {
     "product_title": "Saanvika  Stone Studs",
     "variant_title": "Default Title",
@@ -112067,6 +112049,33 @@
     "url": "https://www.theamethyststore.com/products/divine-majesty-3d-spl-earrings?variant=gid://shopify/ProductVariant/69025046724835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17077.jpg?v=1796107379"
   },
+  "gid://shopify/ProductVariant/69025146011875": {
+    "product_title": "Sacred Tradition 3D SPL Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17076",
+    "price": 12200.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/sacred-tradition-3d-spl-earrings?variant=gid://shopify/ProductVariant/69025146011875",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17076.jpg?v=1796107829"
+  },
+  "gid://shopify/ProductVariant/69025160265955": {
+    "product_title": "Artistic Nagas Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17345",
+    "price": 5178.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/artistic-nagas-earrings?variant=gid://shopify/ProductVariant/69025160265955",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17345_2.jpg?v=1796107899"
+  },
+  "gid://shopify/ProductVariant/69025176387811": {
+    "product_title": "Ethereal Tradition 3D SPL Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17075",
+    "price": 15500.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/ethereal-tradition-3d-spl-earrings?variant=gid://shopify/ProductVariant/69025176387811",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17075.jpg?v=1796108202"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -125467,6 +125476,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/athidhi-short-necklace?variant=gid://shopify/ProductVariant/47328422133987",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-12527.jpg?v=1760523982"
+  },
+  "gid://shopify/ProductVariant/47328453132515": {
+    "product_title": "Chithra Nagas Tikka",
+    "variant_title": "Default Title",
+    "sku": "AMS-109-1926",
+    "price": 6622.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/chithra-nagas-tikka?variant=gid://shopify/ProductVariant/47328453132515",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1926.jpg?v=1760526485"
   },
   "gid://shopify/ProductVariant/47328456048867": {
     "product_title": "Dazzle Glow Stone Pendant",
@@ -158398,6 +158416,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/shine-stone-studs?variant=gid://shopify/ProductVariant/67595088462051",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16294.jpg?v=1790594229"
+  },
+  "gid://shopify/ProductVariant/67595184734435": {
+    "product_title": "Ishvaya  Stone Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-16301",
+    "price": 5773.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/ishvaya-stone-studs?variant=gid://shopify/ProductVariant/67595184734435",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16301.jpg?v=1790596966"
   },
   "gid://shopify/ProductVariant/67595191550179": {
     "product_title": "Rivaara Stone Studs",
