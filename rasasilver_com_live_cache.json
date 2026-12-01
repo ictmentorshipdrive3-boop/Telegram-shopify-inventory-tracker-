@@ -1934,15 +1934,6 @@
     "url": "https://www.rasasilver.com/products/sharvani-pushpam-short-necklace?variant=gid://shopify/ProductVariant/50568979448105",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Untitled-1-10_44be715c-f345-43a1-aa6f-2832f88f5a5b.jpg?v=1751624408"
   },
-  "gid://shopify/ProductVariant/50577043816745": {
-    "product_title": "Pharaoh\u2019s Swan Danglers",
-    "variant_title": "Default Title",
-    "sku": "R9005",
-    "price": 17430.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/pharaoh-s-swan-danglers?variant=gid://shopify/ProductVariant/50577043816745",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Untitled-1_97f4b148-f901-4dcc-b6df-d4ec4120f48a.jpg?v=1754111489"
-  },
   "gid://shopify/ProductVariant/50577170202921": {
     "product_title": "Navakamal CZ Glow Necklace",
     "variant_title": "Default Title",
@@ -4441,7 +4432,7 @@
     "variant_title": "15",
     "sku": "R16089",
     "price": 5100.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.rasasilver.com/products/ring-24?variant=gid://shopify/ProductVariant/52274131534121",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/COMPRESS578.jpg?v=1761284101"
   },
@@ -7090,15 +7081,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/rectarya-nine-gems-bangles?variant=gid://shopify/ProductVariant/52273350213929",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa-10Nov_Sann0100_resized.jpg?v=1763373872"
-  },
-  "gid://shopify/ProductVariant/51864696979753": {
-    "product_title": "Ziryana Sparkle Pendant Set",
-    "variant_title": "Default Title",
-    "sku": "R18612",
-    "price": 6640.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/ziryana-sparkle-pendant-set?variant=gid://shopify/ProductVariant/51864696979753",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Sliver_123Pics_13Nov2427_resized.jpg?v=1763468484"
   },
   "gid://shopify/ProductVariant/51866778763561": {
     "product_title": "Emerald Quadline Necklace Set",
@@ -22472,6 +22454,15 @@
     "url": "https://www.rasasilver.com/products/glimmer-lantern-hangings?variant=gid://shopify/ProductVariant/50576983982377",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/1_e42da89e-1d33-4e07-8c35-adcd0c614092.jpg?v=1754041090"
   },
+  "gid://shopify/ProductVariant/50577043816745": {
+    "product_title": "Pharaoh\u2019s Swan Danglers",
+    "variant_title": "Default Title",
+    "sku": "R9005",
+    "price": 17430.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/pharaoh-s-swan-danglers?variant=gid://shopify/ProductVariant/50577043816745",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Untitled-1_97f4b148-f901-4dcc-b6df-d4ec4120f48a.jpg?v=1754111489"
+  },
   "gid://shopify/ProductVariant/50593006649641": {
     "product_title": "Wristora CZ Watch",
     "variant_title": "Default Title",
@@ -31084,6 +31075,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/oceanique-curve-bracelet-copy?variant=gid://shopify/ProductVariant/51863500095785",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Sliver_123Pics_13Nov2454_resized.jpg?v=1763469575"
+  },
+  "gid://shopify/ProductVariant/51864696979753": {
+    "product_title": "Ziryana Sparkle Pendant Set",
+    "variant_title": "Default Title",
+    "sku": "R18612",
+    "price": 6640.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/ziryana-sparkle-pendant-set?variant=gid://shopify/ProductVariant/51864696979753",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Sliver_123Pics_13Nov2427_resized.jpg?v=1763468484"
   },
   "gid://shopify/ProductVariant/51865052119337": {
     "product_title": "Ruby Ziana Pendant Set",
