@@ -14854,7 +14854,7 @@
     "variant_title": "Default Title",
     "sku": "1732",
     "price": 2499.0,
-    "stock": 52,
+    "stock": 51,
     "url": "https://www.daivik.in/products/kemp-elephant-ruby-green-jhumkas?variant=gid://shopify/ProductVariant/47673302089950",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/8BD2EFA3-89DB-40AC-8B70-F4B67A70CB2C.jpg?v=1763014358"
   },
@@ -15820,15 +15820,6 @@
     "stock": 21,
     "url": "https://www.daivik.in/products/balaji-and-lakshmi-meenakari-necklace-with-jhumkas?variant=gid://shopify/ProductVariant/47854361673950",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/04666D31-0DF6-4C94-BB3D-D36A798B60DB.jpg?v=1769168259"
-  },
-  "gid://shopify/ProductVariant/47856146415838": {
-    "product_title": "Symmetric Lakshmi Coin Necklace with Earrings",
-    "variant_title": "Default Title",
-    "sku": "1353",
-    "price": 2499.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/symmetric-lakshmi-coin-necklace-with-earrings?variant=gid://shopify/ProductVariant/47856146415838",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/A4C1A805-9F89-4C6A-9237-2131C84DC8B3.jpg?v=1769262767"
   },
   "gid://shopify/ProductVariant/47858169479390": {
     "product_title": "Simple Floral Antique Bugadi in 2 Colours",
@@ -19912,7 +19903,7 @@
     "variant_title": "Default Title",
     "sku": "D26054",
     "price": 6199.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26054?variant=gid://shopify/ProductVariant/49149626122462",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6364_b15fb8c1-dd21-4981-af64-9371df716853.jpg?v=1791223047"
   },
@@ -32398,6 +32389,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/premium-antique-nagasi-short-jada-billai?variant=gid://shopify/ProductVariant/47854606090462",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/2CAA43E4-0187-4EA1-98A7-529EE88A34DE.jpg?v=1769187302"
+  },
+  "gid://shopify/ProductVariant/47856146415838": {
+    "product_title": "Symmetric Lakshmi Coin Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "1353",
+    "price": 2499.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/symmetric-lakshmi-coin-necklace-with-earrings?variant=gid://shopify/ProductVariant/47856146415838",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/A4C1A805-9F89-4C6A-9237-2131C84DC8B3.jpg?v=1769262767"
   },
   "gid://shopify/ProductVariant/47856914628830": {
     "product_title": "Pure Kemp Brass Ruby Green Jhumka with Mattals",
