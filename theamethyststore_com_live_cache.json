@@ -2636,15 +2636,6 @@
     "url": "https://www.theamethyststore.com/products/dhanya-ring?variant=gid://shopify/ProductVariant/43564993183971",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-101-0379.jpg?v=1669006901"
   },
-  "gid://shopify/ProductVariant/43548422275299": {
-    "product_title": "Classy Ring",
-    "variant_title": "14",
-    "sku": "AMS-101-0380-14\"",
-    "price": 1300.0,
-    "stock": 2,
-    "url": "https://www.theamethyststore.com/products/classy-ring?variant=gid://shopify/ProductVariant/43548422275299",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-101-0380.jpg?v=1669007907"
-  },
   "gid://shopify/ProductVariant/43548424798435": {
     "product_title": "Unisia Ring",
     "variant_title": "10",
@@ -111023,6 +111014,15 @@
     "url": "https://www.theamethyststore.com/products/artistic-ring?variant=gid://shopify/ProductVariant/43565646250211",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-101-0363.jpg?v=1668853750"
   },
+  "gid://shopify/ProductVariant/43548422275299": {
+    "product_title": "Classy Ring",
+    "variant_title": "14",
+    "sku": "AMS-101-0380-14\"",
+    "price": 1300.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/classy-ring?variant=gid://shopify/ProductVariant/43548422275299",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-101-0380.jpg?v=1669007907"
+  },
   "gid://shopify/ProductVariant/46970867253475": {
     "product_title": "Ivana Ring",
     "variant_title": "8",
@@ -157638,7 +157638,7 @@
     "product_title": "Grandeur Serene 3D SPL Choker Set",
     "variant_title": "Default Title",
     "sku": "AMS-102-19106",
-    "price": 13900.0,
+    "price": 74300.0,
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/grandeur-serene-3d-spl-choker-set?variant=gid://shopify/ProductVariant/67749980635363",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19106.jpg?v=1792483492"
