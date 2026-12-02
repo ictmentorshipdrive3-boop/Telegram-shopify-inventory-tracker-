@@ -3842,15 +3842,6 @@
     "url": "https://www.theamethyststore.com/products/malini-stone-necklace?variant=gid://shopify/ProductVariant/43827044647139",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-4308.jpg?v=1683122047"
   },
-  "gid://shopify/ProductVariant/43846038814947": {
-    "product_title": "Karunika Victorian Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-4334",
-    "price": 104000.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/karunika-victorian-necklace-set?variant=gid://shopify/ProductVariant/43846038814947",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-4334_fdae43c3-f548-48dc-8210-71f61a140f42.jpg?v=1736594839"
-  },
   "gid://shopify/ProductVariant/43847993327843": {
     "product_title": "Aarvika Nagas Long Necklace",
     "variant_title": "Default Title",
@@ -25915,7 +25906,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-9404",
     "price": 11248.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/anbini-deep-nagas-earrings?variant=gid://shopify/ProductVariant/47059170427107",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-9404.jpg?v=1756021585"
   },
@@ -66513,7 +66504,7 @@
     "product_title": "Dazzle Divine 3D Spl Short Necklace Set",
     "variant_title": "Default Title",
     "sku": "AMS-102-17094",
-    "price": 92100.0,
+    "price": 92000.0,
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/dazzle-divine-3d-spl-short-necklace?variant=gid://shopify/ProductVariant/49430274769123",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17094_2a1a0305-a04d-47b0-9a22-e8ec0e09bbdf.jpg?v=1789296482"
@@ -111517,6 +111508,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/copy-of-deetya-single-bangle?variant=gid://shopify/ProductVariant/43824294920419",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-0882.jpg?v=1682853040"
+  },
+  "gid://shopify/ProductVariant/43846038814947": {
+    "product_title": "Karunika Victorian Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-4334",
+    "price": 104000.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/karunika-victorian-necklace-set?variant=gid://shopify/ProductVariant/43846038814947",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-4334_fdae43c3-f548-48dc-8210-71f61a140f42.jpg?v=1736594839"
   },
   "gid://shopify/ProductVariant/43852577734883": {
     "product_title": "Mishti Stone Ring",
