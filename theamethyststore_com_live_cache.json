@@ -52901,15 +52901,6 @@
     "url": "https://www.theamethyststore.com/products/avikam-pair-bangles-4?variant=gid://shopify/ProductVariant/49678903181539",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3118.jpg?v=1776854826"
   },
-  "gid://shopify/ProductVariant/49678903214307": {
-    "product_title": "Gleaming Avikam Pair Bangles",
-    "variant_title": "2.4\"",
-    "sku": "AMS-107-3117-2.4\"",
-    "price": 71200.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/avikam-pair-bangles-5?variant=gid://shopify/ProductVariant/49678903214307",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3117.jpg?v=1776857510"
-  },
   "gid://shopify/ProductVariant/48860816998627": {
     "product_title": "Shivya Nagas Pendant",
     "variant_title": "Default Title",
@@ -65317,7 +65308,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-104-4679",
     "price": 9000.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.theamethyststore.com/products/diamond-design-pendant-24?variant=gid://shopify/ProductVariant/49415057473763",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4679.jpg?v=1784203560"
   },
@@ -110222,6 +110213,15 @@
     "url": "https://www.theamethyststore.com/products/dazzle-kundan-jada-billa?variant=gid://shopify/ProductVariant/69036486787299",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-1038-chaand.jpg?v=1796193903"
   },
+  "gid://shopify/ProductVariant/69036534923491": {
+    "product_title": "Karishma Kundan Jada Billa",
+    "variant_title": "Chandran",
+    "sku": "AMS-112-1039-chaand",
+    "price": 3311.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/karishma-kundan-jada-billa?variant=gid://shopify/ProductVariant/69036534923491",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-1039-chaand.jpg?v=1796194346"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -129549,7 +129549,7 @@
     "product_title": "Majestic Nagas Long Necklace",
     "variant_title": "Default Title",
     "sku": "AMS-102-14718",
-    "price": 93633.0,
+    "price": 83808.0,
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/majestic-nagas-long-necklace-1?variant=gid://shopify/ProductVariant/48033687437539",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-14718.jpg?v=1770532840"
@@ -133864,6 +133864,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/fabulous-kundan-oddiyanam?variant=gid://shopify/ProductVariant/48860226978019",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0883.jpg?v=1776854141"
+  },
+  "gid://shopify/ProductVariant/49678903214307": {
+    "product_title": "Gleaming Avikam Pair Bangles",
+    "variant_title": "2.4\"",
+    "sku": "AMS-107-3117-2.4\"",
+    "price": 71200.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/avikam-pair-bangles-5?variant=gid://shopify/ProductVariant/49678903214307",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3117.jpg?v=1776857510"
   },
   "gid://shopify/ProductVariant/48868904567011": {
     "product_title": "Perumal Nagas Pendant",
