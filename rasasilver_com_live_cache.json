@@ -15268,7 +15268,7 @@
     "variant_title": "2.9",
     "sku": "R29428",
     "price": 21420.0,
-    "stock": 1,
+    "stock": 2,
     "url": "https://www.rasasilver.com/products/infinite-spark-stone-bangles?variant=gid://shopify/ProductVariant/53283855073577",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_29May1628_resized_3cff62c6-ac41-4042-ae4f-9d2fc8a019b8.jpg?v=1782197259"
   },
@@ -20087,6 +20087,15 @@
     "url": "https://www.rasasilver.com/products/morraj-maang-tikka?variant=gid://shopify/ProductVariant/54216946778409",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_22Sep60691.jpg?v=1790836531"
   },
+  "gid://shopify/ProductVariant/54219013947689": {
+    "product_title": "Gulvanthi Kundan Bangles",
+    "variant_title": "Default Title",
+    "sku": "R34987",
+    "price": 42925.0,
+    "stock": 1,
+    "url": "https://www.rasasilver.com/products/gulvanthi-kundan-bangles?variant=gid://shopify/ProductVariant/54219013947689",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_14Sep60011_8be3852c-0321-4063-9e8b-7c5cd7a46fe8.jpg?v=1790145285"
+  },
   "gid://shopify/ProductVariant/54219025580329": {
     "product_title": "Vasudha Temple Maang Tikka",
     "variant_title": "Default Title",
@@ -21779,6 +21788,15 @@
     "url": "https://www.rasasilver.com/products/stone-necklace?variant=gid://shopify/ProductVariant/67849888825641",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R39784.jpg?v=1795500843"
   },
+  "gid://shopify/ProductVariant/67849889022249": {
+    "product_title": "Shreepranavi  Temple Necklace",
+    "variant_title": "Default Title",
+    "sku": "R39786",
+    "price": 83555.0,
+    "stock": 1,
+    "url": "https://www.rasasilver.com/products/lakshmi-necklace-1?variant=gid://shopify/ProductVariant/67849889022249",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R39786.jpg?v=1795500815"
+  },
   "gid://shopify/ProductVariant/67849889284393": {
     "product_title": "Varnisha Temple Necklace",
     "variant_title": "Default Title",
@@ -21787,6 +21805,15 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/stone-necklace-1?variant=gid://shopify/ProductVariant/67849889284393",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R39789.jpg?v=1795500780"
+  },
+  "gid://shopify/ProductVariant/67849889513769": {
+    "product_title": "Madhavi Temple Necklace",
+    "variant_title": "Default Title",
+    "sku": "R39795",
+    "price": 58650.0,
+    "stock": 1,
+    "url": "https://www.rasasilver.com/products/temple-necklace-8?variant=gid://shopify/ProductVariant/67849889513769",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R39795.jpg?v=1795500760"
   },
   "gid://shopify/ProductVariant/49817219170601": {
     "product_title": "Floral Gemstone Necklace",
@@ -49256,15 +49283,6 @@
     "url": "https://www.rasasilver.com/products/shyamal-maang-tikka?variant=gid://shopify/ProductVariant/54218894082345",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_22Sep60697_f7d73d31-c272-4217-a455-bc27830c4827.jpg?v=1790839283"
   },
-  "gid://shopify/ProductVariant/54219013947689": {
-    "product_title": "Gulvanthi Kundan Bangles",
-    "variant_title": "Default Title",
-    "sku": "R34987",
-    "price": 42925.0,
-    "stock": 0,
-    "url": "https://www.rasasilver.com/products/gulvanthi-kundan-bangles?variant=gid://shopify/ProductVariant/54219013947689",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_14Sep60011_8be3852c-0321-4063-9e8b-7c5cd7a46fe8.jpg?v=1790145285"
-  },
   "gid://shopify/ProductVariant/54219120869673": {
     "product_title": "Dhanvika Temple Maang Tikka",
     "variant_title": "Default Title",
@@ -50092,23 +50110,5 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/temple-necklace-7?variant=gid://shopify/ProductVariant/67849888760105",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R39783.jpg?v=1795500863"
-  },
-  "gid://shopify/ProductVariant/67849889022249": {
-    "product_title": "Shreepranavi  Temple Necklace",
-    "variant_title": "Default Title",
-    "sku": "R39786",
-    "price": 83555.0,
-    "stock": 0,
-    "url": "https://www.rasasilver.com/products/lakshmi-necklace-1?variant=gid://shopify/ProductVariant/67849889022249",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R39786.jpg?v=1795500815"
-  },
-  "gid://shopify/ProductVariant/67849889513769": {
-    "product_title": "Madhavi Temple Necklace",
-    "variant_title": "Default Title",
-    "sku": "R39795",
-    "price": 58650.0,
-    "stock": 0,
-    "url": "https://www.rasasilver.com/products/temple-necklace-8?variant=gid://shopify/ProductVariant/67849889513769",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R39795.jpg?v=1795500760"
   }
 }
