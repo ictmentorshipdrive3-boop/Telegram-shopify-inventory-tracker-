@@ -90665,15 +90665,6 @@
     "url": "https://www.theamethyststore.com/products/zivara-avikam-short-necklace-set?variant=gid://shopify/ProductVariant/67651864953059",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18725.jpg?v=1791540545"
   },
-  "gid://shopify/ProductVariant/67651891691747": {
-    "product_title": "Vamika Diamond Design Short Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-18730",
-    "price": 116200.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/vamika-diamond-design-short-necklace-set?variant=gid://shopify/ProductVariant/67651891691747",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18730.jpg?v=1791540933"
-  },
   "gid://shopify/ProductVariant/67651892707555": {
     "product_title": "Shining Ornate Moissanite Pair Bangles",
     "variant_title": "2.6",
@@ -110322,7 +110313,7 @@
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5901.jpg?v=1796199280"
   },
   "gid://shopify/ProductVariant/69037865074915": {
-    "product_title": "Graceful Kundan Pendant",
+    "product_title": "Radiant Glow Kundan Pendant",
     "variant_title": "Default Title",
     "sku": "AMS-104-5902",
     "price": 4438.0,
@@ -110599,6 +110590,15 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/delight-kundan-ring?variant=gid://shopify/ProductVariant/69046250963171",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2457.jpg?v=1796215173"
+  },
+  "gid://shopify/ProductVariant/69046364864739": {
+    "product_title": "Prashitha Kundan Ring",
+    "variant_title": "Default Title",
+    "sku": "AMS-101-2458",
+    "price": 4500.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/prashitha-kundan-ring?variant=gid://shopify/ProductVariant/69046364864739",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2458.jpg?v=1796216028"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
@@ -157372,6 +157372,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/dazzling-moissanite-studs?variant=gid://shopify/ProductVariant/67651851714787",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16527.jpg?v=1791539363"
+  },
+  "gid://shopify/ProductVariant/67651891691747": {
+    "product_title": "Vamika Diamond Design Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-18730",
+    "price": 116200.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/vamika-diamond-design-short-necklace-set?variant=gid://shopify/ProductVariant/67651891691747",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18730.jpg?v=1791540933"
   },
   "gid://shopify/ProductVariant/67652642898147": {
     "product_title": "Majestic Craft Diamond Design Choker",
