@@ -39734,6 +39734,15 @@
     "url": "https://www.theamethyststore.com/products/vanasha-nagas-short-necklace?variant=gid://shopify/ProductVariant/47739662237923",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13478.jpg?v=1765884279"
   },
+  "gid://shopify/ProductVariant/47739696578787": {
+    "product_title": "Blissful Long Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-13487",
+    "price": 111119.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/blissful-long-necklace?variant=gid://shopify/ProductVariant/47739696578787",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13487.jpg?v=1765885562"
+  },
   "gid://shopify/ProductVariant/47739763032291": {
     "product_title": "Nethra Jhumkas",
     "variant_title": "Default Title",
@@ -40606,15 +40615,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/stone-short-necklace-10?variant=gid://shopify/ProductVariant/47794518032611",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13627.jpg?v=1767622225"
-  },
-  "gid://shopify/ProductVariant/47794542870755": {
-    "product_title": "Amrutha Stone Long Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-13577",
-    "price": 84081.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/amrutha-stone-long-necklace?variant=gid://shopify/ProductVariant/47794542870755",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13577.jpg?v=1767622912"
   },
   "gid://shopify/ProductVariant/47797060337891": {
     "product_title": "Classic Nagas Pair Bangles",
@@ -66419,6 +66419,15 @@
     "url": "https://www.theamethyststore.com/products/victorian-studs-11?variant=gid://shopify/ProductVariant/49426887540963",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-14996.jpg?v=1784468906"
   },
+  "gid://shopify/ProductVariant/49426891342051": {
+    "product_title": "Alluring Victorian Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-17020",
+    "price": 73000.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/alluring-victorian-short-necklace-set?variant=gid://shopify/ProductVariant/49426891342051",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17020.jpg?v=1791548414"
+  },
   "gid://shopify/ProductVariant/49426892062947": {
     "product_title": "Ethereal Shine Victorian Short Necklace Set",
     "variant_title": "Default Title",
@@ -76854,8 +76863,8 @@
     "product_title": "Glowing Victorian Short Necklace Set",
     "variant_title": "Default Title",
     "sku": "AMS-102-17513",
-    "price": 73300.0,
-    "stock": 1,
+    "price": 79700.0,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/glowing-victorian-short-necklace-set-1?variant=gid://shopify/ProductVariant/49562954760419",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17513.jpg?v=1787212521"
   },
@@ -90886,7 +90895,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-18733",
     "price": 102800.0,
-    "stock": 1,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/aarna-diamond-design-long-necklace?variant=gid://shopify/ProductVariant/67652734025955",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18733.jpg?v=1791547098"
   },
@@ -110159,6 +110168,24 @@
     "url": "https://www.theamethyststore.com/products/commendable-kundan-short-necklace?variant=gid://shopify/ProductVariant/69036214845667",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19531.jpg?v=1796191648"
   },
+  "gid://shopify/ProductVariant/69036306104547": {
+    "product_title": "Admirable Kundan Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-19535",
+    "price": 21831.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/admirable-kundan-short-necklace-set?variant=gid://shopify/ProductVariant/69036306104547",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19535.jpg?v=1796192311"
+  },
+  "gid://shopify/ProductVariant/69036368789731": {
+    "product_title": "Glorious Kundan Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-19532",
+    "price": 15816.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/glorious-kundan-short-necklace?variant=gid://shopify/ProductVariant/69036368789731",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19532.jpg?v=1796192868"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -125756,15 +125783,6 @@
     "url": "https://www.theamethyststore.com/products/janani-nagas-short-necklace?variant=gid://shopify/ProductVariant/47739638907107",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13476.jpg?v=1765883693"
   },
-  "gid://shopify/ProductVariant/47739696578787": {
-    "product_title": "Blissful Long Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-13487",
-    "price": 111119.0,
-    "stock": 0,
-    "url": "https://www.theamethyststore.com/products/blissful-long-necklace?variant=gid://shopify/ProductVariant/47739696578787",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13487.jpg?v=1765885562"
-  },
   "gid://shopify/ProductVariant/47739706736867": {
     "product_title": "Yarani Short Necklace",
     "variant_title": "Default Title",
@@ -126367,6 +126385,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/gleaming-stone-short-necklace-1?variant=gid://shopify/ProductVariant/47794512003299",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13607.jpg?v=1767621636"
+  },
+  "gid://shopify/ProductVariant/47794542870755": {
+    "product_title": "Amrutha Stone Long Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-13577",
+    "price": 84081.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/amrutha-stone-long-necklace?variant=gid://shopify/ProductVariant/47794542870755",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13577.jpg?v=1767622912"
   },
   "gid://shopify/ProductVariant/47797087240419": {
     "product_title": "Shikarikha Nagas Pair Bangles",
@@ -145663,15 +145690,6 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/captivating-victorian-short-necklace-set?variant=gid://shopify/ProductVariant/49426887213283",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17019.jpg?v=1791548413"
-  },
-  "gid://shopify/ProductVariant/49426891342051": {
-    "product_title": "Alluring Victorian Short Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-17020",
-    "price": 77100.0,
-    "stock": 0,
-    "url": "https://www.theamethyststore.com/products/alluring-victorian-short-necklace-set?variant=gid://shopify/ProductVariant/49426891342051",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17020.jpg?v=1791548414"
   },
   "gid://shopify/ProductVariant/49426897961187": {
     "product_title": "Elegant Victorian Studs",
