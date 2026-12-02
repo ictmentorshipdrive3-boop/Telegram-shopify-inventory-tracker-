@@ -10682,15 +10682,6 @@
     "url": "https://www.theamethyststore.com/products/philominal-victorian-jhumkas?variant=gid://shopify/ProductVariant/45598118609123",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-6763.jpg?v=1728386238"
   },
-  "gid://shopify/ProductVariant/45598139023587": {
-    "product_title": "Glory Victorian Earrings",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-6765",
-    "price": 16500.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/glory-victorian-earrings?variant=gid://shopify/ProductVariant/45598139023587",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-6765.jpg?v=1728387133"
-  },
   "gid://shopify/ProductVariant/45598155342051": {
     "product_title": "Prajwik Victorian Jhumkas",
     "variant_title": "Default Title",
@@ -101911,7 +101902,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-19417",
     "price": 10900.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.theamethyststore.com/products/sacred-majesty-hasli-short-necklace?variant=gid://shopify/ProductVariant/68566476226787",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19417.jpg?v=1794566949"
   },
@@ -114091,6 +114082,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/ganesha-victorian-necklace?variant=gid://shopify/ProductVariant/45597985833187",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/DSC07997.jpg?v=1729833624"
+  },
+  "gid://shopify/ProductVariant/45598139023587": {
+    "product_title": "Glory Victorian Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-6765",
+    "price": 16500.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/glory-victorian-earrings?variant=gid://shopify/ProductVariant/45598139023587",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-6765.jpg?v=1728387133"
   },
   "gid://shopify/ProductVariant/45598325080291": {
     "product_title": "Lakshana Kundan Oddiyanam",
