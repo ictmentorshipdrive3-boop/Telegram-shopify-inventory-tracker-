@@ -7622,15 +7622,6 @@
     "url": "https://www.rasasilver.com/products/victorian-crownline-bangles?variant=gid://shopify/ProductVariant/52209662230825",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0243copy_resized_8c288210-5b1a-4972-a019-5487c16279c3.jpg?v=1764656009"
   },
-  "gid://shopify/ProductVariant/52208821141801": {
-    "product_title": "Oval Aurora Trilight Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "R20178",
-    "price": 38320.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/oval-aurora-trilight-necklace-set?variant=gid://shopify/ProductVariant/52208821141801",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0340copy_resized_8415981f-e2c7-49e8-8bfe-2fcff7976150.jpg?v=1764659093"
-  },
   "gid://shopify/ProductVariant/52208831889705": {
     "product_title": "Oval Pear Trishine Necklace Set",
     "variant_title": "Default Title",
@@ -11752,15 +11743,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/flory-navar-stone-kada?variant=gid://shopify/ProductVariant/52871896891689",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK00252copy_resized.jpg?v=1772783277"
-  },
-  "gid://shopify/ProductVariant/52759388815657": {
-    "product_title": "Ganesha Temple Kada",
-    "variant_title": "Default Title",
-    "sku": "R25805",
-    "price": 19380.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/temple-kada?variant=gid://shopify/ProductVariant/52759388815657",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK00240copy_resized_1.jpg?v=1772784178"
   },
   "gid://shopify/ProductVariant/52872329429289": {
     "product_title": "Haripriya Temple Kada",
@@ -32390,6 +32372,15 @@
     "url": "https://www.rasasilver.com/products/lotus-victoria-crest-studs?variant=gid://shopify/ProductVariant/52208767140137",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0401copy_resized.jpg?v=1764658449"
   },
+  "gid://shopify/ProductVariant/52208821141801": {
+    "product_title": "Oval Aurora Trilight Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "R20178",
+    "price": 38320.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/oval-aurora-trilight-necklace-set?variant=gid://shopify/ProductVariant/52208821141801",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0340copy_resized_8415981f-e2c7-49e8-8bfe-2fcff7976150.jpg?v=1764659093"
+  },
   "gid://shopify/ProductVariant/52208840900905": {
     "product_title": "Oval Brillancia Cz Necklace",
     "variant_title": "Default Title",
@@ -39265,6 +39256,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/stone-kada-1?variant=gid://shopify/ProductVariant/52759387144489",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK00264_copy_resized_1.jpg?v=1772783342"
+  },
+  "gid://shopify/ProductVariant/52759388815657": {
+    "product_title": "Ganesha Temple Kada",
+    "variant_title": "Default Title",
+    "sku": "R25805",
+    "price": 19380.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/temple-kada?variant=gid://shopify/ProductVariant/52759388815657",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK00240copy_resized_1.jpg?v=1772784178"
   },
   "gid://shopify/ProductVariant/52872329396521": {
     "product_title": "Haripriya Temple Kada",
