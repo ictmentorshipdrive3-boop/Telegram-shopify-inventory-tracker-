@@ -940,7 +940,7 @@
     "variant_title": "Default Title",
     "sku": "736",
     "price": 1099.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.daivik.in/products/simple-white-stone-necklace-with-earrings?variant=gid://shopify/ProductVariant/40203575951513",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_8b1c8a90-8d5b-4c35-bd95-ff4f505efc25.jpg?v=1622218979"
   },
@@ -1012,7 +1012,7 @@
     "variant_title": "2",
     "sku": "756",
     "price": 699.0,
-    "stock": 22,
+    "stock": 21,
     "url": "https://www.daivik.in/products/traditional-teeka-in-2-variants-1?variant=gid://shopify/ProductVariant/40399475310745",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_0066045a-8bf2-4b6c-b69e-6d4d3128735b.jpg?v=1624462201"
   },
@@ -3325,7 +3325,7 @@
     "variant_title": "1.",
     "sku": "596",
     "price": 999.0,
-    "stock": 19,
+    "stock": 18,
     "url": "https://www.daivik.in/products/a-44?variant=gid://shopify/ProductVariant/44131700048094",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_091bb76a-2a60-4347-9eeb-5949c7a4d549.heic?v=1680874629"
   },
@@ -14431,7 +14431,7 @@
     "variant_title": "Combo of Short & long Haram",
     "sku": "598",
     "price": 5499.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/butta-antique-jadau-necklace-set-price-for-each?variant=gid://shopify/ProductVariant/47583155486942",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/8995336F-3AD7-454D-BC03-490A54366A40.jpg?v=1759505403"
   },
@@ -22912,15 +22912,6 @@
     "stock": 26,
     "url": "https://www.daivik.in/products/moissanite-ad-earrings-studs-with-mattal?variant=gid://shopify/ProductVariant/49503841616094",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8975.jpg?v=1795708199"
-  },
-  "gid://shopify/ProductVariant/49508955554014": {
-    "product_title": "Simple Pearl AD Necklace with Earrings",
-    "variant_title": "Default Title",
-    "sku": "897",
-    "price": 799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/simple-pearl-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/49508955554014",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-5DD03094-E8B4-429B-9449-F750771B2A77-L0-001.jpg?v=1795780230"
   },
   "gid://shopify/ProductVariant/49509605867742": {
     "product_title": "Laksmhi Kemp Manga Long Haram with Earrings",
@@ -36439,6 +36430,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/diamond-look-alike-mop-chain?variant=gid://shopify/ProductVariant/49483316003038",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-62A74A19-DB99-4070-BF34-F51383B1E1D7-L0-001.jpg?v=1795280774"
+  },
+  "gid://shopify/ProductVariant/49508955554014": {
+    "product_title": "Simple Pearl AD Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "897",
+    "price": 799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/simple-pearl-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/49508955554014",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-5DD03094-E8B4-429B-9449-F750771B2A77-L0-001.jpg?v=1795780230"
   },
   "gid://shopify/ProductVariant/49523771801822": {
     "product_title": "Kid's Lakshmi Bangle Combo",
