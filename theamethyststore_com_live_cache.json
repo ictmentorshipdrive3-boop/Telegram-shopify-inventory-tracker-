@@ -46129,7 +46129,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-13787",
     "price": 17000.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/orango-beads-necklace?variant=gid://shopify/ProductVariant/48020310819043",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13787.jpg?v=1770442038"
   },
@@ -67409,15 +67409,6 @@
     "url": "https://www.theamethyststore.com/products/moissanite-choker-set?variant=gid://shopify/ProductVariant/49442597437667",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17117.jpg?v=1784887954"
   },
-  "gid://shopify/ProductVariant/49442598387939": {
-    "product_title": "Kiara Moissanite Short Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-17130",
-    "price": 39800.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/kiara-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/49442598387939",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17130.jpg?v=1784887963"
-  },
   "gid://shopify/ProductVariant/49442699378915": {
     "product_title": "Lumiyaa Moissanite Short Necklace Set",
     "variant_title": "Default Title",
@@ -72715,7 +72706,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-15610",
     "price": 43900.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/glitz-moissanite-jhumkas-1?variant=gid://shopify/ProductVariant/49524549681379",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15610.jpg?v=1786530455"
   },
@@ -88882,15 +88873,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/ravikaa-oxidised-pair-bangles?variant=gid://shopify/ProductVariant/67614861230307",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3673-2.6.jpg?v=1790925965"
-  },
-  "gid://shopify/ProductVariant/67614872436963": {
-    "product_title": "Celebratory Moissanite Short Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-18629",
-    "price": 78600.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/celebratory-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/67614872436963",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18629.jpg?v=1790926421"
   },
   "gid://shopify/ProductVariant/67614873223395": {
     "product_title": "Vibrant Nagas Drops",
@@ -146987,6 +146969,15 @@
     "url": "https://www.theamethyststore.com/products/divyora-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/49442594259171",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17128.jpg?v=1784887337"
   },
+  "gid://shopify/ProductVariant/49442598387939": {
+    "product_title": "Kiara Moissanite Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-17130",
+    "price": 39800.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/kiara-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/49442598387939",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17130.jpg?v=1784887963"
+  },
   "gid://shopify/ProductVariant/49442628632803": {
     "product_title": "Yalisha Moissanite Short Necklace Set",
     "variant_title": "Default Title",
@@ -157138,6 +157129,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/zintha-moissanite-pair-bangles?variant=gid://shopify/ProductVariant/67614854381795",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3719-2.6.jpg?v=1790925554"
+  },
+  "gid://shopify/ProductVariant/67614872436963": {
+    "product_title": "Celebratory Moissanite Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-18629",
+    "price": 78600.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/celebratory-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/67614872436963",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18629.jpg?v=1790926421"
   },
   "gid://shopify/ProductVariant/67614880858339": {
     "product_title": "Willow Hook Drops",
