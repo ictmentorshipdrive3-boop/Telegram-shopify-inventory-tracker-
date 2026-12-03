@@ -6286,7 +6286,7 @@
     "variant_title": "2.6",
     "sku": "704",
     "price": 799.0,
-    "stock": 11,
+    "stock": 10,
     "url": "https://www.daivik.in/products/victorian-purple-stone-bangles?variant=gid://shopify/ProductVariant/45478432375006",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/A2948A63-060F-4461-BABF-F2E9B6955E2A.jpg?v=1717337721"
   },
@@ -9607,7 +9607,7 @@
     "variant_title": "Default Title",
     "sku": "1216",
     "price": 699.0,
-    "stock": 18,
+    "stock": 17,
     "url": "https://www.daivik.in/products/ad-hasli-ruby-green-necklace-with-balis?variant=gid://shopify/ProductVariant/46285166837982",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/1BCD5492-A557-4AD2-B765-B7F0B3AF0179.jpg?v=1780728443"
   },
@@ -11893,7 +11893,7 @@
     "variant_title": "Default Title",
     "sku": "1657",
     "price": 599.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.daivik.in/products/flexible-kerala-leaf-kada-price-for-2-pcs?variant=gid://shopify/ProductVariant/47459274588382",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/FC6A44DF-7F08-4B4E-8216-5C795B37BB54.jpg?v=1755666643"
   },
@@ -18868,7 +18868,7 @@
     "variant_title": "Default Title",
     "sku": "1238",
     "price": 1099.0,
-    "stock": 26,
+    "stock": 25,
     "url": "https://www.daivik.in/products/elakkathali-gold-finish-choker-with-backchain?variant=gid://shopify/ProductVariant/48519024181470",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3F8CA7E3-AF8B-44DE-B3E3-8A92E5E3EC2A.jpg?v=1785339439"
   },
@@ -20572,15 +20572,6 @@
     "stock": 5,
     "url": "https://www.daivik.in/products/diwali-sale-earrings-d26371?variant=gid://shopify/ProductVariant/49162130161886",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6705.jpg?v=1791444780"
-  },
-  "gid://shopify/ProductVariant/49162130751710": {
-    "product_title": "Diwali Sale Earrings D26372",
-    "variant_title": "Green",
-    "sku": "D26372",
-    "price": 549.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/diwali-sale-earrings-d26372?variant=gid://shopify/ProductVariant/49162130751710",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6712.jpg?v=1791444790"
   },
   "gid://shopify/ProductVariant/49162130784478": {
     "product_title": "Diwali Sale Earrings D26372",
@@ -22660,15 +22651,6 @@
     "stock": 5,
     "url": "https://www.daivik.in/products/ghungroo-beads-flexible-kada-freesize?variant=gid://shopify/ProductVariant/49396528611550",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5683.jpg?v=1794326331"
-  },
-  "gid://shopify/ProductVariant/49428003848414": {
-    "product_title": "AD Droplet Earrings",
-    "variant_title": "Default Title",
-    "sku": "2015",
-    "price": 499.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/ad-droplet-earrings?variant=gid://shopify/ProductVariant/49428003848414",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-BC294F45-13B3-4C08-8361-0016035795E5-L0-001.jpg?v=1794500826"
   },
   "gid://shopify/ProductVariant/49444262543582": {
     "product_title": "Antique Temple Lakshmi Rice Pearl Necklace with Earrings",
@@ -35243,6 +35225,15 @@
     "url": "https://www.daivik.in/products/diwali-sale-earrings-d26368?variant=gid://shopify/ProductVariant/49162128359646",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6698.jpg?v=1791444723"
   },
+  "gid://shopify/ProductVariant/49162130751710": {
+    "product_title": "Diwali Sale Earrings D26372",
+    "variant_title": "Green",
+    "sku": "D26372",
+    "price": 549.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/diwali-sale-earrings-d26372?variant=gid://shopify/ProductVariant/49162130751710",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6712.jpg?v=1791444790"
+  },
   "gid://shopify/ProductVariant/49162131407070": {
     "product_title": "Diwali Sale Earrings D26373",
     "variant_title": "Green",
@@ -36718,6 +36709,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/untitled-oct24_09-41-32?variant=gid://shopify/ProductVariant/49275794030814",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4BD7C784-014B-41FA-9BD4-54980C153E51.jpg?v=1792840599"
+  },
+  "gid://shopify/ProductVariant/49428003848414": {
+    "product_title": "AD Droplet Earrings",
+    "variant_title": "Default Title",
+    "sku": "2015",
+    "price": 499.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/ad-droplet-earrings?variant=gid://shopify/ProductVariant/49428003848414",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-BC294F45-13B3-4C08-8361-0016035795E5-L0-001.jpg?v=1794500826"
   },
   "gid://shopify/ProductVariant/49477109383390": {
     "product_title": "Asthapelu Ghungroo Beads Pearl Choker with Earrings",
