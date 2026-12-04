@@ -85171,7 +85171,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-105-2229",
     "price": 28278.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/niharika-nagas-chain?variant=gid://shopify/ProductVariant/49778760876259",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2229.jpg?v=1789912327"
   },
@@ -91997,15 +91997,6 @@
     "url": "https://www.theamethyststore.com/products/traditional-3d-spl-pendant-1?variant=gid://shopify/ProductVariant/67666248630499",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5465.jpg?v=1791811160"
   },
-  "gid://shopify/ProductVariant/67666248663267": {
-    "product_title": "Divine Aura 3D Spl Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-5469",
-    "price": 14900.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/divine-aura-3d-spl-pendant?variant=gid://shopify/ProductVariant/67666248663267",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5469.jpg?v=1791811169"
-  },
   "gid://shopify/ProductVariant/67666271142115": {
     "product_title": "Stunning Look 3D Spl Pendant",
     "variant_title": "Default Title",
@@ -95065,15 +95056,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/yazhika-nagas-bracelet?variant=gid://shopify/ProductVariant/67759541289187",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1568.jpg?v=1792565662"
-  },
-  "gid://shopify/ProductVariant/67759560851683": {
-    "product_title": "Yaalisa Nagas Bracelet",
-    "variant_title": "Default Title",
-    "sku": "AMS-103-1569",
-    "price": 15507.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/yaalisa-nagas-bracelet?variant=gid://shopify/ProductVariant/67759560851683",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1569.jpg?v=1792565836"
   },
   "gid://shopify/ProductVariant/67759569928419": {
     "product_title": "Nirvika Nagas Bracelet",
@@ -158543,6 +158525,15 @@
     "url": "https://www.theamethyststore.com/products/ashtalakshmi-3d-spl-pendant-1?variant=gid://shopify/ProductVariant/67666238210275",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5454.jpg?v=1791810644"
   },
+  "gid://shopify/ProductVariant/67666248663267": {
+    "product_title": "Divine Aura 3D Spl Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-5469",
+    "price": 14900.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/divine-aura-3d-spl-pendant?variant=gid://shopify/ProductVariant/67666248663267",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5469.jpg?v=1791811169"
+  },
   "gid://shopify/ProductVariant/67666252497123": {
     "product_title": "Beautiful Lakshmi Pendant",
     "variant_title": "Default Title",
@@ -159082,6 +159073,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/shashini-3d-spl-long-earrings?variant=gid://shopify/ProductVariant/67753112502499",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16404.jpg?v=1792498917"
+  },
+  "gid://shopify/ProductVariant/67759560851683": {
+    "product_title": "Yaalisa Nagas Bracelet",
+    "variant_title": "Default Title",
+    "sku": "AMS-103-1569",
+    "price": 15507.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/yaalisa-nagas-bracelet?variant=gid://shopify/ProductVariant/67759560851683",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1569.jpg?v=1792565836"
   },
   "gid://shopify/ProductVariant/67761907695843": {
     "product_title": "Sivathmika Nagas Bracelet",
