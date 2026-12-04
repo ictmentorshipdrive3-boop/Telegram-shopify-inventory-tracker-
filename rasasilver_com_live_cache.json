@@ -7447,7 +7447,7 @@
     "variant_title": "Ruby Pink / 5.4",
     "sku": "R16685",
     "price": 2660.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.rasasilver.com/products/rosalya-ring?variant=gid://shopify/ProductVariant/52166987907369",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0045copy_resized.jpg?v=1763971241"
   },
@@ -8188,15 +8188,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/violet-orb-victorian-ring?variant=gid://shopify/ProductVariant/52333694255401",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0051copy_2.jpg?v=1766994279"
-  },
-  "gid://shopify/ProductVariant/52333700153641": {
-    "product_title": "Ivypear Victorian Ring",
-    "variant_title": "Default Title",
-    "sku": "R22044",
-    "price": 3520.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/ivypear-victorian-ring?variant=gid://shopify/ProductVariant/52333700153641",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0041copy_2acc645c-0677-49c6-ab91-8eb8f722f8b2.jpg?v=1766994933"
   },
   "gid://shopify/ProductVariant/52333734199593": {
     "product_title": "Celest Pear Victorian Ring",
@@ -10543,7 +10534,7 @@
     "variant_title": "Default Title",
     "sku": "R25042",
     "price": 18105.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.rasasilver.com/products/dvi-mukha-pakshi-pendant-copy?variant=gid://shopify/ProductVariant/52565266432297",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/5_2.jpg?v=1743056786"
   },
@@ -11176,15 +11167,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/kundan-septum-ring-2?variant=gid://shopify/ProductVariant/52680952873257",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0072_copy_1.jpg?v=1771164709"
-  },
-  "gid://shopify/ProductVariant/52703989924137": {
-    "product_title": "Kundan Blossom Ring",
-    "variant_title": "Default Title",
-    "sku": "R25163",
-    "price": 3655.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/kundan-blossom-ring?variant=gid://shopify/ProductVariant/52703989924137",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0283copy_1.jpg?v=1771181304"
   },
   "gid://shopify/ProductVariant/52704079708457": {
     "product_title": "Kundan Flora-Duo Ring",
@@ -16775,15 +16757,6 @@
     "url": "https://www.rasasilver.com/products/pear-blossom-antique-ring?variant=gid://shopify/ProductVariant/53329380966697",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_24Jun41497_resized.jpg?v=1783919177"
   },
-  "gid://shopify/ProductVariant/53329380999465": {
-    "product_title": "Pear-Blossom Stone Ring",
-    "variant_title": "GREEN / 13",
-    "sku": "R31661",
-    "price": 3400.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/pear-blossom-antique-ring?variant=gid://shopify/ProductVariant/53329380999465",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_24Jun41497_resized.jpg?v=1783919177"
-  },
   "gid://shopify/ProductVariant/53329381032233": {
     "product_title": "Pear-Blossom Stone Ring",
     "variant_title": "Ruby Pink / 13",
@@ -20311,15 +20284,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/shree-phooldan-temple-necklace?variant=gid://shopify/ProductVariant/54220327026985",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Tast_12Set20833.jpg?v=1790171572"
-  },
-  "gid://shopify/ProductVariant/54220343312681": {
-    "product_title": "Lakshmiya-Gaja Temple Necklace",
-    "variant_title": "Default Title",
-    "sku": "R35140",
-    "price": 45560.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/lakshmiya-gaja-temple-necklace?variant=gid://shopify/ProductVariant/54220343312681",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Tast_12Set20837.jpg?v=1790172626"
   },
   "gid://shopify/ProductVariant/54224090235177": {
     "product_title": "Aamora Nakshi Necklace",
@@ -33101,6 +33065,15 @@
     "url": "https://www.rasasilver.com/products/camille-victorian-ring?variant=gid://shopify/ProductVariant/52333672857897",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0034copy.jpg?v=1766994767"
   },
+  "gid://shopify/ProductVariant/52333700153641": {
+    "product_title": "Ivypear Victorian Ring",
+    "variant_title": "Default Title",
+    "sku": "R22044",
+    "price": 3520.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/ivypear-victorian-ring?variant=gid://shopify/ProductVariant/52333700153641",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0041copy_2acc645c-0677-49c6-ab91-8eb8f722f8b2.jpg?v=1766994933"
+  },
   "gid://shopify/ProductVariant/52333718274345": {
     "product_title": "Petal court Victorian Ring",
     "variant_title": "Default Title",
@@ -38077,6 +38050,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/kundan-ring-copy?variant=gid://shopify/ProductVariant/52703987335465",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0333copy.jpg?v=1771072319"
+  },
+  "gid://shopify/ProductVariant/52703989924137": {
+    "product_title": "Kundan Blossom Ring",
+    "variant_title": "Default Title",
+    "sku": "R25163",
+    "price": 3655.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/kundan-blossom-ring?variant=gid://shopify/ProductVariant/52703989924137",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0283copy_1.jpg?v=1771181304"
   },
   "gid://shopify/ProductVariant/52704018628905": {
     "product_title": "Kundan Mayurika Ring",
@@ -46736,6 +46718,15 @@
     "url": "https://www.rasasilver.com/products/oval-flora-antique-ring?variant=gid://shopify/ProductVariant/53329302683945",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_24Jun41469_resized.jpg?v=1783918037"
   },
+  "gid://shopify/ProductVariant/53329380999465": {
+    "product_title": "Pear-Blossom Stone Ring",
+    "variant_title": "GREEN / 13",
+    "sku": "R31661",
+    "price": 3400.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/pear-blossom-antique-ring?variant=gid://shopify/ProductVariant/53329380999465",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_24Jun41497_resized.jpg?v=1783919177"
+  },
   "gid://shopify/ProductVariant/53329440932137": {
     "product_title": "Fleur Kundan Bracelet",
     "variant_title": "Default Title",
@@ -49399,6 +49390,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/vasumati-temple-pendant?variant=gid://shopify/ProductVariant/54220271714601",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_49_81Pics_22Sep21053.jpg?v=1791185868"
+  },
+  "gid://shopify/ProductVariant/54220343312681": {
+    "product_title": "Lakshmiya-Gaja Temple Necklace",
+    "variant_title": "Default Title",
+    "sku": "R35140",
+    "price": 45560.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/lakshmiya-gaja-temple-necklace?variant=gid://shopify/ProductVariant/54220343312681",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Tast_12Set20837.jpg?v=1790172626"
   },
   "gid://shopify/ProductVariant/54224229826857": {
     "product_title": "Shilara Stone Necklace",
