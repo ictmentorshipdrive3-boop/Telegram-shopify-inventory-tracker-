@@ -4072,7 +4072,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-4475",
     "price": 53971.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/rasmi-short-necklace?variant=gid://shopify/ProductVariant/43888012263651",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-4475.jpg?v=1686913096"
   },
@@ -6232,7 +6232,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-5453",
     "price": 22700.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.theamethyststore.com/products/unique-diamond-design-studs?variant=gid://shopify/ProductVariant/44386950414563",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-5453.jpg?v=1707643428"
   },
@@ -65398,7 +65398,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-104-4682",
     "price": 24200.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/avikam-pendant-set-12?variant=gid://shopify/ProductVariant/49420545622243",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4682.jpg?v=1784266289"
   },
@@ -72719,15 +72719,6 @@
     "url": "https://www.theamethyststore.com/products/nagas-chain-21?variant=gid://shopify/ProductVariant/49524645363939",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2176.jpg?v=1786533902"
   },
-  "gid://shopify/ProductVariant/49524649591011": {
-    "product_title": "Mathisha Nagas Chain",
-    "variant_title": "Default Title",
-    "sku": "AMS-105-2177",
-    "price": 33757.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/nagas-chain-22?variant=gid://shopify/ProductVariant/49524649591011",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2177.jpg?v=1786534091"
-  },
   "gid://shopify/ProductVariant/49524649853155": {
     "product_title": "Nikitha Nagas Chain",
     "variant_title": "Default Title",
@@ -76729,7 +76720,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-15619",
     "price": 26300.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/diamond-design-studs-48?variant=gid://shopify/ProductVariant/49562985529571",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15619.jpg?v=1787213359"
   },
@@ -111436,6 +111427,51 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/delight-kundan-jhumkas?variant=gid://shopify/ProductVariant/69070095745251",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17440.jpg?v=1796383617"
+  },
+  "gid://shopify/ProductVariant/69070418280675": {
+    "product_title": "Deserving Admiration Kundan Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17434",
+    "price": 8868.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/deserving-admiration-kundan-earrings?variant=gid://shopify/ProductVariant/69070418280675",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17434.jpg?v=1796383807"
+  },
+  "gid://shopify/ProductVariant/69070533689571": {
+    "product_title": "Highlighting Kundan Jhumkas",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17441",
+    "price": 19242.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/highlighting-kundan-jhumkas?variant=gid://shopify/ProductVariant/69070533689571",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17441.jpg?v=1796384024"
+  },
+  "gid://shopify/ProductVariant/69070621769955": {
+    "product_title": "Preeminent Kundan Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17435",
+    "price": 15552.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/preeminent-kundan-earrings?variant=gid://shopify/ProductVariant/69070621769955",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17435.jpg?v=1796384235"
+  },
+  "gid://shopify/ProductVariant/69070683570403": {
+    "product_title": "Celestial Kundan Jhumkas",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17442",
+    "price": 37489.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/celestial-kundan-jhumkas?variant=gid://shopify/ProductVariant/69070683570403",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17442.jpg?v=1796384473"
+  },
+  "gid://shopify/ProductVariant/69070749466851": {
+    "product_title": "Swaying Bloom Kundan Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17439",
+    "price": 11052.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/swaying-bloom-kundan-earrings?variant=gid://shopify/ProductVariant/69070749466851",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17439.jpg?v=1796384584"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
@@ -151063,6 +151099,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/inisha-nagas-chain?variant=gid://shopify/ProductVariant/49524646346979",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2186.jpg?v=1786533951"
+  },
+  "gid://shopify/ProductVariant/49524649591011": {
+    "product_title": "Mathisha Nagas Chain",
+    "variant_title": "Default Title",
+    "sku": "AMS-105-2177",
+    "price": 33757.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/nagas-chain-22?variant=gid://shopify/ProductVariant/49524649591011",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2177.jpg?v=1786534091"
   },
   "gid://shopify/ProductVariant/49524657357027": {
     "product_title": "Sparkling Moissanite Pair Bangles",
