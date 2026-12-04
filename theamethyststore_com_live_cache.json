@@ -6479,15 +6479,6 @@
     "url": "https://www.theamethyststore.com/products/bhavik-drop-earrings?variant=gid://shopify/ProductVariant/44461396328675",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-5528.jpg?v=1709290073"
   },
-  "gid://shopify/ProductVariant/46235645739235": {
-    "product_title": "Chaira Stone Pendant",
-    "variant_title": "Only Pendant",
-    "sku": "AMS-104-1589",
-    "price": 6266.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/chaira-stone-pendant?variant=gid://shopify/ProductVariant/46235645739235",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-1589.jpg?v=1749195285"
-  },
   "gid://shopify/ProductVariant/44461543194851": {
     "product_title": "Bilvan Stone Maatal",
     "variant_title": "Default Title",
@@ -64138,7 +64129,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-16498",
     "price": 5800.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/hasli-necklace-39?variant=gid://shopify/ProductVariant/49393831543011",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16498_6f6e7421-41c0-43fa-81bd-17b377593ce5.jpg?v=1783831101"
   },
@@ -70639,6 +70630,15 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/stone-ring-40?variant=gid://shopify/ProductVariant/49502119067875",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2250.jpg?v=1785928069"
+  },
+  "gid://shopify/ProductVariant/49502179688675": {
+    "product_title": "Amazing Pakshi Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-16964",
+    "price": 23200.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/amazing-pakshi-short-necklace-set-3?variant=gid://shopify/ProductVariant/49502179688675",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16964.jpg?v=1785929224"
   },
   "gid://shopify/ProductVariant/49502184210659": {
     "product_title": "Shithikha Pakshi Short Necklace Set",
@@ -107869,7 +107869,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-19964",
     "price": 116100.0,
-    "stock": 2,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/exquisite-artistry-avikam-short-necklace-set?variant=gid://shopify/ProductVariant/68946896224483",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19964.jpg?v=1795775162"
   },
@@ -111500,6 +111500,33 @@
     "url": "https://www.theamethyststore.com/products/artful-floral-kundan-pair-bangles?variant=gid://shopify/ProductVariant/69073030119651",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4021-2.4.jpg?v=1796389638"
   },
+  "gid://shopify/ProductVariant/69073188323555": {
+    "product_title": "Grandeur Kundan Pair Bangles",
+    "variant_title": "2.6",
+    "sku": "AMS-107-4022-2.6\"",
+    "price": 60677.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/grandeur-kundan-pair-bangles?variant=gid://shopify/ProductVariant/69073188323555",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4022-2.6.jpg?v=1796390153"
+  },
+  "gid://shopify/ProductVariant/69073370415331": {
+    "product_title": "Effortlessly Wearable Kundan Pair Bangles",
+    "variant_title": "2.6",
+    "sku": "AMS-107-4019-2.6\"",
+    "price": 55164.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/effortlessly-wearable-kundan-pair-bangles?variant=gid://shopify/ProductVariant/69073370415331",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4019-2.6.jpg?v=1796390282"
+  },
+  "gid://shopify/ProductVariant/69073648812259": {
+    "product_title": "Eternal Aura Kundan Pair Bangles",
+    "variant_title": "2.4",
+    "sku": "AMS-107-4020-2.4\"",
+    "price": 56908.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/eternal-aura-kundan-pair-bangles?variant=gid://shopify/ProductVariant/69073648812259",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4020-2.4.jpg?v=1796390668"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -113956,6 +113983,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/mushita-bead-victorian-necklace?variant=gid://shopify/ProductVariant/44437413593315",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-5666_165ee7ef-c668-4325-98e0-74a8db97241d.jpg?v=1737211546"
+  },
+  "gid://shopify/ProductVariant/46235645739235": {
+    "product_title": "Chaira Stone Pendant",
+    "variant_title": "Only Pendant",
+    "sku": "AMS-104-1589",
+    "price": 6266.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/chaira-stone-pendant?variant=gid://shopify/ProductVariant/46235645739235",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-1589.jpg?v=1749195285"
   },
   "gid://shopify/ProductVariant/44461947289827": {
     "product_title": "Pranith Avikam Earrings",
@@ -149533,15 +149569,6 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/stone-ring-42?variant=gid://shopify/ProductVariant/49502176215267",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2256.jpg?v=1785929074"
-  },
-  "gid://shopify/ProductVariant/49502179688675": {
-    "product_title": "Amazing Pakshi Short Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-16964",
-    "price": 23200.0,
-    "stock": 0,
-    "url": "https://www.theamethyststore.com/products/amazing-pakshi-short-necklace-set-3?variant=gid://shopify/ProductVariant/49502179688675",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16964.jpg?v=1785929224"
   },
   "gid://shopify/ProductVariant/49502182932707": {
     "product_title": "Tahnrikiya Stone Ring",
