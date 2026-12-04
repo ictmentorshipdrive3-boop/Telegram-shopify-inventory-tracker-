@@ -21788,15 +21788,6 @@
     "url": "https://www.rasasilver.com/products/lakshmi-necklace?variant=gid://shopify/ProductVariant/67849888530729",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_13Nov2791.jpg?v=1795439053"
   },
-  "gid://shopify/ProductVariant/67849888825641": {
-    "product_title": "Gajanan Temple Necklace",
-    "variant_title": "Default Title",
-    "sku": "R39784",
-    "price": 50575.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/stone-necklace?variant=gid://shopify/ProductVariant/67849888825641",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R39784.jpg?v=1795500843"
-  },
   "gid://shopify/ProductVariant/67849889022249": {
     "product_title": "Shreepranavi  Temple Necklace",
     "variant_title": "Default Title",
@@ -50110,5 +50101,14 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/temple-necklace-7?variant=gid://shopify/ProductVariant/67849888760105",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R39783.jpg?v=1795500863"
+  },
+  "gid://shopify/ProductVariant/67849888825641": {
+    "product_title": "Gajanan Temple Necklace",
+    "variant_title": "Default Title",
+    "sku": "R39784",
+    "price": 50575.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/stone-necklace?variant=gid://shopify/ProductVariant/67849888825641",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R39784.jpg?v=1795500843"
   }
 }
