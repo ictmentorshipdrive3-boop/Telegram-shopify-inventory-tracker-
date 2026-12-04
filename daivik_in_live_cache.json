@@ -1462,7 +1462,7 @@
     "variant_title": "2.6",
     "sku": "951",
     "price": 999.0,
-    "stock": 3,
+    "stock": 13,
     "url": "https://www.daivik.in/products/white-stone-bangles-4-bangles?variant=gid://shopify/ProductVariant/42060609159390",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_2a6687dc-c1be-4dfd-9d83-e59b62d8f05f.jpg?v=1636992035"
   },
@@ -9571,7 +9571,7 @@
     "variant_title": "Default Title",
     "sku": "1214",
     "price": 3799.0,
-    "stock": 33,
+    "stock": 32,
     "url": "https://www.daivik.in/products/pure-kemp-brass-ruby-green-strawberry-beads-choker-with-earrings?variant=gid://shopify/ProductVariant/46276308467934",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/8F2DC3A0-28AB-48F9-A44D-0B730CE07753.jpg?v=1739120209"
   },
@@ -9589,7 +9589,7 @@
     "variant_title": "Default Title",
     "sku": "1216",
     "price": 699.0,
-    "stock": 12,
+    "stock": 11,
     "url": "https://www.daivik.in/products/ad-hasli-ruby-green-necklace-with-balis?variant=gid://shopify/ProductVariant/46285166837982",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/1BCD5492-A557-4AD2-B765-B7F0B3AF0179.jpg?v=1780728443"
   },
@@ -19394,6 +19394,15 @@
     "url": "https://www.daivik.in/products/kids-lakshmi-ruby-green-bangles?variant=gid://shopify/ProductVariant/49008807706846",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1968.jpg?v=1789041386"
   },
+  "gid://shopify/ProductVariant/49008807739614": {
+    "product_title": "Kid's Lakshmi Ruby Green Bangles in 4 Sizes",
+    "variant_title": "2",
+    "sku": "1963",
+    "price": 799.0,
+    "stock": 36,
+    "url": "https://www.daivik.in/products/kids-lakshmi-ruby-green-bangles?variant=gid://shopify/ProductVariant/49008807739614",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1968.jpg?v=1789041386"
+  },
   "gid://shopify/ProductVariant/49022804295902": {
     "product_title": "Flower Ruby Green Jada Billa",
     "variant_title": "Default Title",
@@ -20641,7 +20650,7 @@
     "variant_title": "Default Title",
     "sku": "D26384",
     "price": 1299.0,
-    "stock": 21,
+    "stock": 20,
     "url": "https://www.daivik.in/products/diwali-sale-earrings-d26384?variant=gid://shopify/ProductVariant/49162135863518",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6748.jpg?v=1791444867"
   },
@@ -21343,7 +21352,7 @@
     "variant_title": "2.4",
     "sku": "D26511",
     "price": 649.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/diwali-sale-bangles-d26511?variant=gid://shopify/ProductVariant/49178380566750",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_70632.jpg?v=1791535674"
   },
@@ -33991,15 +34000,6 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/hasli-set?variant=gid://shopify/ProductVariant/49008672866526",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4B0A9718-CDFD-486D-B689-97CCB794B7A7.jpg?v=1788935380"
-  },
-  "gid://shopify/ProductVariant/49008807739614": {
-    "product_title": "Kid's Lakshmi Ruby Green Bangles in 4 Sizes",
-    "variant_title": "2",
-    "sku": "1963",
-    "price": 799.0,
-    "stock": 0,
-    "url": "https://www.daivik.in/products/kids-lakshmi-ruby-green-bangles?variant=gid://shopify/ProductVariant/49008807739614",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1968.jpg?v=1789041386"
   },
   "gid://shopify/ProductVariant/49054022074590": {
     "product_title": "Purple Pearl Combo Bangle",
