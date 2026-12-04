@@ -65353,7 +65353,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-104-4686",
     "price": 11100.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/unique-design-victorian-pendant?variant=gid://shopify/ProductVariant/49420395839715",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4686.jpg?v=1784264480"
   },
@@ -67765,7 +67765,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-15509",
     "price": 4600.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.theamethyststore.com/products/moissanite-studs-15?variant=gid://shopify/ProductVariant/49447335624931",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15509.jpg?v=1784976716"
   },
@@ -79199,15 +79199,6 @@
     "url": "https://www.theamethyststore.com/products/nagas-studs-22?variant=gid://shopify/ProductVariant/49625358794979",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15349.jpg?v=1787893314"
   },
-  "gid://shopify/ProductVariant/49625391988963": {
-    "product_title": "Vindhya Nagas Studs",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-15368",
-    "price": 3621.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/nagas-studs-25?variant=gid://shopify/ProductVariant/49625391988963",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15368.jpg?v=1787893785"
-  },
   "gid://shopify/ProductVariant/49625411256547": {
     "product_title": "Chandrikha Nagas Studs",
     "variant_title": "Default Title",
@@ -89878,7 +89869,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-121-0208",
     "price": 13300.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/auspicious-mens-brooch-pin?variant=gid://shopify/ProductVariant/67640809095395",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-121-0208.jpg?v=1791435996"
   },
@@ -111454,6 +111445,24 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/bright-and-lively-kundan-chandhubaali?variant=gid://shopify/ProductVariant/69071764685027",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17872.jpg?v=1796387182"
+  },
+  "gid://shopify/ProductVariant/69071964766435": {
+    "product_title": "Intricate Symphony Kundan Maangtikka",
+    "variant_title": "Default Title",
+    "sku": "AMS-109-2645",
+    "price": 95727.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/intricate-symphony-kundan-maangtikka?variant=gid://shopify/ProductVariant/69071964766435",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-2645.jpg?v=1796387686"
+  },
+  "gid://shopify/ProductVariant/69071970336995": {
+    "product_title": "Aesthetic Kundan Pair Bangles",
+    "variant_title": "2.4",
+    "sku": "AMS-107-4025-2.4\"",
+    "price": 63512.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/aesthetic-kundan-pair-bangles?variant=gid://shopify/ProductVariant/69071970336995",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4025-2.4_2.jpg?v=1796387727"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
@@ -153808,6 +153817,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/nagas-studs-24?variant=gid://shopify/ProductVariant/49625381306595",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15364.jpg?v=1787893656"
+  },
+  "gid://shopify/ProductVariant/49625391988963": {
+    "product_title": "Vindhya Nagas Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-15368",
+    "price": 3621.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/nagas-studs-25?variant=gid://shopify/ProductVariant/49625391988963",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15368.jpg?v=1787893785"
   },
   "gid://shopify/ProductVariant/49625460080867": {
     "product_title": "Vidhyaa Nagas Drops",
