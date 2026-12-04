@@ -12541,7 +12541,7 @@
     "variant_title": "Default Title",
     "sku": "NK1025",
     "price": 999.0,
-    "stock": 20,
+    "stock": 19,
     "url": "https://www.kanshijewels.com/products/sleek-jadau-set?variant=gid://shopify/ProductVariant/67943566737708",
     "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Sleekjadauset999.jpg?v=1795439395"
   },
@@ -12959,13 +12959,31 @@
     "url": "https://www.kanshijewels.com/products/handwork-flower-stud?variant=gid://shopify/ProductVariant/68054282502444",
     "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Screenshot_2026-12-04_153409.png?v=1796378821"
   },
-  "gid://shopify/ProductVariant/68054391783724": {
+  "gid://shopify/ProductVariant/68055788749100": {
     "product_title": "Bird earcuff jadau nakashi exclusive earrings",
-    "variant_title": "Default Title",
-    "sku": "ER576",
+    "variant_title": "Ruby Red",
+    "sku": "ER576-R",
     "price": 569.0,
     "stock": 20,
-    "url": "https://www.kanshijewels.com/products/bird-earcuff-jadau-nakashi-exclusive-earrings?variant=gid://shopify/ProductVariant/68054391783724",
+    "url": "https://www.kanshijewels.com/products/bird-earcuff-jadau-nakashi-exclusive-earrings?variant=gid://shopify/ProductVariant/68055788749100",
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Screenshot_2026-12-04_154737.png?v=1796379520"
+  },
+  "gid://shopify/ProductVariant/68055788781868": {
+    "product_title": "Bird earcuff jadau nakashi exclusive earrings",
+    "variant_title": "Crystal White",
+    "sku": "ER576-W",
+    "price": 569.0,
+    "stock": 20,
+    "url": "https://www.kanshijewels.com/products/bird-earcuff-jadau-nakashi-exclusive-earrings?variant=gid://shopify/ProductVariant/68055788781868",
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Screenshot_2026-12-04_154737.png?v=1796379520"
+  },
+  "gid://shopify/ProductVariant/68055788814636": {
+    "product_title": "Bird earcuff jadau nakashi exclusive earrings",
+    "variant_title": "Emerald Green",
+    "sku": "ER576-G",
+    "price": 569.0,
+    "stock": 20,
+    "url": "https://www.kanshijewels.com/products/bird-earcuff-jadau-nakashi-exclusive-earrings?variant=gid://shopify/ProductVariant/68055788814636",
     "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Screenshot_2026-12-04_154737.png?v=1796379520"
   },
   "gid://shopify/ProductVariant/68054510534956": {
@@ -13048,6 +13066,60 @@
     "stock": 20,
     "url": "https://www.kanshijewels.com/products/handwork-jadau-studs?variant=gid://shopify/ProductVariant/68055083286828",
     "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Screenshot_2026-12-04_165022.png?v=1796383404"
+  },
+  "gid://shopify/ProductVariant/68055476371756": {
+    "product_title": "Jadau handwork flower cutting studs",
+    "variant_title": "Default Title",
+    "sku": "ER586",
+    "price": 1350.0,
+    "stock": 20,
+    "url": "https://www.kanshijewels.com/products/jadau-handwork-flower-cutting-studs?variant=gid://shopify/ProductVariant/68055476371756",
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Screenshot_2026-12-04_165747.png?v=1796385911"
+  },
+  "gid://shopify/ProductVariant/68055533093164": {
+    "product_title": "Jadau handwork flower polki studs",
+    "variant_title": "Default Title",
+    "sku": "ER587",
+    "price": 1699.0,
+    "stock": 20,
+    "url": "https://www.kanshijewels.com/products/jadau-handwork-flower-polki-studs?variant=gid://shopify/ProductVariant/68055533093164",
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Screenshot_2026-12-04_174101.png?v=1796386439"
+  },
+  "gid://shopify/ProductVariant/68055575363884": {
+    "product_title": "Most versatile mang handwork studs",
+    "variant_title": "Default Title",
+    "sku": "ER588",
+    "price": 699.0,
+    "stock": 20,
+    "url": "https://www.kanshijewels.com/products/most-versatile-mang-handwork-studs?variant=gid://shopify/ProductVariant/68055575363884",
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Screenshot_2026-12-04_174631.png?v=1796386682"
+  },
+  "gid://shopify/ProductVariant/68055604396332": {
+    "product_title": "Navratna polki handcut studs",
+    "variant_title": "Default Title",
+    "sku": "ER589",
+    "price": 1650.0,
+    "stock": 20,
+    "url": "https://www.kanshijewels.com/products/navratna-polki-handcut-studs?variant=gid://shopify/ProductVariant/68055604396332",
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Screenshot_2026-12-04_174931.png?v=1796386862"
+  },
+  "gid://shopify/ProductVariant/68055655711020": {
+    "product_title": "Square polki jadau studs",
+    "variant_title": "Default Title",
+    "sku": "ER590",
+    "price": 899.0,
+    "stock": 20,
+    "url": "https://www.kanshijewels.com/products/square-polki-jadau-studs?variant=gid://shopify/ProductVariant/68055655711020",
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Screenshot_2026-12-04_175334.png?v=1796387109"
+  },
+  "gid://shopify/ProductVariant/68055945052460": {
+    "product_title": "Classic mini jhumkis",
+    "variant_title": "Default Title",
+    "sku": "ER591",
+    "price": 1650.0,
+    "stock": 20,
+    "url": "https://www.kanshijewels.com/products/classic-mini-jhumkis?variant=gid://shopify/ProductVariant/68055945052460",
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Screenshot_2026-12-04_182050.png?v=1796388850"
   },
   "gid://shopify/ProductVariant/45425851433260": {
     "product_title": "Jadau Kundan Earrings",
