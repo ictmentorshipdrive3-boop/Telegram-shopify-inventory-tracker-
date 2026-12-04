@@ -7321,18 +7321,9 @@
     "variant_title": "Default Title",
     "sku": "AMS-105-0477",
     "price": 5200.0,
-    "stock": 40,
+    "stock": 39,
     "url": "https://www.theamethyststore.com/products/single-layer-mangalsutra-chain?variant=gid://shopify/ProductVariant/45108464386275",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-0477_jpg.jpg?v=1775542621"
-  },
-  "gid://shopify/ProductVariant/45111475110115": {
-    "product_title": "Alluring Victorian Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-6220",
-    "price": 55500.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/alluring-victorian-necklace-set-1?variant=gid://shopify/ProductVariant/45111475110115",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-6220.jpg?v=1717843929"
   },
   "gid://shopify/ProductVariant/45117698310371": {
     "product_title": "Disha Maangtikka",
@@ -58948,15 +58939,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/admirable-kundan-short-necklace-2?variant=gid://shopify/ProductVariant/49279527846115",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16284.jpg?v=1781862499"
-  },
-  "gid://shopify/ProductVariant/49279646499043": {
-    "product_title": "Unique Kundan Short Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-16306",
-    "price": 52619.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/unique-kundan-short-necklace-1?variant=gid://shopify/ProductVariant/49279646499043",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16306.jpg?v=1781862972"
   },
   "gid://shopify/ProductVariant/49279711543523": {
     "product_title": "Anikha Reversible Short Necklace",
@@ -114389,6 +114371,15 @@
     "url": "https://www.theamethyststore.com/products/ghazal-kundan-short-necklace?variant=gid://shopify/ProductVariant/45108410286307",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-1811.jpg?v=1717766157"
   },
+  "gid://shopify/ProductVariant/45111475110115": {
+    "product_title": "Alluring Victorian Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-6220",
+    "price": 55500.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/alluring-victorian-necklace-set-1?variant=gid://shopify/ProductVariant/45111475110115",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-6220.jpg?v=1717843929"
+  },
   "gid://shopify/ProductVariant/45115550531811": {
     "product_title": "Zanisha Victorian Necklace Set",
     "variant_title": "Default Title",
@@ -141082,6 +141073,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/kundan-short-necklace-28?variant=gid://shopify/ProductVariant/49279636209891",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16318.jpg?v=1781862955"
+  },
+  "gid://shopify/ProductVariant/49279646499043": {
+    "product_title": "Unique Kundan Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-16306",
+    "price": 52619.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/unique-kundan-short-necklace-1?variant=gid://shopify/ProductVariant/49279646499043",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16306.jpg?v=1781862972"
   },
   "gid://shopify/ProductVariant/49279696797923": {
     "product_title": "Fabulous Kundan Short Necklace",
