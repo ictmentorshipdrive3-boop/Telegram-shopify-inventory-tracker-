@@ -18400,7 +18400,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-9645",
     "price": 28339.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.theamethyststore.com/products/classy-nagas-necklace?variant=gid://shopify/ProductVariant/46730177085667",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-9645.jpg?v=1750242854"
   },
@@ -38258,15 +38258,6 @@
     "url": "https://www.theamethyststore.com/products/jenita-chandubaali-earrings?variant=gid://shopify/ProductVariant/47691961204963",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-11402.jpg?v=1764679933"
   },
-  "gid://shopify/ProductVariant/47691993514211": {
-    "product_title": "Traditional Stone Long Earrings",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-11382",
-    "price": 13608.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/traditional-stone-long-earrings?variant=gid://shopify/ProductVariant/47691993514211",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-11382.jpg?v=1764681469"
-  },
   "gid://shopify/ProductVariant/47696698409187": {
     "product_title": "Shinning Charm Victorian Studs",
     "variant_title": "Default Title",
@@ -53535,7 +53526,7 @@
     "product_title": "Jhivikha Chain With Earrings",
     "variant_title": "Default Title",
     "sku": "AMS-105-1880",
-    "price": 21700.0,
+    "price": 22600.0,
     "stock": 4,
     "url": "https://www.theamethyststore.com/products/jhivikha-chain-with-earrings?variant=gid://shopify/ProductVariant/48903428341987",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-1880.jpg?v=1777808894"
@@ -91259,15 +91250,6 @@
     "url": "https://www.theamethyststore.com/products/enrapturing-3d-spl-pendant-1?variant=gid://shopify/ProductVariant/67665873764579",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5440.jpg?v=1791800535"
   },
-  "gid://shopify/ProductVariant/67665875730659": {
-    "product_title": "Grand Lakshmi Nagas Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-5442",
-    "price": 16500.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/grand-lakshmi-nagas-pendant?variant=gid://shopify/ProductVariant/67665875730659",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5442.jpg?v=1791800772"
-  },
   "gid://shopify/ProductVariant/67665881366755": {
     "product_title": "Devi Lakshmi 3D Spl Pendant",
     "variant_title": "Default Title",
@@ -98896,7 +98878,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-16876",
     "price": 15200.0,
-    "stock": 2,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/dhivisha-kundan-jhumkas?variant=gid://shopify/ProductVariant/68028168437987",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16876.jpg?v=1793773670"
   },
@@ -126268,6 +126250,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/jansika-stone-bracelet?variant=gid://shopify/ProductVariant/47691970117859",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1039.jpg?v=1764680847"
+  },
+  "gid://shopify/ProductVariant/47691993514211": {
+    "product_title": "Traditional Stone Long Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-11382",
+    "price": 13608.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/traditional-stone-long-earrings?variant=gid://shopify/ProductVariant/47691993514211",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-11382.jpg?v=1764681469"
   },
   "gid://shopify/ProductVariant/47695748923619": {
     "product_title": "Aura Charm Long Necklace Set",
@@ -158497,6 +158488,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/dreamlike-3d-spl-pendant?variant=gid://shopify/ProductVariant/67665868620003",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5439_6bb725fc-fe3b-4fc7-aa88-3ae11b6fa93c.jpg?v=1791800213"
+  },
+  "gid://shopify/ProductVariant/67665875730659": {
+    "product_title": "Grand Lakshmi Nagas Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-5442",
+    "price": 16500.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/grand-lakshmi-nagas-pendant?variant=gid://shopify/ProductVariant/67665875730659",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5442.jpg?v=1791800772"
   },
   "gid://shopify/ProductVariant/67665952997603": {
     "product_title": "Ethereal Diamond Design Pendant",
