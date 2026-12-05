@@ -4018,7 +4018,7 @@
     "variant_title": "Ruby",
     "sku": "364",
     "price": 999.0,
-    "stock": 24,
+    "stock": 23,
     "url": "https://www.daivik.in/products/untitled-aug24_21-15?variant=gid://shopify/ProductVariant/44403892420830",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D1221F9B-4B46-4FCA-A426-121C0CBF2979.jpg?v=1697109021"
   },
@@ -5740,6 +5740,15 @@
     "stock": 5,
     "url": "https://www.daivik.in/products/antique-gold-plated-jadau-3-sided-maangteeka?variant=gid://shopify/ProductVariant/44973924876510",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/139A36FC-6AE9-452D-8710-C1B4BD535222.jpg?v=1711202458"
+  },
+  "gid://shopify/ProductVariant/44977915494622": {
+    "product_title": "Pearl Ghungroo Mala in 2 Variants",
+    "variant_title": "White Pearl",
+    "sku": "619",
+    "price": 1099.0,
+    "stock": 56,
+    "url": "https://www.daivik.in/products/peal-ghungroo-mala-in-2-variants?variant=gid://shopify/ProductVariant/44977915494622",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/7351AD70-E2E3-4952-84C3-3EC6A8F48A10.jpg?v=1711296390"
   },
   "gid://shopify/ProductVariant/44985289933022": {
     "product_title": "Antique RubyGreen AD Bangles",
@@ -22643,6 +22652,15 @@
     "url": "https://www.daivik.in/products/ad-leaf-jhumkas-in-2-colors?variant=gid://shopify/ProductVariant/49467519566046",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-899788FB-7C17-441A-AA3F-95113C7E52D3-L0-001.jpg?v=1795020307"
   },
+  "gid://shopify/ProductVariant/49477109383390": {
+    "product_title": "Asthapelu Ghungroo Beads Pearl Choker with Earrings",
+    "variant_title": "Default Title",
+    "sku": "358",
+    "price": 699.0,
+    "stock": 45,
+    "url": "https://www.daivik.in/products/ghungroo-beads-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/49477109383390",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5783.jpg?v=1795154861"
+  },
   "gid://shopify/ProductVariant/49479681048798": {
     "product_title": "Designer Victorian Necklace with Earrings",
     "variant_title": "Default Title",
@@ -27106,15 +27124,6 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/long-leaf-earrings?variant=gid://shopify/ProductVariant/44966322634974",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/568111F7-D0A0-4F55-AD1D-6E827A36D795.jpg?v=1711117114"
-  },
-  "gid://shopify/ProductVariant/44977915494622": {
-    "product_title": "Pearl Ghungroo Mala in 2 Variants",
-    "variant_title": "White Pearl",
-    "sku": "619",
-    "price": 1099.0,
-    "stock": 0,
-    "url": "https://www.daivik.in/products/peal-ghungroo-mala-in-2-variants?variant=gid://shopify/ProductVariant/44977915494622",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/7351AD70-E2E3-4952-84C3-3EC6A8F48A10.jpg?v=1711296390"
   },
   "gid://shopify/ProductVariant/44977915527390": {
     "product_title": "Pearl Ghungroo Mala in 2 Variants",
@@ -36412,15 +36421,6 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/ad-droplet-earrings?variant=gid://shopify/ProductVariant/49428003848414",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-BC294F45-13B3-4C08-8361-0016035795E5-L0-001.jpg?v=1794500826"
-  },
-  "gid://shopify/ProductVariant/49477109383390": {
-    "product_title": "Asthapelu Ghungroo Beads Pearl Choker with Earrings",
-    "variant_title": "Default Title",
-    "sku": "358",
-    "price": 699.0,
-    "stock": 0,
-    "url": "https://www.daivik.in/products/ghungroo-beads-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/49477109383390",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5783.jpg?v=1795154861"
   },
   "gid://shopify/ProductVariant/49483316003038": {
     "product_title": "Diamond look alike Mop Chain",
