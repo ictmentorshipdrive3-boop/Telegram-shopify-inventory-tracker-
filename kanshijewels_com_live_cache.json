@@ -8342,6 +8342,15 @@
     "url": "https://www.kanshijewels.com/products/jadau-kundan-jhumkas-41?variant=gid://shopify/ProductVariant/51119782134060",
     "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/4200_13762e9a-d08d-4524-8388-32b8932ff3eb.jpg?v=1747997751"
   },
+  "gid://shopify/ProductVariant/51119783706924": {
+    "product_title": "Jadau Kundan Jhumkas",
+    "variant_title": "Default Title",
+    "sku": "ER162",
+    "price": 4935.0,
+    "stock": 10,
+    "url": "https://www.kanshijewels.com/products/jadau-kundan-jhumkas-42?variant=gid://shopify/ProductVariant/51119783706924",
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/4700_81713e4f-4d31-48d1-8388-39ca40c79c40.jpg?v=1747997806"
+  },
   "gid://shopify/ProductVariant/51119785017644": {
     "product_title": "Jadau Kundan Jhumkas",
     "variant_title": "Default Title",
@@ -11618,15 +11627,6 @@
     "url": "https://www.kanshijewels.com/products/classic-jadau-handwork-wrist-watch-1?variant=gid://shopify/ProductVariant/54005325857068",
     "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Classicjadauhandworkwristwatch1699_d630f234-06a6-466c-8b99-430dcdd0749c.png?v=1788334138"
   },
-  "gid://shopify/ProductVariant/54005553463596": {
-    "product_title": "Classic Jadau Handwork Wrist Watch",
-    "variant_title": "Default Title",
-    "sku": "AC161",
-    "price": 1699.0,
-    "stock": 7,
-    "url": "https://www.kanshijewels.com/products/classic-jadau-handwork-wrist-watch-2?variant=gid://shopify/ProductVariant/54005553463596",
-    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Classicjadauhandworkwristwatch1699_3daf7aae-e940-46e0-bab5-af072b25c960.png?v=1788338388"
-  },
   "gid://shopify/ProductVariant/54005556019500": {
     "product_title": "Classic Jadau Handwork Wrist Watch",
     "variant_title": "Default Title",
@@ -14777,15 +14777,6 @@
     "url": "https://www.kanshijewels.com/products/jadau-haram-1?variant=gid://shopify/ProductVariant/51119753003308",
     "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Jadauharam5700.jpg?v=1747997178"
   },
-  "gid://shopify/ProductVariant/51119783706924": {
-    "product_title": "Jadau Kundan Jhumkas",
-    "variant_title": "Default Title",
-    "sku": "ER162",
-    "price": 4935.0,
-    "stock": 0,
-    "url": "https://www.kanshijewels.com/products/jadau-kundan-jhumkas-42?variant=gid://shopify/ProductVariant/51119783706924",
-    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/4700_81713e4f-4d31-48d1-8388-39ca40c79c40.jpg?v=1747997806"
-  },
   "gid://shopify/ProductVariant/51295259427116": {
     "product_title": "Mossanite necklace set",
     "variant_title": "Default Title",
@@ -15433,5 +15424,14 @@
     "stock": 0,
     "url": "https://www.kanshijewels.com/products/classic-jadau-earrings-30?variant=gid://shopify/ProductVariant/53714571755820",
     "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/3999.jpg?v=1787036986"
+  },
+  "gid://shopify/ProductVariant/54005553463596": {
+    "product_title": "Classic Jadau Handwork Wrist Watch",
+    "variant_title": "Default Title",
+    "sku": "AC161",
+    "price": 1699.0,
+    "stock": 0,
+    "url": "https://www.kanshijewels.com/products/classic-jadau-handwork-wrist-watch-2?variant=gid://shopify/ProductVariant/54005553463596",
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/Classicjadauhandworkwristwatch1699_3daf7aae-e940-46e0-bab5-af072b25c960.png?v=1788338388"
   }
 }
