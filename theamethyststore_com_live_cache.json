@@ -49459,7 +49459,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-13047",
     "price": 13200.0,
-    "stock": 2,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/golden-glow-jhumkas?variant=gid://shopify/ProductVariant/48316948250851",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-13047.jpg?v=1772180941"
   },
@@ -77512,7 +77512,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-17667",
     "price": 60700.0,
-    "stock": 1,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/3d-spl-short-necklace-set-9?variant=gid://shopify/ProductVariant/49575195934947",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17667.jpg?v=1787373862"
   },
@@ -88136,15 +88136,6 @@
     "url": "https://www.theamethyststore.com/products/sanvikaa-attigai-necklace?variant=gid://shopify/ProductVariant/67608996184291",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18401.jpg?v=1790837884"
   },
-  "gid://shopify/ProductVariant/67608998215907": {
-    "product_title": "Aesthetic Bloom Earrings",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-16389",
-    "price": 21700.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/aesthetic-bloom-earrings?variant=gid://shopify/ProductVariant/67608998215907",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16389.jpg?v=1790838120"
-  },
   "gid://shopify/ProductVariant/67609001132259": {
     "product_title": "Dynamic Attigai Necklace",
     "variant_title": "Default Title",
@@ -90025,15 +90016,6 @@
     "stock": 3,
     "url": "https://www.theamethyststore.com/products/pretty-wear-diamond-design-pair-bangles?variant=gid://shopify/ProductVariant/67651368976611",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3736-2.6.jpg?v=1791524144"
-  },
-  "gid://shopify/ProductVariant/67651449192675": {
-    "product_title": "Dazzelique One Kind of a Dual Tone Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-18411",
-    "price": 71000.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/dazzelique-one-kind-of-a-dual-tone-necklace?variant=gid://shopify/ProductVariant/67651449192675",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18411.jpg?v=1791524871"
   },
   "gid://shopify/ProductVariant/67651551002851": {
     "product_title": "Simply Elegant Stone Bangle",
@@ -99183,7 +99165,7 @@
     "product_title": "Aadhini Kundan Jhumkas",
     "variant_title": "Default Title",
     "sku": "AMS-106-16955",
-    "price": 29900.0,
+    "price": 30500.0,
     "stock": 2,
     "url": "https://www.theamethyststore.com/products/aadhini-kundan-jhumkas?variant=gid://shopify/ProductVariant/68029465985251",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16955.jpg?v=1793776005"
@@ -99246,7 +99228,7 @@
     "product_title": "Mesmerizing Kundan Drops",
     "variant_title": "Default Title",
     "sku": "AMS-106-16957",
-    "price": 10600.0,
+    "price": 10700.0,
     "stock": 5,
     "url": "https://www.theamethyststore.com/products/mesmerizing-kundan-drops?variant=gid://shopify/ProductVariant/68031036752099",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16957.jpg?v=1793777654"
@@ -111625,6 +111607,15 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/distinctive-grace-kundan-choker?variant=gid://shopify/ProductVariant/69088627654883",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20038.jpg?v=1796454926"
+  },
+  "gid://shopify/ProductVariant/69090107949283": {
+    "product_title": "Revered Wear Kundan Pair Bangles",
+    "variant_title": "2.6",
+    "sku": "AMS-107-4018-2.6",
+    "price": 66577.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/revered-wear-kundan-pair-bangles?variant=gid://shopify/ProductVariant/69090107949283",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4018-2.6.jpg?v=1796466235"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
@@ -157607,6 +157598,15 @@
     "url": "https://www.theamethyststore.com/products/triniyaa-attigai-necklace?variant=gid://shopify/ProductVariant/67608982683875",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18399.jpg?v=1790836991"
   },
+  "gid://shopify/ProductVariant/67608998215907": {
+    "product_title": "Aesthetic Bloom Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-16389",
+    "price": 21700.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/aesthetic-bloom-earrings?variant=gid://shopify/ProductVariant/67608998215907",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16389.jpg?v=1790838120"
+  },
   "gid://shopify/ProductVariant/67609023185123": {
     "product_title": "Endearing Hook Drops",
     "variant_title": "Default Title",
@@ -158353,6 +158353,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/crafted-grace-nagas-pair-bangles?variant=gid://shopify/ProductVariant/67646559486179",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3698-2.4.jpg?v=1791467989"
+  },
+  "gid://shopify/ProductVariant/67651449192675": {
+    "product_title": "Dazzelique One Kind of a Dual Tone Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-18411",
+    "price": 71000.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/dazzelique-one-kind-of-a-dual-tone-necklace?variant=gid://shopify/ProductVariant/67651449192675",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18411.jpg?v=1791524871"
   },
   "gid://shopify/ProductVariant/67651634036963": {
     "product_title": "Vibrant Wear 3D Spl Pair Bangles",
