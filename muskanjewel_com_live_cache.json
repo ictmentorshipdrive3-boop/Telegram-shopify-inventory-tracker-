@@ -1246,7 +1246,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 1000.0,
-    "stock": 8,
+    "stock": 7,
     "url": "https://www.muskanjewel.com/products/jadau-kundan-floral-with-pearls-and-natural-strawberry-beads?variant=gid://shopify/ProductVariant/53842508579132",
     "image_url": "https://cdn.shopify.com/s/files/1/0938/8861/0620/files/image_1.webp?v=1785156973"
   },
@@ -1547,12 +1547,21 @@
     "url": "https://www.muskanjewel.com/products/jadau-kundan-floral-earrings-drop-3-step-with-pearl-and-natural-strawberry-beads?variant=gid://shopify/ProductVariant/54414231961916",
     "image_url": "https://cdn.shopify.com/s/files/1/0938/8861/0620/files/Luxury_jewelry_product_photograph_2K_202609061934.webp?v=1789644985"
   },
+  "gid://shopify/ProductVariant/54441143927100": {
+    "product_title": "Jadau Kundan Floral Tika With Pearl & Natural Strawberry Beads",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 750.0,
+    "stock": 2,
+    "url": "https://www.muskanjewel.com/products/jadau-kundan-floral-tika-with-pearl-natural-strawberry-beads?variant=gid://shopify/ProductVariant/54441143927100",
+    "image_url": "https://cdn.shopify.com/s/files/1/0938/8861/0620/files/hf_20260904_181144_08d21739-5198-4684-81ca-f4cd013a8ee1.webp?v=1790001243"
+  },
   "gid://shopify/ProductVariant/54441147498812": {
     "product_title": "Jadau Kundan Unique Tika with Pearl & Natural Strawberry Beads",
     "variant_title": "Default Title",
     "sku": null,
     "price": 1100.0,
-    "stock": 9,
+    "stock": 8,
     "url": "https://www.muskanjewel.com/products/jadau-kundan-unique-tika-with-pearl-natural-strawberry-beads?variant=gid://shopify/ProductVariant/54441147498812",
     "image_url": "https://cdn.shopify.com/s/files/1/0938/8861/0620/files/hf_20260904_181823_448531f8-5d40-4cf1-a338-c0862f169dc8.webp?v=1790078014"
   },
@@ -2158,14 +2167,5 @@
     "stock": 0,
     "url": "https://www.muskanjewel.com/products/temple-antique-goddess-laxmi-and-peacock-bangles-pair?variant=gid://shopify/ProductVariant/53016702124348",
     "image_url": "https://cdn.shopify.com/s/files/1/0938/8861/0620/files/hf_20260427_121550_b70684a9-e244-4e0f-bfa3-5fc4b9b535b6.webp?v=1777384090"
-  },
-  "gid://shopify/ProductVariant/54441143927100": {
-    "product_title": "Jadau Kundan Floral Tika With Pearl & Natural Strawberry Beads",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 750.0,
-    "stock": 0,
-    "url": "https://www.muskanjewel.com/products/jadau-kundan-floral-tika-with-pearl-natural-strawberry-beads?variant=gid://shopify/ProductVariant/54441143927100",
-    "image_url": "https://cdn.shopify.com/s/files/1/0938/8861/0620/files/hf_20260904_181144_08d21739-5198-4684-81ca-f4cd013a8ee1.webp?v=1790001243"
   }
 }
