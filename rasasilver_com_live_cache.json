@@ -4351,7 +4351,7 @@
     "variant_title": "GREEN / 6",
     "sku": "R17332",
     "price": 3040.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/devanshi-ring?variant=gid://shopify/ProductVariant/51472139616553",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/COMPRESS216.jpg?v=1759909957"
   },
@@ -10645,15 +10645,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/iraaya-victorian-danglers-copy?variant=gid://shopify/ProductVariant/52609145438505",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0016copy_resized_1.jpg?v=1770893702"
-  },
-  "gid://shopify/ProductVariant/52609155629353": {
-    "product_title": "Yashira CZ Danglers",
-    "variant_title": "Default Title",
-    "sku": "R24580",
-    "price": 11645.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/yashira-diamond-danglers?variant=gid://shopify/ProductVariant/52609155629353",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0011copy_resized_1_0162e9ec-16d2-44ac-8e5a-fde1efaf64fd.jpg?v=1770892855"
   },
   "gid://shopify/ProductVariant/52622955970857": {
     "product_title": "Chand Gul Antique Danglers",
@@ -37240,6 +37231,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/rajsi-ratn-victorian-danglers-copy?variant=gid://shopify/ProductVariant/52609138983209",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0063copy_resized_918bab71-a304-4e10-921d-9a5379d6a51f.jpg?v=1770894042"
+  },
+  "gid://shopify/ProductVariant/52609155629353": {
+    "product_title": "Yashira CZ Danglers",
+    "variant_title": "Default Title",
+    "sku": "R24580",
+    "price": 11645.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/yashira-diamond-danglers?variant=gid://shopify/ProductVariant/52609155629353",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0011copy_resized_1_0162e9ec-16d2-44ac-8e5a-fde1efaf64fd.jpg?v=1770892855"
   },
   "gid://shopify/ProductVariant/52613278400809": {
     "product_title": "Morangi Kundan Necklace Set",
