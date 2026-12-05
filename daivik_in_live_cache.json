@@ -4063,7 +4063,7 @@
     "variant_title": "Default Title",
     "sku": "910",
     "price": 1099.0,
-    "stock": 37,
+    "stock": 36,
     "url": "https://www.daivik.in/products/untitled-sep7_21-09?variant=gid://shopify/ProductVariant/44338668208350",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D54EFA73-AB4B-4A50-8663-86F80E2924BA.jpg?v=1694101215"
   },
@@ -7168,7 +7168,7 @@
     "variant_title": "Green",
     "sku": "1503",
     "price": 1299.0,
-    "stock": 19,
+    "stock": 18,
     "url": "https://www.daivik.in/products/mossanite-kundan-balis-in-2-colours?variant=gid://shopify/ProductVariant/45889343553758",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4D32A516-1DA2-4CD3-AA62-C24EB5B9B866.jpg?v=1726379854"
   },
@@ -14845,7 +14845,7 @@
     "variant_title": "Baby pink",
     "sku": "1335",
     "price": 649.0,
-    "stock": 15,
+    "stock": 14,
     "url": "https://www.daivik.in/products/ad-mesh-necklace-with-studs-in-5-colours-price-for-each?variant=gid://shopify/ProductVariant/47669942091998",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D2F649D9-0CC0-47ED-8F54-DCF4D0222297.jpg?v=1762878208"
   },
@@ -16519,7 +16519,7 @@
     "variant_title": "Default Title",
     "sku": "1159",
     "price": 1299.0,
-    "stock": 26,
+    "stock": 25,
     "url": "https://www.daivik.in/products/pastel-pink-simple-mossanite-necklace-with-earrings?variant=gid://shopify/ProductVariant/47978402709726",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3268487D-27A2-4D46-B302-B872B94A3771.jpg?v=1773333108"
   },
@@ -19708,15 +19708,6 @@
     "stock": 2,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26009?variant=gid://shopify/ProductVariant/49149622943966",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5954.jpg?v=1791220914"
-  },
-  "gid://shopify/ProductVariant/49152684228830": {
-    "product_title": "Diwali Sale Necklace D26010",
-    "variant_title": "Dark Green",
-    "sku": "D26010",
-    "price": 999.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/diwali-sale-necklace-d26010?variant=gid://shopify/ProductVariant/49152684228830",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5957.jpg?v=1791220978"
   },
   "gid://shopify/ProductVariant/49149623271646": {
     "product_title": "Diwali Sale Necklace D26016",
@@ -33882,6 +33873,15 @@
     "price": 999.0,
     "stock": 0,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26010?variant=gid://shopify/ProductVariant/49152684196062",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5957.jpg?v=1791220978"
+  },
+  "gid://shopify/ProductVariant/49152684228830": {
+    "product_title": "Diwali Sale Necklace D26010",
+    "variant_title": "Dark Green",
+    "sku": "D26010",
+    "price": 999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/diwali-sale-necklace-d26010?variant=gid://shopify/ProductVariant/49152684228830",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5957.jpg?v=1791220978"
   },
   "gid://shopify/ProductVariant/49149623042270": {
