@@ -64349,15 +64349,6 @@
     "url": "https://www.theamethyststore.com/products/boho-long-necklace-2?variant=gid://shopify/ProductVariant/49409092878563",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16698.jpg?v=1784093768"
   },
-  "gid://shopify/ProductVariant/49409100251363": {
-    "product_title": "Vinitha Boho Hook Drop",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-14918",
-    "price": 23000.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/boho-hook-drop?variant=gid://shopify/ProductVariant/49409100251363",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-14918.jpg?v=1784093866"
-  },
   "gid://shopify/ProductVariant/49409107984611": {
     "product_title": "Willow Boho Hook Drop",
     "variant_title": "Default Title",
@@ -70972,15 +70963,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/kenisha-kundan-long-necklace?variant=gid://shopify/ProductVariant/49508044210403",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17502.jpg?v=1786089688"
-  },
-  "gid://shopify/ProductVariant/49508068851939": {
-    "product_title": "Anvikha Avikam Pendant Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-4895",
-    "price": 23000.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/avikam-pendant-set-47?variant=gid://shopify/ProductVariant/49508068851939",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4895.jpg?v=1786089755"
   },
   "gid://shopify/ProductVariant/49508088774883": {
     "product_title": "Stunning Diamond Design Studs",
@@ -81215,15 +81197,6 @@
     "url": "https://www.theamethyststore.com/products/hasli-necklace-3?variant=gid://shopify/ProductVariant/49674936090851",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17760.jpg?v=1788616150"
   },
-  "gid://shopify/ProductVariant/49681969873123": {
-    "product_title": "Vividh Nagas Pair Bangles",
-    "variant_title": "2.6\"",
-    "sku": "AMS-107-3595-2.6\"",
-    "price": 36500.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/nagas-pair-bangles?variant=gid://shopify/ProductVariant/49681969873123",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3595.jpg?v=1788675905"
-  },
   "gid://shopify/ProductVariant/49681972003043": {
     "product_title": "Zara Nagas Pair Bangles",
     "variant_title": "2.6\"",
@@ -82561,7 +82534,7 @@
     "variant_title": "2.6",
     "sku": "AMS-107-3530-2.6\"",
     "price": 59600.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/chic-and-glow-avikam-bangles?variant=gid://shopify/ProductVariant/49718517203171",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3530-2.6.jpg?v=1789111860"
   },
@@ -90331,15 +90304,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/glowing-pristine-avikam-pair-bangles?variant=gid://shopify/ProductVariant/67652801659107",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3627-2.8.jpg?v=1791548803"
-  },
-  "gid://shopify/ProductVariant/67652825252067": {
-    "product_title": "Crafted to Adorn Avikam Pair Bangles",
-    "variant_title": "2.6",
-    "sku": "AMS-107-3626-2.6\"",
-    "price": 44000.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/crafted-to-adorn-avikam-pair-bangles?variant=gid://shopify/ProductVariant/67652825252067",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3626-2.6.jpg?v=1791549115"
   },
   "gid://shopify/ProductVariant/67652862869731": {
     "product_title": "Adorable Diamond Design Pair Bangle",
@@ -146393,6 +146357,15 @@
     "url": "https://www.theamethyststore.com/products/gorgeous-boho-short-necklace?variant=gid://shopify/ProductVariant/49409078952163",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16697.jpg?v=1784093541"
   },
+  "gid://shopify/ProductVariant/49409100251363": {
+    "product_title": "Vinitha Boho Hook Drop",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-14918",
+    "price": 23000.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/boho-hook-drop?variant=gid://shopify/ProductVariant/49409100251363",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-14918.jpg?v=1784093866"
+  },
   "gid://shopify/ProductVariant/49409115062499": {
     "product_title": "Attractive Boho Earrings",
     "variant_title": "Default Title",
@@ -149884,6 +149857,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/zyvinka-kundan-long-necklace?variant=gid://shopify/ProductVariant/49507983425763",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17499.jpg?v=1786089260"
+  },
+  "gid://shopify/ProductVariant/49508068851939": {
+    "product_title": "Anvikha Avikam Pendant Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-4895",
+    "price": 23000.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/avikam-pendant-set-47?variant=gid://shopify/ProductVariant/49508068851939",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4895.jpg?v=1786089755"
   },
   "gid://shopify/ProductVariant/49508133142755": {
     "product_title": "Elegant Diamond Design Studs",
@@ -154871,6 +154853,15 @@
     "url": "https://www.theamethyststore.com/products/hasli-necklace-11?variant=gid://shopify/ProductVariant/49674972725475",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17764.jpg?v=1788617313"
   },
+  "gid://shopify/ProductVariant/49681969873123": {
+    "product_title": "Vividh Nagas Pair Bangles",
+    "variant_title": "2.6\"",
+    "sku": "AMS-107-3595-2.6\"",
+    "price": 36500.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/nagas-pair-bangles?variant=gid://shopify/ProductVariant/49681969873123",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3595.jpg?v=1788675905"
+  },
   "gid://shopify/ProductVariant/49695320277219": {
     "product_title": "Divine Perumal Ring",
     "variant_title": "Default Title",
@@ -158254,6 +158245,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/majestic-craft-diamond-design-chokerdescription-the-avikam-collection-is-crafted-with-92-5-silver-and-adorned-with-sparkling-semi-precious-zirconia-to-ensure-the-most-dazzling-jewellery-ever-the-zirconia-stones-add-a-touch-of-elegance-and-glamour-makin?variant=gid://shopify/ProductVariant/67652642898147",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18785.jpg?v=1791545709"
+  },
+  "gid://shopify/ProductVariant/67652825252067": {
+    "product_title": "Crafted to Adorn Avikam Pair Bangles",
+    "variant_title": "2.6",
+    "sku": "AMS-107-3626-2.6\"",
+    "price": 44000.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/crafted-to-adorn-avikam-pair-bangles?variant=gid://shopify/ProductVariant/67652825252067",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3626-2.6.jpg?v=1791549115"
   },
   "gid://shopify/ProductVariant/67653004099811": {
     "product_title": "Dreamlike Stone Short Necklace",
