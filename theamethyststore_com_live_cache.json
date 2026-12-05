@@ -4198,7 +4198,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-109-0722",
     "price": 11182.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/dhiya-maatal?variant=gid://shopify/ProductVariant/43900050604259",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-0722.jpg?v=1688109841"
   },
@@ -19051,15 +19051,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/shakshi-nagas-nakshi-earrings?variant=gid://shopify/ProductVariant/46752448708835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-8741.jpg?v=1750849769"
-  },
-  "gid://shopify/ProductVariant/46752486523107": {
-    "product_title": "Shanvika Nagas Pair Bangle",
-    "variant_title": "2.6\"",
-    "sku": "AMS-107-2131-2.6''",
-    "price": 54063.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/shanvika-nagas-pair-bangle?variant=gid://shopify/ProductVariant/46752486523107",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2131.jpg?v=1750852270"
   },
   "gid://shopify/ProductVariant/46752690962659": {
     "product_title": "Matshiya Short Necklace",
@@ -34653,8 +34644,8 @@
     "product_title": "Gulzaar Mugappu Chain",
     "variant_title": "Default Title",
     "sku": "AMS-105-1469",
-    "price": 18322.0,
-    "stock": 1,
+    "price": 19907.0,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/gulzaar-mugappu-chain?variant=gid://shopify/ProductVariant/47379562528995",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-1469.jpg?v=1761202745"
   },
@@ -72503,15 +72494,6 @@
     "url": "https://www.theamethyststore.com/products/anushiya-nagas-chain?variant=gid://shopify/ProductVariant/49524589789411",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2196.jpg?v=1786531901"
   },
-  "gid://shopify/ProductVariant/49524596113635": {
-    "product_title": "Anushi Nagas Chain",
-    "variant_title": "Default Title",
-    "sku": "AMS-105-2170",
-    "price": 37223.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/nagas-chain-14?variant=gid://shopify/ProductVariant/49524596113635",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2170.jpg?v=1786532603"
-  },
   "gid://shopify/ProductVariant/49524605681891": {
     "product_title": "Shivya Nagas Chain",
     "variant_title": "Default Title",
@@ -77503,7 +77485,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-17648",
     "price": 81700.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/traditional-3d-spl-short-necklace-set-2?variant=gid://shopify/ProductVariant/49575192494307",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17648.jpg?v=1787373588"
   },
@@ -93661,15 +93643,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/timeless-allure-3d-spl-pendant-1?variant=gid://shopify/ProductVariant/67717649203427",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5420.jpg?v=1792216404"
-  },
-  "gid://shopify/ProductVariant/67717675057379": {
-    "product_title": "Mystical Allure 3D Spl Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-5423",
-    "price": 14000.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/mystical-allure-3d-spl-pendant-1?variant=gid://shopify/ProductVariant/67717675057379",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5423.jpg?v=1792216622"
   },
   "gid://shopify/ProductVariant/67717715427555": {
     "product_title": "Captivating 3D Spl Pendant",
@@ -119185,6 +119158,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/sakthi-nagas-earings?variant=gid://shopify/ProductVariant/46752393003235",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-8738_b3623b90-a1e8-4056-9249-e9e2a45bef7c.jpg?v=1752154172"
+  },
+  "gid://shopify/ProductVariant/46752486523107": {
+    "product_title": "Shanvika Nagas Pair Bangle",
+    "variant_title": "2.6\"",
+    "sku": "AMS-107-2131-2.6''",
+    "price": 54063.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/shanvika-nagas-pair-bangle?variant=gid://shopify/ProductVariant/46752486523107",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2131.jpg?v=1750852270"
   },
   "gid://shopify/ProductVariant/46754082128099": {
     "product_title": "Samridhi Ring",
@@ -151028,6 +151010,15 @@
     "url": "https://www.theamethyststore.com/products/nagas-chain-15?variant=gid://shopify/ProductVariant/49524583563491",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2169.jpg?v=1786531714"
   },
+  "gid://shopify/ProductVariant/49524596113635": {
+    "product_title": "Anushi Nagas Chain",
+    "variant_title": "Default Title",
+    "sku": "AMS-105-2170",
+    "price": 37223.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/nagas-chain-14?variant=gid://shopify/ProductVariant/49524596113635",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2170.jpg?v=1786532603"
+  },
   "gid://shopify/ProductVariant/49524604272867": {
     "product_title": "Nasiya Nagas Chain",
     "variant_title": "Default Title",
@@ -159100,6 +159091,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/divyara-3d-spl-pendant?variant=gid://shopify/ProductVariant/67717444862179",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5415.jpg?v=1792214892"
+  },
+  "gid://shopify/ProductVariant/67717675057379": {
+    "product_title": "Mystical Allure 3D Spl Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-5423",
+    "price": 14000.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/mystical-allure-3d-spl-pendant-1?variant=gid://shopify/ProductVariant/67717675057379",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5423.jpg?v=1792216622"
   },
   "gid://shopify/ProductVariant/67717718671587": {
     "product_title": "Enrapturing 3D Spl Pendant",
