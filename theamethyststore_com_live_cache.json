@@ -467,15 +467,6 @@
     "url": "https://www.theamethyststore.com/products/ravishing-necklace?variant=gid://shopify/ProductVariant/40064332136598",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-102-1885.jpg?v=1677418325"
   },
-  "gid://shopify/ProductVariant/40085374861462": {
-    "product_title": "Ideal Mini Choker",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-1900",
-    "price": 30242.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/ideal-mini-choker?variant=gid://shopify/ProductVariant/40085374861462",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-1900.jpg?v=1709188993"
-  },
   "gid://shopify/ProductVariant/40095678005398": {
     "product_title": "Engaging Navarathna Pendant",
     "variant_title": "Default Title",
@@ -93212,15 +93203,6 @@
     "url": "https://www.theamethyststore.com/products/fabulous-pendant?variant=gid://shopify/ProductVariant/67696790208739",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5487.jpg?v=1792061663"
   },
-  "gid://shopify/ProductVariant/67696805642467": {
-    "product_title": "Celestial Grace Stone Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-5507",
-    "price": 10835.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/celestial-grace-stone-pendant?variant=gid://shopify/ProductVariant/67696805642467",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5507.jpg?v=1792061846"
-  },
   "gid://shopify/ProductVariant/67696825958627": {
     "product_title": "Elzara 3D Spl Pendant",
     "variant_title": "Default Title",
@@ -111922,6 +111904,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/resplendent-necklace?variant=gid://shopify/ProductVariant/40034110800022",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-102-1873.jpg?v=1686735173"
+  },
+  "gid://shopify/ProductVariant/40085374861462": {
+    "product_title": "Ideal Mini Choker",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-1900",
+    "price": 30242.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/ideal-mini-choker?variant=gid://shopify/ProductVariant/40085374861462",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-1900.jpg?v=1709188993"
   },
   "gid://shopify/ProductVariant/40110978400406": {
     "product_title": "Trishikha Pendant",
@@ -159019,6 +159010,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/majestic-claw-pendant?variant=gid://shopify/ProductVariant/67696586686691",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5508.jpg?v=1792060906"
+  },
+  "gid://shopify/ProductVariant/67696805642467": {
+    "product_title": "Celestial Grace Stone Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-5507",
+    "price": 10835.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/celestial-grace-stone-pendant?variant=gid://shopify/ProductVariant/67696805642467",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5507.jpg?v=1792061846"
   },
   "gid://shopify/ProductVariant/67696810655971": {
     "product_title": "Zayara 3D Spl Pendant",
