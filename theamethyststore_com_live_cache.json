@@ -31,7 +31,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-1435",
     "price": 32075.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/copy-of-siren-green-stone-necklace?variant=gid://shopify/ProductVariant/37408919126166",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/18_1800x1800_8fea9bba-7797-401f-a398-a27457873616.jpg?v=1697021082"
   },
@@ -46354,7 +46354,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-14016",
     "price": 56100.0,
-    "stock": 2,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/shonika-choker?variant=gid://shopify/ProductVariant/48032142754019",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-14016_64d20104-2db5-44c1-aad9-91b6a705fbab.jpg?v=1793797151"
   },
@@ -62094,8 +62094,8 @@
     "product_title": "Dazzling Mugappu Chain",
     "variant_title": "Default Title",
     "sku": "AMS-105-2128",
-    "price": 15330.0,
-    "stock": 1,
+    "price": 15984.0,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/dazzling-mugappu-chain-1?variant=gid://shopify/ProductVariant/49359723495651",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2128.jpg?v=1783084394"
   },
@@ -62121,8 +62121,8 @@
     "product_title": "Celina Mugappu Chain",
     "variant_title": "Default Title",
     "sku": "AMS-105-2126",
-    "price": 17214.0,
-    "stock": 1,
+    "price": 18016.0,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/celina-mugappu-chain-1?variant=gid://shopify/ProductVariant/49359767240931",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2126.jpg?v=1783085044"
   },
@@ -62220,8 +62220,8 @@
     "product_title": "Gorgeous Mugappu Chain",
     "variant_title": "Default Title",
     "sku": "AMS-105-2116",
-    "price": 14910.0,
-    "stock": 1,
+    "price": 15530.0,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/gorgeous-mugappu-chain?variant=gid://shopify/ProductVariant/49361398235363",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2116.jpg?v=1783146042"
   },
@@ -62265,8 +62265,8 @@
     "product_title": "Facinate Mugappu Chain",
     "variant_title": "Default Title",
     "sku": "AMS-105-2121",
-    "price": 15443.0,
-    "stock": 1,
+    "price": 15982.0,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/facinate-mugappu-chain-2?variant=gid://shopify/ProductVariant/49361457316067",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2121.jpg?v=1783147033"
   },
@@ -111931,6 +111931,42 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/vibrant-jash-kundan-short-necklace?variant=gid://shopify/ProductVariant/69088392642787",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20048.jpg?v=1796451705"
+  },
+  "gid://shopify/ProductVariant/69088396968163": {
+    "product_title": "Celestial Charm Nagas Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20153",
+    "price": 10341.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/celestial-charm-nagas-short-necklace-1?variant=gid://shopify/ProductVariant/69088396968163",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20153.jpg?v=1796452294"
+  },
+  "gid://shopify/ProductVariant/69088438780131": {
+    "product_title": "Effortless Kundan Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20049",
+    "price": 22730.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/effortless-kundan-short-necklace?variant=gid://shopify/ProductVariant/69088438780131",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20049.jpg?v=1796452445"
+  },
+  "gid://shopify/ProductVariant/69088483901667": {
+    "product_title": "Verdant Kundan Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20050",
+    "price": 28832.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/verdant-kundan-short-necklace?variant=gid://shopify/ProductVariant/69088483901667",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20050.jpg?v=1796452729"
+  },
+  "gid://shopify/ProductVariant/69088489472227": {
+    "product_title": "Hued Heritage Kundan Long Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20058",
+    "price": 77347.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/hued-heritage-kundan-long-necklace?variant=gid://shopify/ProductVariant/69088489472227",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20058.jpg?v=1796452861"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
