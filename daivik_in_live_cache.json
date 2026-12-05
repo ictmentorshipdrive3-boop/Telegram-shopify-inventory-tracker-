@@ -3253,7 +3253,7 @@
     "variant_title": "Default Title",
     "sku": "134",
     "price": 6749.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.daivik.in/products/a-23?variant=gid://shopify/ProductVariant/44093395304670",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_731e4608-dc76-41e2-8175-71cdfa4d264f.heic?v=1679409756"
   },
@@ -9332,15 +9332,6 @@
     "url": "https://www.daivik.in/products/detachable-pure-kemp-brass-mango-long-haram-with-jhumkas?variant=gid://shopify/ProductVariant/46211755933918",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/403B6353-6BEC-4914-9346-7A032E3B3354.jpg?v=1736715074"
   },
-  "gid://shopify/ProductVariant/46211770646750": {
-    "product_title": "Coral AD Pearl Necklace with Earrings",
-    "variant_title": "Default Title",
-    "sku": "1203",
-    "price": 1899.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/coral-ad-pearl-necklace-with-earrings?variant=gid://shopify/ProductVariant/46211770646750",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/BBDF8A63-14C5-4E51-A4DE-570E03B00919.jpg?v=1736715564"
-  },
   "gid://shopify/ProductVariant/46211783950558": {
     "product_title": "Suryan & Chandran Jada Billai in 3 Variants (Price for a Pair)",
     "variant_title": "Ruby",
@@ -9571,7 +9562,7 @@
     "variant_title": "Default Title",
     "sku": "1214",
     "price": 3799.0,
-    "stock": 32,
+    "stock": 31,
     "url": "https://www.daivik.in/products/pure-kemp-brass-ruby-green-strawberry-beads-choker-with-earrings?variant=gid://shopify/ProductVariant/46276308467934",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/8F2DC3A0-28AB-48F9-A44D-0B730CE07753.jpg?v=1739120209"
   },
@@ -11776,7 +11767,7 @@
     "variant_title": "Default Title",
     "sku": "725",
     "price": 2799.0,
-    "stock": 22,
+    "stock": 21,
     "url": "https://www.daivik.in/products/ad-peacock-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/47443572031710",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/5AAB0BC7-8CDB-42E3-93B4-C87F214360B9.jpg?v=1755099125"
   },
@@ -14638,7 +14629,7 @@
     "variant_title": "Pink White",
     "sku": "618",
     "price": 3199.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.daivik.in/products/a-29?variant=gid://shopify/ProductVariant/47832187142366",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/A6A7F594-2AB9-4FC5-99D1-8352BB019F7E.jpg?v=1768495477"
   },
@@ -16897,7 +16888,7 @@
     "variant_title": "2.4",
     "sku": "1853",
     "price": 1499.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.daivik.in/products/victorian-spiral-green-ad-bangles?variant=gid://shopify/ProductVariant/48057307398366",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/1BA1CA10-F8E9-4ABC-B6A7-A908A93CB61C.jpg?v=1775198787"
   },
@@ -17068,7 +17059,7 @@
     "variant_title": "Default Title",
     "sku": "904",
     "price": 3199.0,
-    "stock": 12,
+    "stock": 11,
     "url": "https://www.daivik.in/products/five-layered-blue-beads-mala-necklace?variant=gid://shopify/ProductVariant/48070264848606",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/51D7CA0F-DE24-40A0-97BA-46B516903FF2.jpg?v=1775648261"
   },
@@ -19930,7 +19921,7 @@
     "variant_title": "Default Title",
     "sku": "D26052",
     "price": 2599.0,
-    "stock": 7,
+    "stock": 6,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26052?variant=gid://shopify/ProductVariant/49149626056926",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6358.jpg?v=1791223031"
   },
@@ -20065,7 +20056,7 @@
     "variant_title": "Default Title",
     "sku": "D26071",
     "price": 1799.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26071?variant=gid://shopify/ProductVariant/49149626843358",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6434.jpg?v=1791223509"
   },
@@ -28987,6 +28978,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/lakshmi-green-beads-choker-with-jhumkas?variant=gid://shopify/ProductVariant/46211740926174",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/2A5BA71C-DD24-47DC-8594-7E1BCDC456B9.jpg?v=1736714357"
+  },
+  "gid://shopify/ProductVariant/46211770646750": {
+    "product_title": "Coral AD Pearl Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "1203",
+    "price": 1899.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/coral-ad-pearl-necklace-with-earrings?variant=gid://shopify/ProductVariant/46211770646750",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/BBDF8A63-14C5-4E51-A4DE-570E03B00919.jpg?v=1736715564"
   },
   "gid://shopify/ProductVariant/46211783917790": {
     "product_title": "Suryan & Chandran Jada Billai in 3 Variants (Price for a Pair)",
