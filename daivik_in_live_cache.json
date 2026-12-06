@@ -3743,15 +3743,6 @@
     "url": "https://www.daivik.in/products/ad-gold-finish-necklace-with-earrings-2?variant=gid://shopify/ProductVariant/44253540745438",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_f4abf8e6-85ee-4d79-ac75-37b7e2db89ee.heic?v=1688311701"
   },
-  "gid://shopify/ProductVariant/44256207110366": {
-    "product_title": "AD Changeable Necklace",
-    "variant_title": "Default Title",
-    "sku": "179",
-    "price": 1699.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/ad-diamond-finish-changeable-necklace-with-changeable-earrings?variant=gid://shopify/ProductVariant/44256207110366",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_8e759e4f-1015-4fae-b41c-827d2360d8ff.heic?v=1688455550"
-  },
   "gid://shopify/ProductVariant/44257737703646": {
     "product_title": "Gold finish AD necklace in 2 colours with earrings (price for each )",
     "variant_title": "White",
@@ -9571,7 +9562,7 @@
     "variant_title": "Default Title",
     "sku": "1216",
     "price": 699.0,
-    "stock": 16,
+    "stock": 15,
     "url": "https://www.daivik.in/products/ad-hasli-ruby-green-necklace-with-balis?variant=gid://shopify/ProductVariant/46285166837982",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/1BCD5492-A557-4AD2-B765-B7F0B3AF0179.jpg?v=1780728443"
   },
@@ -25882,6 +25873,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/a-123?variant=gid://shopify/ProductVariant/44245828862174",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_6220f0b6-7572-44e7-95f4-b0fdf9c9b284.heic?v=1687794535"
+  },
+  "gid://shopify/ProductVariant/44256207110366": {
+    "product_title": "AD Changeable Necklace",
+    "variant_title": "Default Title",
+    "sku": "179",
+    "price": 1699.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/ad-diamond-finish-changeable-necklace-with-changeable-earrings?variant=gid://shopify/ProductVariant/44256207110366",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_8e759e4f-1015-4fae-b41c-827d2360d8ff.heic?v=1688455550"
   },
   "gid://shopify/ProductVariant/44256857882846": {
     "product_title": "Victorian Mossonite necklace in 2 colours",
