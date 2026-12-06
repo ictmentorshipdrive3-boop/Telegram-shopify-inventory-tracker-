@@ -184,7 +184,7 @@
     "variant_title": "Default Title",
     "sku": "241",
     "price": 849.0,
-    "stock": 50,
+    "stock": 49,
     "url": "https://www.daivik.in/products/super-lightweight-peacock-kemp-balis?variant=gid://shopify/ProductVariant/34474268721305",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/IMG_2207.jpg?v=1590503121"
   },
@@ -3370,7 +3370,7 @@
     "variant_title": "Default Title",
     "sku": "504",
     "price": 2999.0,
-    "stock": 11,
+    "stock": 10,
     "url": "https://www.daivik.in/products/a-56?variant=gid://shopify/ProductVariant/44145944592606",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_d5c2980b-bc98-4693-8bbb-0302ee5acacf.heic?v=1681570569"
   },
@@ -3388,7 +3388,7 @@
     "variant_title": "Default Title",
     "sku": "506",
     "price": 11999.0,
-    "stock": 8,
+    "stock": 7,
     "url": "https://www.daivik.in/products/antique-jadau-necklace-with-earrings?variant=gid://shopify/ProductVariant/44169519399134",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_8e8b34ee-9a38-481e-bd63-c8f025c0f9fd.heic?v=1682948172"
   },
@@ -9733,7 +9733,7 @@
     "variant_title": "Dark Green",
     "sku": "523",
     "price": 799.0,
-    "stock": 49,
+    "stock": 48,
     "url": "https://www.daivik.in/products/two-like-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/46323231785182",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/8516979F-B389-44A8-8A4E-0A80D62D19F2.jpg?v=1740581098"
   },
@@ -11447,15 +11447,6 @@
     "url": "https://www.daivik.in/products/circle-flower-ruby-green-short-and-long-necklace-with-earrings-prices-for-combo-short-and-long?variant=gid://shopify/ProductVariant/47082104193246",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/EFF5E522-6611-4329-8C09-3879AECB0200.jpg?v=1752658366"
   },
-  "gid://shopify/ProductVariant/47082104094942": {
-    "product_title": "Onam Special Three Layer Lakshmi Coin Necklace with Earrings",
-    "variant_title": "Default Title",
-    "sku": "1310",
-    "price": 599.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/three-layer-lakshmi-coin-necklace-with-earrings?variant=gid://shopify/ProductVariant/47082104094942",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/436FE57D-FA62-46B9-9B4C-BEC4F83954BE.jpg?v=1752658366"
-  },
   "gid://shopify/ProductVariant/47082104389854": {
     "product_title": "Pearl Kemp Pendant Hasli Necklace with Earrings",
     "variant_title": "Default Title",
@@ -11803,7 +11794,7 @@
     "variant_title": "Purple",
     "sku": "620",
     "price": 399.0,
-    "stock": 44,
+    "stock": 43,
     "url": "https://www.daivik.in/products/simple-ad-choker-with-studds?variant=gid://shopify/ProductVariant/47448853971166",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/CA5671B7-34A8-4EB9-AF22-E7436DE62C3A.jpg?v=1755238749"
   },
@@ -30355,6 +30346,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/designer-black-beads-bracelets?variant=gid://shopify/ProductVariant/47082104324318",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/rn-image_picker_lib_temp_326cccff-fc7d-45d2-9f81-e052fe43846a.jpg?v=1753448466"
+  },
+  "gid://shopify/ProductVariant/47082104094942": {
+    "product_title": "Onam Special Three Layer Lakshmi Coin Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "1310",
+    "price": 599.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/three-layer-lakshmi-coin-necklace-with-earrings?variant=gid://shopify/ProductVariant/47082104094942",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/436FE57D-FA62-46B9-9B4C-BEC4F83954BE.jpg?v=1752658366"
   },
   "gid://shopify/ProductVariant/47087215050974": {
     "product_title": "Lotus Ruby Necklace and Bangles Combo",
