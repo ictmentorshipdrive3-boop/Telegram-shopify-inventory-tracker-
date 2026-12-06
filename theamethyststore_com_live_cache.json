@@ -9877,7 +9877,7 @@
     "variant_title": "2.8\"",
     "sku": "AMS-107-1396-2.8\"",
     "price": 27917.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.theamethyststore.com/products/vikshi-kundan-pair-bangle?variant=gid://shopify/ProductVariant/49681965318371",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1396_5146fa64-859b-49e3-bbfd-deda28e5015a.jpg?v=1788888056"
   },
@@ -24817,7 +24817,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-9031",
     "price": 3200.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.theamethyststore.com/products/lishali-studs?variant=gid://shopify/ProductVariant/47044468179171",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-9031.jpg?v=1755777983"
   },
@@ -38893,7 +38893,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-13190",
     "price": 51042.0,
-    "stock": 3,
+    "stock": 4,
     "url": "https://www.theamethyststore.com/products/tanuja-short-necklace-set?variant=gid://shopify/ProductVariant/47726733066467",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13190.jpg?v=1765458985"
   },
@@ -69955,15 +69955,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/avikam-pendant-set-33?variant=gid://shopify/ProductVariant/49497864536291",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4801_991fd66d-3734-4065-a71f-ee35d2a542f4.jpg?v=1793622388"
-  },
-  "gid://shopify/ProductVariant/49497877577955": {
-    "product_title": "Avanika Avikam Pendant Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-4802",
-    "price": 9400.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/avikam-pendant-set-34?variant=gid://shopify/ProductVariant/49497877577955",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4802_b2e6fbd2-cff3-41c4-9a69-0bf6dd44334a.jpg?v=1793622431"
   },
   "gid://shopify/ProductVariant/49497893830883": {
     "product_title": "Seravia Avikam Pendant Set",
@@ -111509,6 +111500,24 @@
     "url": "https://www.theamethyststore.com/products/charming-nagas-short-necklace?variant=gid://shopify/ProductVariant/69108258078947",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20155.jpg?v=1796553411"
   },
+  "gid://shopify/ProductVariant/69108279312611": {
+    "product_title": "Bindhu Nagas Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20158",
+    "price": 14926.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/bindhu-nagas-short-necklace-4?variant=gid://shopify/ProductVariant/69108279312611",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20158_aa5776a9-dfa2-43bd-9f8b-b98129a490a6.jpg?v=1796554420"
+  },
+  "gid://shopify/ProductVariant/69108294222051": {
+    "product_title": "Jeshikaa Nagas Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20159",
+    "price": 12654.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/jeshikaa-nagas-short-necklace?variant=gid://shopify/ProductVariant/69108294222051",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20159.jpg?v=1796554648"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -149083,6 +149092,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/bridal-jada-billa?variant=gid://shopify/ProductVariant/49668491149539",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-0874_5.jpg?v=1785840385"
+  },
+  "gid://shopify/ProductVariant/49497877577955": {
+    "product_title": "Avanika Avikam Pendant Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-4802",
+    "price": 9400.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/avikam-pendant-set-34?variant=gid://shopify/ProductVariant/49497877577955",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4802_b2e6fbd2-cff3-41c4-9a69-0bf6dd44334a.jpg?v=1793622431"
   },
   "gid://shopify/ProductVariant/49681947263203": {
     "product_title": "Gorgeous Jada Billa",
