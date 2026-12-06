@@ -4378,7 +4378,7 @@
     "variant_title": "15",
     "sku": "R16089",
     "price": 5100.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.rasasilver.com/products/ring-24?variant=gid://shopify/ProductVariant/52274131534121",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/COMPRESS578.jpg?v=1761284101"
   },
@@ -10979,15 +10979,6 @@
     "url": "https://www.rasasilver.com/products/meherika-elegant-stone-pendant?variant=gid://shopify/ProductVariant/52680930099497",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_11Feb4019.jpg?v=1771665475"
   },
-  "gid://shopify/ProductVariant/52680952873257": {
-    "product_title": "Kundan Noorie Septum Ring",
-    "variant_title": "GREEN",
-    "sku": "R25299",
-    "price": 1105.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/kundan-septum-ring-2?variant=gid://shopify/ProductVariant/52680952873257",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0072_copy_1.jpg?v=1771164709"
-  },
   "gid://shopify/ProductVariant/52704079708457": {
     "product_title": "Kundan Flora-Duo Ring",
     "variant_title": "Default Title",
@@ -12949,15 +12940,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/padmavarna-temple-necklace?variant=gid://shopify/ProductVariant/52875916542249",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_19Mar00203_resized.jpg?v=1775216664"
-  },
-  "gid://shopify/ProductVariant/52876052693289": {
-    "product_title": "Floral Bliss Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "R25187",
-    "price": 111690.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/floral-bliss-tear-necklace-set?variant=gid://shopify/ProductVariant/52876052693289",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_19Mar00253_resized.jpg?v=1775284465"
   },
   "gid://shopify/ProductVariant/52876056985897": {
     "product_title": "Vasanta Temple Maang Tikka",
@@ -37745,6 +37727,15 @@
     "url": "https://www.rasasilver.com/products/ojasvini-kurgi-pendant?variant=gid://shopify/ProductVariant/52680931344681",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_11Feb4024.jpg?v=1771663596"
   },
+  "gid://shopify/ProductVariant/52680952873257": {
+    "product_title": "Kundan Noorie Septum Ring",
+    "variant_title": "GREEN",
+    "sku": "R25299",
+    "price": 1105.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/kundan-septum-ring-2?variant=gid://shopify/ProductVariant/52680952873257",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0072_copy_1.jpg?v=1771164709"
+  },
   "gid://shopify/ProductVariant/52680952906025": {
     "product_title": "Kundan Noorie Septum Ring",
     "variant_title": "Ruby Pink",
@@ -41263,6 +41254,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/surabhi-nakshi-maang-tikka?variant=gid://shopify/ProductVariant/52876024873257",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_272Pics_19Mar37121_resized.jpg?v=1775110700"
+  },
+  "gid://shopify/ProductVariant/52876052693289": {
+    "product_title": "Floral Bliss Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "R25187",
+    "price": 111690.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/floral-bliss-tear-necklace-set?variant=gid://shopify/ProductVariant/52876052693289",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_19Mar00253_resized.jpg?v=1775284465"
   },
   "gid://shopify/ProductVariant/52876656541993": {
     "product_title": "Rajlakshika Temple Maang Tikka",
