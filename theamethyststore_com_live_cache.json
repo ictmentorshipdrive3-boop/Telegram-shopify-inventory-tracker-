@@ -53468,15 +53468,6 @@
     "url": "https://www.theamethyststore.com/products/3d-spl-pendant-13?variant=gid://shopify/ProductVariant/48903364640995",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-3971.jpg?v=1777805903"
   },
-  "gid://shopify/ProductVariant/48903368343779": {
-    "product_title": "Sanjana Choker",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-15447",
-    "price": 48200.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/sanjana-choker?variant=gid://shopify/ProductVariant/48903368343779",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-15447_2.jpg?v=1777806448"
-  },
   "gid://shopify/ProductVariant/48903390953699": {
     "product_title": "Sanjana Short Necklace",
     "variant_title": "Default Title",
@@ -67405,7 +67396,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-15507",
     "price": 9500.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.theamethyststore.com/products/moissanite-studs-13?variant=gid://shopify/ProductVariant/49447330250979",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15507.jpg?v=1784975715"
   },
@@ -85229,15 +85220,6 @@
     "url": "https://www.theamethyststore.com/products/elite-sire-nagas-studs?variant=gid://shopify/ProductVariant/49796322853091",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16193.jpg?v=1790085298"
   },
-  "gid://shopify/ProductVariant/49796352213219": {
-    "product_title": "Attractive Victorian Short Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-7705",
-    "price": 60500.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/victorian-short-necklace-set-16?variant=gid://shopify/ProductVariant/49796352213219",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-7705.jpg?v=1790086562"
-  },
   "gid://shopify/ProductVariant/49798161629411": {
     "product_title": "Bridal Avikam Bangles",
     "variant_title": "2.8",
@@ -86655,8 +86637,8 @@
     "product_title": "Zelavelle Diamond Design Necklace Set",
     "variant_title": "Default Title",
     "sku": "AMS-102-18255",
-    "price": 60500.0,
-    "stock": 2,
+    "price": 61200.0,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/zelavelle-diamond-design-necklace-set?variant=gid://shopify/ProductVariant/67593323610339",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18255.jpg?v=1790576579"
   },
@@ -86719,7 +86701,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-18272",
     "price": 40500.0,
-    "stock": 2,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/sarvelle-diamond-design-necklace-set?variant=gid://shopify/ProductVariant/67593531752675",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18272.jpg?v=1790578143"
   },
@@ -111500,6 +111482,15 @@
     "url": "https://www.theamethyststore.com/products/karishmaa-nagas-short-necklace?variant=gid://shopify/ProductVariant/69108324729059",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20164.jpg?v=1796558632"
   },
+  "gid://shopify/ProductVariant/69108419559651": {
+    "product_title": "Lavish Nagas Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20167",
+    "price": 12791.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/lavish-nagas-short-necklace?variant=gid://shopify/ProductVariant/69108419559651",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20167.jpg?v=1796560066"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -135926,6 +135917,15 @@
     "url": "https://www.theamethyststore.com/products/monica-long-necklace?variant=gid://shopify/ProductVariant/48903363592419",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-15445.jpg?v=1777805734"
   },
+  "gid://shopify/ProductVariant/48903368343779": {
+    "product_title": "Sanjana Choker",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-15447",
+    "price": 48200.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/sanjana-choker?variant=gid://shopify/ProductVariant/48903368343779",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-15447_2.jpg?v=1777806448"
+  },
   "gid://shopify/ProductVariant/48903368966371": {
     "product_title": "God Vinayaga 3D Spl Pendant",
     "variant_title": "Default Title",
@@ -156616,6 +156616,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/dazzling-kundan-long-earrings?variant=gid://shopify/ProductVariant/49795891986659",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16113.jpg?v=1790080698"
+  },
+  "gid://shopify/ProductVariant/49796352213219": {
+    "product_title": "Attractive Victorian Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-7705",
+    "price": 60500.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/victorian-short-necklace-set-16?variant=gid://shopify/ProductVariant/49796352213219",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-7705.jpg?v=1790086562"
   },
   "gid://shopify/ProductVariant/49798400868579": {
     "product_title": "Pretty Craft Nagas Studs",
