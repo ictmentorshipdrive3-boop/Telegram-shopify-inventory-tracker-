@@ -15268,7 +15268,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-105-0813",
     "price": 15000.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.theamethyststore.com/products/pretiest-mangalsutra-chain-with-earrings?variant=gid://shopify/ProductVariant/46239957909731",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/DSC05028.jpg?v=1754895971"
   },
@@ -34330,7 +34330,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-11580",
     "price": 23900.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/rehana-attigai-necklace?variant=gid://shopify/ProductVariant/47350428860643",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-11580.jpg?v=1760876200"
   },
@@ -44296,15 +44296,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/hanu-shri-hook-drop?variant=gid://shopify/ProductVariant/47919701262563",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-12138.jpg?v=1770190476"
-  },
-  "gid://shopify/ProductVariant/47919720530147": {
-    "product_title": "Vinika Hook Drops",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-12140",
-    "price": 5256.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/vinika-hook-drops?variant=gid://shopify/ProductVariant/47919720530147",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-12140.jpg?v=1770190846"
   },
   "gid://shopify/ProductVariant/47919732621539": {
     "product_title": "Shine Bugadi Earrings",
@@ -130003,6 +129994,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/nagas-short-necklace-set-6?variant=gid://shopify/ProductVariant/47919718990051",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-14681.jpg?v=1770190604"
+  },
+  "gid://shopify/ProductVariant/47919720530147": {
+    "product_title": "Vinika Hook Drops",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-12140",
+    "price": 5256.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/vinika-hook-drops?variant=gid://shopify/ProductVariant/47919720530147",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-12140.jpg?v=1770190846"
   },
   "gid://shopify/ProductVariant/47919722365155": {
     "product_title": "Inisha Nagas Short Necklace Set",
