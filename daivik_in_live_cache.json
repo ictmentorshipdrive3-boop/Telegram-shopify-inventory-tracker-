@@ -11767,7 +11767,7 @@
     "variant_title": "Purple",
     "sku": "620",
     "price": 399.0,
-    "stock": 41,
+    "stock": 40,
     "url": "https://www.daivik.in/products/simple-ad-choker-with-studds?variant=gid://shopify/ProductVariant/47448853971166",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/CA5671B7-34A8-4EB9-AF22-E7436DE62C3A.jpg?v=1755238749"
   },
@@ -19961,15 +19961,6 @@
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26070?variant=gid://shopify/ProductVariant/49149626810590",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6431_10bd767a-6545-4563-b95b-d20189860d69.jpg?v=1791223244"
   },
-  "gid://shopify/ProductVariant/49149626843358": {
-    "product_title": "Diwali Sale Necklace D26071",
-    "variant_title": "Default Title",
-    "sku": "D26071",
-    "price": 1799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/diwali-sale-necklace-d26071?variant=gid://shopify/ProductVariant/49149626843358",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6434.jpg?v=1791223509"
-  },
   "gid://shopify/ProductVariant/49149626876126": {
     "product_title": "Diwali Sale Necklace D26072",
     "variant_title": "Default Title",
@@ -20272,7 +20263,7 @@
     "variant_title": "Default Title",
     "sku": "623",
     "price": 999.0,
-    "stock": 35,
+    "stock": 34,
     "url": "https://www.daivik.in/products/simple-kemp-classic-necklace-with-earrings?variant=gid://shopify/ProductVariant/49155310649566",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/470BC092-D39B-4D23-ABF2-89132B3E8D1C.jpg?v=1791303465"
   },
@@ -34351,6 +34342,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26068?variant=gid://shopify/ProductVariant/49149626745054",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6425_4ad1cb05-69b4-458e-83a1-00eb55319597.jpg?v=1791223366"
+  },
+  "gid://shopify/ProductVariant/49149626843358": {
+    "product_title": "Diwali Sale Necklace D26071",
+    "variant_title": "Default Title",
+    "sku": "D26071",
+    "price": 1799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/diwali-sale-necklace-d26071?variant=gid://shopify/ProductVariant/49149626843358",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6434.jpg?v=1791223509"
   },
   "gid://shopify/ProductVariant/49149626941662": {
     "product_title": "Diwali Sale Necklace D26074",
