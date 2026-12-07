@@ -3127,7 +3127,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-4107",
     "price": 14777.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/mahika-earrings?variant=gid://shopify/ProductVariant/43676862841059",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-4107_2226eecc-735c-4f2b-95f2-3f7abf60b0db.jpg?v=1759639781"
   },
@@ -38254,7 +38254,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-101-1819",
     "price": 4730.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/dhanvika-stone-ring?variant=gid://shopify/ProductVariant/47696832889059",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-1819_66a72945-dc24-4bcf-b49b-573a95f4889d.jpg?v=1764756751"
   },
@@ -47398,7 +47398,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-7722",
     "price": 14319.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/mesmerizing-hook-jhumkas?variant=gid://shopify/ProductVariant/48272085680355",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-7722.jpg?v=1770963786"
   },
@@ -74995,15 +74995,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/kundan-pendant-165?variant=gid://shopify/ProductVariant/49546581672163",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4988.jpg?v=1786968565"
-  },
-  "gid://shopify/ProductVariant/49546865836259": {
-    "product_title": "Lavina Kundan Long Earrings",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-15769",
-    "price": 16362.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/lavina-kundan-long-earrings?variant=gid://shopify/ProductVariant/49546865836259",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15769.jpg?v=1786969669"
   },
   "gid://shopify/ProductVariant/49546881433827": {
     "product_title": "Green Floral Kundan Studs",
@@ -111769,6 +111760,24 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/divine-shine-stone-pair-bangles?variant=gid://shopify/ProductVariant/69120978026723",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4144-2.8.jpg?v=1796642178"
+  },
+  "gid://shopify/ProductVariant/69121127678179": {
+    "product_title": "Illustrious Stone Pair Bangles",
+    "variant_title": "2.8",
+    "sku": "AMS-107-4145-2.8",
+    "price": 38400.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/illustrious-stone-pair-bangles?variant=gid://shopify/ProductVariant/69121127678179",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4145-2.8_2.jpg?v=1796643021"
+  },
+  "gid://shopify/ProductVariant/69121155694819": {
+    "product_title": "Opulent Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20230",
+    "price": 14800.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/opulent-short-necklace?variant=gid://shopify/ProductVariant/69121155694819",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20230.jpg?v=1796643567"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
@@ -152224,6 +152233,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/pranita-kundan-long-earrings?variant=gid://shopify/ProductVariant/49546830315747",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15768.jpg?v=1786969547"
+  },
+  "gid://shopify/ProductVariant/49546865836259": {
+    "product_title": "Lavina Kundan Long Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-15769",
+    "price": 16362.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/lavina-kundan-long-earrings?variant=gid://shopify/ProductVariant/49546865836259",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15769.jpg?v=1786969669"
   },
   "gid://shopify/ProductVariant/49546888085731": {
     "product_title": "Unita Kundan Long Earrings",
