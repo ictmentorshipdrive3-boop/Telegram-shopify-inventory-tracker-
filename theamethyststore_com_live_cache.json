@@ -29258,15 +29258,6 @@
     "url": "https://www.theamethyststore.com/products/fidelia-toe-ring?variant=gid://shopify/ProductVariant/47198166581475",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-117-0367.jpg?v=1758620148"
   },
-  "gid://shopify/ProductVariant/47198173298915": {
-    "product_title": "Gloria Toe Ring",
-    "variant_title": "Default Title",
-    "sku": "AMS-117-0386",
-    "price": 1500.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/gloria-toe-ring?variant=gid://shopify/ProductVariant/47198173298915",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-117-0386.jpg?v=1758620267"
-  },
   "gid://shopify/ProductVariant/47198188110051": {
     "product_title": "Janice Toe Ring",
     "variant_title": "Default Title",
@@ -30397,7 +30388,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-117-0328",
     "price": 2500.0,
-    "stock": 3,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/prarthana-toe-ring?variant=gid://shopify/ProductVariant/47208375451875",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-117-0328.jpg?v=1758865660"
   },
@@ -123271,6 +123262,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/delia-toe-ring?variant=gid://shopify/ProductVariant/47197895131363",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-117-0350.jpg?v=1758613818"
+  },
+  "gid://shopify/ProductVariant/47198173298915": {
+    "product_title": "Gloria Toe Ring",
+    "variant_title": "Default Title",
+    "sku": "AMS-117-0386",
+    "price": 1500.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/gloria-toe-ring?variant=gid://shopify/ProductVariant/47198173298915",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-117-0386.jpg?v=1758620267"
   },
   "gid://shopify/ProductVariant/47198224220387": {
     "product_title": "Minerva Toe Ring",
