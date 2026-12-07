@@ -2011,7 +2011,7 @@
     "variant_title": "2.6",
     "sku": "261",
     "price": 1299.0,
-    "stock": 14,
+    "stock": 13,
     "url": "https://www.daivik.in/products/floral-white-bangles-pair?variant=gid://shopify/ProductVariant/42610437030110",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_ae4c3727-113e-49d7-8aa5-109ff6383b4d.heic?v=1648305961"
   },
@@ -9575,15 +9575,6 @@
     "url": "https://www.daivik.in/products/kemp-pastel-beads-necklace-with-earrings?variant=gid://shopify/ProductVariant/46297625559262",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/B4A933D6-C07F-435B-B139-0299246BAA64.jpg?v=1790318797"
   },
-  "gid://shopify/ProductVariant/46298739376350": {
-    "product_title": "Invisible AD Chain with Earrings in Two Colors (Price for Each)",
-    "variant_title": "Ruby",
-    "sku": "1222",
-    "price": 1199.0,
-    "stock": 5,
-    "url": "https://www.daivik.in/products/invisible-ad-chain-with-earrings-in-two-colors-price-for-each?variant=gid://shopify/ProductVariant/46298739376350",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/62325549-FA3A-450A-9A0A-FEE95A453473.jpg?v=1739974848"
-  },
   "gid://shopify/ProductVariant/46298390823134": {
     "product_title": "Invisible Half Moon Chain",
     "variant_title": "Default Title",
@@ -9681,15 +9672,6 @@
     "price": 799.0,
     "stock": 48,
     "url": "https://www.daivik.in/products/two-like-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/46323231785182",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/8516979F-B389-44A8-8A4E-0A80D62D19F2.jpg?v=1740581098"
-  },
-  "gid://shopify/ProductVariant/46323231817950": {
-    "product_title": "Two Line Pearl Choker with Earrings in 3 Colors (Price for Each)",
-    "variant_title": "Ruby",
-    "sku": "523",
-    "price": 799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/two-like-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/46323231817950",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/8516979F-B389-44A8-8A4E-0A80D62D19F2.jpg?v=1740581098"
   },
   "gid://shopify/ProductVariant/46610542493918": {
@@ -11911,7 +11893,7 @@
     "variant_title": "Green",
     "sku": "1663",
     "price": 599.0,
-    "stock": 48,
+    "stock": 47,
     "url": "https://www.daivik.in/products/ad-flower-layer-jhumkas?variant=gid://shopify/ProductVariant/47471681732830",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3227D9E3-A3F4-463A-AF86-3E59E3A480DF.jpg?v=1756278736"
   },
@@ -29132,6 +29114,15 @@
     "url": "https://www.daivik.in/products/lakshmi-cluster-pearl-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/46293338882270",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/E012C375-82FF-428E-87A2-DE5EB3CEDA79.jpg?v=1739798799"
   },
+  "gid://shopify/ProductVariant/46298739376350": {
+    "product_title": "Invisible AD Chain with Earrings in Two Colors (Price for Each)",
+    "variant_title": "Ruby",
+    "sku": "1222",
+    "price": 1199.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/invisible-ad-chain-with-earrings-in-two-colors-price-for-each?variant=gid://shopify/ProductVariant/46298739376350",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/62325549-FA3A-450A-9A0A-FEE95A453473.jpg?v=1739974848"
+  },
   "gid://shopify/ProductVariant/46298739409118": {
     "product_title": "Invisible AD Chain with Earrings in Two Colors (Price for Each)",
     "variant_title": "Green",
@@ -29221,6 +29212,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/lakshmi-rice-pearl-jhumkas?variant=gid://shopify/ProductVariant/46320708550878",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/F07C3F44-79C5-4730-8B5B-AB63A002D995.jpg?v=1740465862"
+  },
+  "gid://shopify/ProductVariant/46323231817950": {
+    "product_title": "Two Line Pearl Choker with Earrings in 3 Colors (Price for Each)",
+    "variant_title": "Ruby",
+    "sku": "523",
+    "price": 799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/two-like-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/46323231817950",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/8516979F-B389-44A8-8A4E-0A80D62D19F2.jpg?v=1740581098"
   },
   "gid://shopify/ProductVariant/46610542428382": {
     "product_title": "Designer Mossanite Carved stone Earrings in Three Colors (Price for Each)",
