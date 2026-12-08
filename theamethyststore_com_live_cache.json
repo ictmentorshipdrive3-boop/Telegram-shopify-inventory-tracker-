@@ -15204,7 +15204,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 26600.0,
+    "price": 25000.0,
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -22396,7 +22396,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-105-1038",
     "price": 4500.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/valentine-chain?variant=gid://shopify/ProductVariant/46971672756451",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-1038-_2.jpg?v=1754128547"
   },
@@ -108593,15 +108593,6 @@
     "url": "https://www.theamethyststore.com/products/royalistic-avikam-bracelets?variant=gid://shopify/ProductVariant/69025313423587",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1661.jpg?v=1796109438"
   },
-  "gid://shopify/ProductVariant/69025400422627": {
-    "product_title": "Regal Violet Victorian Pendant Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-6079",
-    "price": 14800.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/regal-violet-victorian-pendant-set?variant=gid://shopify/ProductVariant/69025400422627",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6079.jpg?v=1796109883"
-  },
   "gid://shopify/ProductVariant/69025416839395": {
     "product_title": "Jesvikaa  Avikam Bracelets",
     "variant_title": "Default Title",
@@ -112057,6 +112048,33 @@
     "stock": 2,
     "url": "https://www.theamethyststore.com/products/roaring-charisma-3d-spl-pendant?variant=gid://shopify/ProductVariant/69132390629603",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6329.jpg?v=1796715762"
+  },
+  "gid://shopify/ProductVariant/69132660179171": {
+    "product_title": "Glowing Fierce 3D SPL Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6313",
+    "price": 5100.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/glowing-fierce-3d-spl-pendant?variant=gid://shopify/ProductVariant/69132660179171",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6313.jpg?v=1796716271"
+  },
+  "gid://shopify/ProductVariant/69132875989219": {
+    "product_title": "Sai Baba 3D Spl Men's Ring",
+    "variant_title": "Default Title",
+    "sku": "AMS-101-2533-27\"",
+    "price": 9900.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/sai-baba-3d-spl-mens-ring?variant=gid://shopify/ProductVariant/69132875989219",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2533-27.jpg?v=1796716723"
+  },
+  "gid://shopify/ProductVariant/69132878643427": {
+    "product_title": "Regal Divinity 3D SPL Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6312",
+    "price": 8500.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/regal-divinity-3d-spl-pendant?variant=gid://shopify/ProductVariant/69132878643427",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6312.jpg?v=1796716793"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
@@ -160729,5 +160747,14 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/ancestral-treasures-nagas-drops?variant=gid://shopify/ProductVariant/68980393476323",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17348.jpg?v=1795867184"
+  },
+  "gid://shopify/ProductVariant/69025400422627": {
+    "product_title": "Regal Violet Victorian Pendant Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6079",
+    "price": 14800.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/regal-violet-victorian-pendant-set?variant=gid://shopify/ProductVariant/69025400422627",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6079.jpg?v=1796109883"
   }
 }
