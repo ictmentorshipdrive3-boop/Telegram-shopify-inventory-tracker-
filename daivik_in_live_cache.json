@@ -58,7 +58,7 @@
     "variant_title": "Default Title",
     "sku": "58",
     "price": 1799.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.daivik.in/products/58?variant=gid://shopify/ProductVariant/32600841584699",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/IMG-20191220-213907-605.jpg?v=1583699464"
   },
@@ -1210,7 +1210,7 @@
     "variant_title": "Default Title",
     "sku": "844",
     "price": 1799.0,
-    "stock": 45,
+    "stock": 44,
     "url": "https://www.daivik.in/products/full-green-cluster-pearl-jhumkas?variant=gid://shopify/ProductVariant/40988917039257",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_7aba3d56-3b1c-4d59-b6f0-c969321d0463.jpg?v=1630595479"
   },
@@ -22373,21 +22373,12 @@
     "url": "https://www.daivik.in/products/untitled-oct24_09-41-32?variant=gid://shopify/ProductVariant/49275793932510",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4BD7C784-014B-41FA-9BD4-54980C153E51.jpg?v=1792840599"
   },
-  "gid://shopify/ProductVariant/49275793965278": {
-    "product_title": "AD Droplet Earrings in 4 Colours",
-    "variant_title": "White",
-    "sku": "2004",
-    "price": 799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/untitled-oct24_09-41-32?variant=gid://shopify/ProductVariant/49275793965278",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4BD7C784-014B-41FA-9BD4-54980C153E51.jpg?v=1792840599"
-  },
   "gid://shopify/ProductVariant/49275793998046": {
     "product_title": "AD Droplet Earrings in 4 Colours",
     "variant_title": "Dark Green",
     "sku": "2004",
     "price": 799.0,
-    "stock": 32,
+    "stock": 31,
     "url": "https://www.daivik.in/products/untitled-oct24_09-41-32?variant=gid://shopify/ProductVariant/49275793998046",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4BD7C784-014B-41FA-9BD4-54980C153E51.jpg?v=1792840599"
   },
@@ -36412,6 +36403,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/simple-ruby-green-necklace-with-earrings-1?variant=gid://shopify/ProductVariant/49267023347934",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3931.heic?v=1792687405"
+  },
+  "gid://shopify/ProductVariant/49275793965278": {
+    "product_title": "AD Droplet Earrings in 4 Colours",
+    "variant_title": "White",
+    "sku": "2004",
+    "price": 799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/untitled-oct24_09-41-32?variant=gid://shopify/ProductVariant/49275793965278",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4BD7C784-014B-41FA-9BD4-54980C153E51.jpg?v=1792840599"
   },
   "gid://shopify/ProductVariant/49275794030814": {
     "product_title": "AD Droplet Earrings in 4 Colours",
