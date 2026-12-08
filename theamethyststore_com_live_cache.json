@@ -9391,7 +9391,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-6506",
     "price": 5200.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/sarahi-stone-studs?variant=gid://shopify/ProductVariant/45465921716451",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-6506_9e543286-7d81-4366-a3e5-2fd3febd6015.jpg?v=1771569112"
   },
@@ -15195,7 +15195,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 26600.0,
+    "price": 25000.0,
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -27049,7 +27049,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-10154",
     "price": 19300.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.theamethyststore.com/products/glitz-stone-jhumkas-2?variant=gid://shopify/ProductVariant/47079456473315",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-10154.jpg?v=1756645235"
   },
@@ -29258,13 +29258,31 @@
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-37?variant=gid://shopify/ProductVariant/49678793900259",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2409.jpg?v=1758456361"
   },
+  "gid://shopify/ProductVariant/47192408260835": {
+    "product_title": "Farzana Diamond Design Pair Bangle",
+    "variant_title": "2.4\"",
+    "sku": "AMS-107-2412-2.4\"",
+    "price": 35350.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/farzana-stone-pair-bangle?variant=gid://shopify/ProductVariant/47192408260835",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2412_1a1d760f-36a8-45b5-a735-47563361ae3f.jpg?v=1758457522"
+  },
   "gid://shopify/ProductVariant/49396531790051": {
     "product_title": "Farzana Diamond Design Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-2412-2.6\"",
     "price": 35146.0,
-    "stock": 1,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/farzana-stone-pair-bangle?variant=gid://shopify/ProductVariant/49396531790051",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2412_1a1d760f-36a8-45b5-a735-47563361ae3f.jpg?v=1758457522"
+  },
+  "gid://shopify/ProductVariant/49396531200227": {
+    "product_title": "Farzana Diamond Design Pair Bangle",
+    "variant_title": "2.8\"",
+    "sku": "AMS-107-2412-2.8''",
+    "price": 35000.0,
+    "stock": 2,
+    "url": "https://www.theamethyststore.com/products/farzana-stone-pair-bangle?variant=gid://shopify/ProductVariant/49396531200227",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2412_1a1d760f-36a8-45b5-a735-47563361ae3f.jpg?v=1758457522"
   },
   "gid://shopify/ProductVariant/47192456823011": {
@@ -48676,7 +48694,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-12630",
     "price": 10000.0,
-    "stock": 7,
+    "stock": 5,
     "url": "https://www.theamethyststore.com/products/stone-studs-31?variant=gid://shopify/ProductVariant/48292699308259",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-12630.jpg?v=1771569553"
   },
@@ -63449,15 +63467,6 @@
     "url": "https://www.theamethyststore.com/products/white-charming-moissanite-studs?variant=gid://shopify/ProductVariant/49388410306787",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15199.jpg?v=1783661835"
   },
-  "gid://shopify/ProductVariant/49388420038883": {
-    "product_title": "Trendy Glow Moissanite Earrings",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-15206",
-    "price": 15200.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/trendy-glow-moissanite-earrings?variant=gid://shopify/ProductVariant/49388420038883",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15206.jpg?v=1783662341"
-  },
   "gid://shopify/ProductVariant/49388644696291": {
     "product_title": "Reyvika Moissanite Earrings",
     "variant_title": "Default Title",
@@ -63493,15 +63502,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/qayra-moissanite-earrings?variant=gid://shopify/ProductVariant/49388810666211",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15163.jpg?v=1783665035"
-  },
-  "gid://shopify/ProductVariant/49388857491683": {
-    "product_title": "Chic & Trendy Moissanite Earrings",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-15164",
-    "price": 12700.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/chic-trendy-moissanite-earrings?variant=gid://shopify/ProductVariant/49388857491683",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15164.jpg?v=1783665202"
   },
   "gid://shopify/ProductVariant/49388878168291": {
     "product_title": "Harvika Moissanite Studs",
@@ -66040,15 +66040,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/3d-spl-short-necklace-38?variant=gid://shopify/ProductVariant/49430580658403",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16157.jpg?v=1784553960"
-  },
-  "gid://shopify/ProductVariant/49430585999587": {
-    "product_title": "Beautiful Moissanite Studs",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-15179",
-    "price": 6900.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/beautiful-moissanite-studs?variant=gid://shopify/ProductVariant/49430585999587",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15179.jpg?v=1784554164"
   },
   "gid://shopify/ProductVariant/49430589866211": {
     "product_title": "Glittering Moissanite Studs",
@@ -112175,6 +112166,33 @@
     "url": "https://www.theamethyststore.com/products/elegant-3d-spl-mens-ring?variant=gid://shopify/ProductVariant/69134158659811",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2540-21.jpg?v=1796724572"
   },
+  "gid://shopify/ProductVariant/69134238515427": {
+    "product_title": "Craftfully 3D SPL  Men's Ring",
+    "variant_title": "Default Title",
+    "sku": "AMS-101-2541-15\"",
+    "price": 3100.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/craftfully-3d-spl-mens-ring?variant=gid://shopify/ProductVariant/69134238515427",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2541-15.jpg?v=1796725185"
+  },
+  "gid://shopify/ProductVariant/69134253064419": {
+    "product_title": "Sacred Treasures 3D SPL Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6297",
+    "price": 11300.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/sacred-treasures-3d-spl-pendant?variant=gid://shopify/ProductVariant/69134253064419",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6297.jpg?v=1796725077"
+  },
+  "gid://shopify/ProductVariant/69134322467043": {
+    "product_title": "Divine Serenity 3D SPL Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6296",
+    "price": 14500.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/divine-serenity-3d-spl-pendant?variant=gid://shopify/ProductVariant/69134322467043",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6296.jpg?v=1796725460"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -123532,24 +123550,6 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangles-13?variant=gid://shopify/ProductVariant/47192322736355",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2397.jpg?v=1758451985"
-  },
-  "gid://shopify/ProductVariant/47192408260835": {
-    "product_title": "Farzana Diamond Design Pair Bangle",
-    "variant_title": "2.4\"",
-    "sku": "AMS-107-2412-2.4\"",
-    "price": 35350.0,
-    "stock": 0,
-    "url": "https://www.theamethyststore.com/products/farzana-stone-pair-bangle?variant=gid://shopify/ProductVariant/47192408260835",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2412_1a1d760f-36a8-45b5-a735-47563361ae3f.jpg?v=1758457522"
-  },
-  "gid://shopify/ProductVariant/49396531200227": {
-    "product_title": "Farzana Diamond Design Pair Bangle",
-    "variant_title": "2.8\"",
-    "sku": "AMS-107-2412-2.8''",
-    "price": 35000.0,
-    "stock": 0,
-    "url": "https://www.theamethyststore.com/products/farzana-stone-pair-bangle?variant=gid://shopify/ProductVariant/49396531200227",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2412_1a1d760f-36a8-45b5-a735-47563361ae3f.jpg?v=1758457522"
   },
   "gid://shopify/ProductVariant/47192425431267": {
     "product_title": "Gitali Diamond Design Pair Bangles",
@@ -146240,6 +146240,24 @@
     "url": "https://www.theamethyststore.com/products/little-cutest-moissanite-studs?variant=gid://shopify/ProductVariant/49388417974499",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15198.jpg?v=1783662182"
   },
+  "gid://shopify/ProductVariant/49388420038883": {
+    "product_title": "Trendy Glow Moissanite Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-15206",
+    "price": 15200.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/trendy-glow-moissanite-earrings?variant=gid://shopify/ProductVariant/49388420038883",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15206.jpg?v=1783662341"
+  },
+  "gid://shopify/ProductVariant/49388857491683": {
+    "product_title": "Chic & Trendy Moissanite Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-15164",
+    "price": 12700.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/chic-trendy-moissanite-earrings?variant=gid://shopify/ProductVariant/49388857491683",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15164.jpg?v=1783665202"
+  },
   "gid://shopify/ProductVariant/49388878135523": {
     "product_title": "Trending Hasli Necklace",
     "variant_title": "Default Title",
@@ -147778,6 +147796,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/victorian-jada-billa-1?variant=gid://shopify/ProductVariant/49430542483683",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4710.jpg?v=1784551589"
+  },
+  "gid://shopify/ProductVariant/49430585999587": {
+    "product_title": "Beautiful Moissanite Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-15179",
+    "price": 6900.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/beautiful-moissanite-studs?variant=gid://shopify/ProductVariant/49430585999587",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15179.jpg?v=1784554164"
   },
   "gid://shopify/ProductVariant/49436282355939": {
     "product_title": "Traditional Attigai Necklace",
