@@ -11231,15 +11231,6 @@
     "url": "https://www.theamethyststore.com/products/aaruthra-avikam-oddiyanam?variant=gid://shopify/ProductVariant/45706010755299",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0490.jpg?v=1731580446"
   },
-  "gid://shopify/ProductVariant/45706205987043": {
-    "product_title": "Floral Avikam Bracelet",
-    "variant_title": "Default Title",
-    "sku": "AMS-103-0585",
-    "price": 28900.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/floral-avikam-bracelet?variant=gid://shopify/ProductVariant/45706205987043",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-0585.jpg?v=1731586087"
-  },
   "gid://shopify/ProductVariant/45706215620835": {
     "product_title": "Blueberry Avikam Bracelet",
     "variant_title": "Default Title",
@@ -15177,7 +15168,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 26600.0,
     "stock": 3,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -16797,8 +16788,8 @@
     "product_title": "Rakshitha Diamond Design Pair Bangle",
     "variant_title": "2.4\"",
     "sku": "AMS-107-1969-2.4\"",
-    "price": 26800.0,
-    "stock": 1,
+    "price": 270002.0,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/rakshitha-stone-pair-bangle?variant=gid://shopify/ProductVariant/49396566524131",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1969-_3.jpg?v=1758884123"
   },
@@ -49666,7 +49657,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-101-2004",
     "price": 9400.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/rudra-diamond-design-ring?variant=gid://shopify/ProductVariant/48342055059683",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2004.jpg?v=1772448663"
   },
@@ -68692,7 +68683,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-104-4780",
     "price": 23600.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.theamethyststore.com/products/diamond-design-pendant-29?variant=gid://shopify/ProductVariant/49482751836387",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4780.jpg?v=1785564574"
   },
@@ -76201,15 +76192,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/glowing-oddiyanam?variant=gid://shopify/ProductVariant/49563774976227",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0941.jpg?v=1787228304"
-  },
-  "gid://shopify/ProductVariant/49563784446179": {
-    "product_title": "Lavish Diamond Design Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-17461",
-    "price": 66600.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/diamond-design-necklace-set-5?variant=gid://shopify/ProductVariant/49563784446179",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17461.jpg?v=1787228512"
   },
   "gid://shopify/ProductVariant/49563798143203": {
     "product_title": "Grand 3D Spl Pair Bangle",
@@ -84739,7 +84721,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-104-5140",
     "price": 48400.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/catchy-wonder-avikam-pendant-set?variant=gid://shopify/ProductVariant/49795610083555",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5140.jpg?v=1790078005"
   },
@@ -116296,6 +116278,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/srilekha-nagas-necklace-set?variant=gid://shopify/ProductVariant/45702518833379",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-7690.jpg?v=1731495606"
+  },
+  "gid://shopify/ProductVariant/45706205987043": {
+    "product_title": "Floral Avikam Bracelet",
+    "variant_title": "Default Title",
+    "sku": "AMS-103-0585",
+    "price": 28900.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/floral-avikam-bracelet?variant=gid://shopify/ProductVariant/45706205987043",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-0585.jpg?v=1731586087"
   },
   "gid://shopify/ProductVariant/45744828711139": {
     "product_title": "Navanya Long Earrings",
@@ -153151,6 +153142,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/nagas-oddiyanam-14?variant=gid://shopify/ProductVariant/49563753513187",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0943.jpg?v=1787227909"
+  },
+  "gid://shopify/ProductVariant/49563784446179": {
+    "product_title": "Lavish Diamond Design Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-17461",
+    "price": 66600.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/diamond-design-necklace-set-5?variant=gid://shopify/ProductVariant/49563784446179",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17461.jpg?v=1787228512"
   },
   "gid://shopify/ProductVariant/49563913388259": {
     "product_title": "Fariyaa Diamond Design Necklace Set",
