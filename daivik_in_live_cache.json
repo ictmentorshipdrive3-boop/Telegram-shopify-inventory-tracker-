@@ -1327,7 +1327,7 @@
     "variant_title": "2.4",
     "sku": "905",
     "price": 1299.0,
-    "stock": 30,
+    "stock": 29,
     "url": "https://www.daivik.in/products/golden-ad-bangles?variant=gid://shopify/ProductVariant/41342828413081",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_1404ba82-8c37-4de4-ac23-b574322c9d3b.jpg?v=1634054777"
   },
@@ -3244,7 +3244,7 @@
     "variant_title": "Default Title",
     "sku": "51",
     "price": 1299.0,
-    "stock": 9,
+    "stock": 8,
     "url": "https://www.daivik.in/products/a-18?variant=gid://shopify/ProductVariant/44091056062686",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_58993e3f-e76b-448c-99e2-c5f169092d53.heic?v=1679324285"
   },
@@ -5584,7 +5584,7 @@
     "variant_title": "Default Title",
     "sku": "912",
     "price": 1699.0,
-    "stock": 56,
+    "stock": 55,
     "url": "https://www.daivik.in/products/ad-ruby-green-pendant-long-chain-with-jhumkas?variant=gid://shopify/ProductVariant/44839540818142",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/2396BC74-FFD8-45B5-8564-97D8EAD57112.jpg?v=1709303370"
   },
@@ -6313,7 +6313,7 @@
     "variant_title": "2.6",
     "sku": "705",
     "price": 799.0,
-    "stock": 16,
+    "stock": 15,
     "url": "https://www.daivik.in/products/simple-purple-stone-bangles?variant=gid://shopify/ProductVariant/45478438371550",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/75796A7E-2A4F-4BD5-8372-A1AD1A4F18CC.jpg?v=1717337783"
   },
@@ -9589,7 +9589,7 @@
     "variant_title": "Default Title",
     "sku": "1216",
     "price": 699.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.daivik.in/products/ad-hasli-ruby-green-necklace-with-balis?variant=gid://shopify/ProductVariant/46285166837982",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/1BCD5492-A557-4AD2-B765-B7F0B3AF0179.jpg?v=1780728443"
   },
@@ -12289,7 +12289,7 @@
     "variant_title": "Default Title",
     "sku": "1683",
     "price": 799.0,
-    "stock": 39,
+    "stock": 38,
     "url": "https://www.daivik.in/products/antique-kids-jhumkas-1?variant=gid://shopify/ProductVariant/47521442529502",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/326F4D0F-A649-4EF1-B6A8-CD06CB53B495.jpg?v=1757483142"
   },
@@ -17932,7 +17932,7 @@
     "variant_title": "Default Title",
     "sku": "1896",
     "price": 399.0,
-    "stock": 28,
+    "stock": 27,
     "url": "https://www.daivik.in/products/diamond-look-alike-solatire-studs-earrings?variant=gid://shopify/ProductVariant/48286468866270",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/97FEC7F1-2A92-46CE-8ABB-EB8A4A9E9F27.jpg?v=1779882463"
   },
@@ -19804,7 +19804,7 @@
     "variant_title": "Ruby",
     "sku": "D26030",
     "price": 799.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26030?variant=gid://shopify/ProductVariant/49152668631262",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6076_9db78bb7-dbb7-4554-a1c3-8feda57b43ac.jpg?v=1791221327"
   },
@@ -21301,15 +21301,6 @@
     "stock": 2,
     "url": "https://www.daivik.in/products/diwali-sale-bangles-d26510?variant=gid://shopify/ProductVariant/49183672631518",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_70612.jpg?v=1791535669"
-  },
-  "gid://shopify/ProductVariant/49178380566750": {
-    "product_title": "Diwali Sale Bangles D26511",
-    "variant_title": "2.4",
-    "sku": "D26511",
-    "price": 649.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/diwali-sale-bangles-d26511?variant=gid://shopify/ProductVariant/49178380566750",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_70632.jpg?v=1791535674"
   },
   "gid://shopify/ProductVariant/49178380599518": {
     "product_title": "Diwali Sale Bangles D26511",
@@ -35701,6 +35692,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/diwali-sale-bangles-d26509?variant=gid://shopify/ProductVariant/49178380435678",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_70592.jpg?v=1791535657"
+  },
+  "gid://shopify/ProductVariant/49178380566750": {
+    "product_title": "Diwali Sale Bangles D26511",
+    "variant_title": "2.4",
+    "sku": "D26511",
+    "price": 649.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/diwali-sale-bangles-d26511?variant=gid://shopify/ProductVariant/49178380566750",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_70632.jpg?v=1791535674"
   },
   "gid://shopify/ProductVariant/49178380697822": {
     "product_title": "Diwali Sale Bangles D26513",
