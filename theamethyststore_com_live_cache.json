@@ -15124,7 +15124,7 @@
     "variant_title": "2.6\"",
     "sku": "AMS-107-1854-2.6''",
     "price": 28200.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/parvathi-stone-pair-bangle?variant=gid://shopify/ProductVariant/49678901936355",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1854.jpg?v=1743772770"
   },
@@ -15150,7 +15150,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 26600.0,
+    "price": 25000.0,
     "stock": 3,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -16132,7 +16132,7 @@
     "variant_title": "2.8\"",
     "sku": "AMS-107-1908-2.8\"",
     "price": 29800.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/amazing-stone-pair-bangle?variant=gid://shopify/ProductVariant/46326994632931",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1908.jpg?v=1746108455"
   },
@@ -42578,15 +42578,6 @@
     "url": "https://www.theamethyststore.com/products/anchitha-toe-ring?variant=gid://shopify/ProductVariant/47850862346467",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-117-0712.jpg?v=1768742286"
   },
-  "gid://shopify/ProductVariant/47850864247011": {
-    "product_title": "Little Classy Studs",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-12423",
-    "price": 9200.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/little-classy-studs?variant=gid://shopify/ProductVariant/47850864247011",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-12423.jpg?v=1768743128"
-  },
   "gid://shopify/ProductVariant/47850864312547": {
     "product_title": "Parvina Hook Earrings",
     "variant_title": "Default Title",
@@ -62706,7 +62697,7 @@
     "product_title": "Vithikaa Kundan Pair Bangle",
     "variant_title": "2.4\"",
     "sku": "AMS-107-3321-2.4\"",
-    "price": 56323.0,
+    "price": 64464.0,
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/kundan-pair-bangle-18?variant=gid://shopify/ProductVariant/49373457416419",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3321.jpg?v=1783420090"
@@ -129787,6 +129778,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/cutest-bugadi?variant=gid://shopify/ProductVariant/47850863755491",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-12083.jpg?v=1768742693"
+  },
+  "gid://shopify/ProductVariant/47850864247011": {
+    "product_title": "Little Classy Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-12423",
+    "price": 9200.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/little-classy-studs?variant=gid://shopify/ProductVariant/47850864247011",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-12423.jpg?v=1768743128"
   },
   "gid://shopify/ProductVariant/47850873553123": {
     "product_title": "Aarna Studs",
