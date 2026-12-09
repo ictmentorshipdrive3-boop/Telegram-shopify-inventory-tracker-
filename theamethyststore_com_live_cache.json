@@ -12626,15 +12626,6 @@
     "url": "https://www.theamethyststore.com/products/dharani-avikam-long-necklace-set?variant=gid://shopify/ProductVariant/45949930963171",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-8273.jpg?v=1738323556"
   },
-  "gid://shopify/ProductVariant/45953214611683": {
-    "product_title": "Pratipa Avikam Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-8323",
-    "price": 176000.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/pratipa-avikam-necklace-set?variant=gid://shopify/ProductVariant/45953214611683",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-8323_88e7e3ec-860e-47f6-888a-c1da1523c995.jpg?v=1789468408"
-  },
   "gid://shopify/ProductVariant/45953234305251": {
     "product_title": "Uthitha Short Necklace Set",
     "variant_title": "Default Title",
@@ -15168,7 +15159,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 26600.0,
+    "price": 25000.0,
     "stock": 3,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -79816,7 +79807,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-15958",
     "price": 5500.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.theamethyststore.com/products/classic-crafted-diamond-design-studs?variant=gid://shopify/ProductVariant/49659734753507",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15958.jpg?v=1788349290"
   },
@@ -83374,15 +83365,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/grand-bridal-3d-spl-oddiyanam?variant=gid://shopify/ProductVariant/49741482623203",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0965.jpg?v=1789477459"
-  },
-  "gid://shopify/ProductVariant/49741570113763": {
-    "product_title": "Grand 3D Spl Oddiyanam",
-    "variant_title": "Default Title",
-    "sku": "AMS-110-0967",
-    "price": 287000.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/grand-3d-spl-oddiyanam?variant=gid://shopify/ProductVariant/49741570113763",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0967.jpg?v=1789479935"
   },
   "gid://shopify/ProductVariant/49741824426211": {
     "product_title": "Unique Catchy 3D Oddiyanam",
@@ -112166,6 +112148,24 @@
     "url": "https://www.theamethyststore.com/products/royal-opulence-3d-spl-pendant?variant=gid://shopify/ProductVariant/69150807785699",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6153.jpg?v=1796797908"
   },
+  "gid://shopify/ProductVariant/69150893375715": {
+    "product_title": "Royal Artistry 3D SPL Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6152",
+    "price": 19600.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/royal-artistry-3d-spl-pendant?variant=gid://shopify/ProductVariant/69150893375715",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6152.jpg?v=1796798418"
+  },
+  "gid://shopify/ProductVariant/69150997905635": {
+    "product_title": "Noble Heritage 3D SPL Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6151",
+    "price": 16900.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/noble-heritage-3d-spl-pendant?variant=gid://shopify/ProductVariant/69150997905635",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6151.jpg?v=1796799208"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -116845,6 +116845,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/lhita-short-necklace-set?variant=gid://shopify/ProductVariant/45949600006371",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-8351.jpg?v=1738322002"
+  },
+  "gid://shopify/ProductVariant/45953214611683": {
+    "product_title": "Pratipa Avikam Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-8323",
+    "price": 176000.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/pratipa-avikam-necklace-set?variant=gid://shopify/ProductVariant/45953214611683",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-8323_88e7e3ec-860e-47f6-888a-c1da1523c995.jpg?v=1789468408"
   },
   "gid://shopify/ProductVariant/45953430028515": {
     "product_title": "Yokitha Short Necklace Set",
@@ -156841,6 +156850,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/muhurtham-3d-spl-oddiyanam?variant=gid://shopify/ProductVariant/49741509918947",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0966.jpg?v=1789477806"
+  },
+  "gid://shopify/ProductVariant/49741570113763": {
+    "product_title": "Grand 3D Spl Oddiyanam",
+    "variant_title": "Default Title",
+    "sku": "AMS-110-0967",
+    "price": 287000.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/grand-3d-spl-oddiyanam?variant=gid://shopify/ProductVariant/49741570113763",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0967.jpg?v=1789479935"
   },
   "gid://shopify/ProductVariant/49747632521443": {
     "product_title": "Bindhu Vibrant Kundan Short Necklace",
