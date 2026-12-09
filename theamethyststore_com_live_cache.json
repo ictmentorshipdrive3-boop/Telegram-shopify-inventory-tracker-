@@ -15159,7 +15159,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 26600.0,
+    "price": 25000.0,
     "stock": 3,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -19408,7 +19408,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-101-1163",
     "price": 3200.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.theamethyststore.com/products/diamond-design-ring?variant=gid://shopify/ProductVariant/46761927770339",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-1163.jpg?v=1751198021"
   },
@@ -60506,15 +60506,6 @@
     "url": "https://www.theamethyststore.com/products/3d-spl-pendant-54?variant=gid://shopify/ProductVariant/49327865594083",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4365.jpg?v=1782741301"
   },
-  "gid://shopify/ProductVariant/49327912485091": {
-    "product_title": "Divine Murugan 3D Spl Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-4368",
-    "price": 1500.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/3d-spl-pendant-55?variant=gid://shopify/ProductVariant/49327912485091",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4368.jpg?v=1782741490"
-  },
   "gid://shopify/ProductVariant/49327936897251": {
     "product_title": "Hanuman Ji 3D Spl Pendant",
     "variant_title": "Default Title",
@@ -63084,8 +63075,8 @@
     "product_title": "Triviya Red Kundan Studs",
     "variant_title": "Default Title",
     "sku": "AMS-106-15220",
-    "price": 7301.0,
-    "stock": 1,
+    "price": 7359.0,
+    "stock": 7,
     "url": "https://www.theamethyststore.com/products/kundan-studs-17?variant=gid://shopify/ProductVariant/49383189020899",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15220.jpg?v=1783591712"
   },
@@ -82636,15 +82627,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/3d-spl-pendant-76?variant=gid://shopify/ProductVariant/49727572508899",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5094.jpg?v=1789286255"
-  },
-  "gid://shopify/ProductVariant/49727577096419": {
-    "product_title": "lakshmi 3D Spl Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-5093",
-    "price": 2000.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/3d-spl-pendant-75?variant=gid://shopify/ProductVariant/49727577096419",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5093.jpg?v=1789287102"
   },
   "gid://shopify/ProductVariant/49727585878243": {
     "product_title": "Sacred 3D Spl Pendant",
@@ -144566,6 +144548,15 @@
     "url": "https://www.theamethyststore.com/products/nagas-drops-earrings-11?variant=gid://shopify/ProductVariant/49327766700259",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-14421.jpg?v=1782740485"
   },
+  "gid://shopify/ProductVariant/49327912485091": {
+    "product_title": "Divine Murugan 3D Spl Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-4368",
+    "price": 1500.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/3d-spl-pendant-55?variant=gid://shopify/ProductVariant/49327912485091",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4368.jpg?v=1782741490"
+  },
   "gid://shopify/ProductVariant/49332514390243": {
     "product_title": "Catchy Peacock 3D Spl Pendant",
     "variant_title": "Default Title",
@@ -156616,6 +156607,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/deep-adoration-3d-spl-pendant?variant=gid://shopify/ProductVariant/49727570772195",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5082.jpg?v=1789286266"
+  },
+  "gid://shopify/ProductVariant/49727577096419": {
+    "product_title": "lakshmi 3D Spl Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-5093",
+    "price": 2000.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/3d-spl-pendant-75?variant=gid://shopify/ProductVariant/49727577096419",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5093.jpg?v=1789287102"
   },
   "gid://shopify/ProductVariant/49727594266851": {
     "product_title": "Pranthikaa 3D Spl Pendant",
