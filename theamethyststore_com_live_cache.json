@@ -1808,15 +1808,6 @@
     "url": "https://www.theamethyststore.com/products/menaka-stone-studs?variant=gid://shopify/ProductVariant/43280622092515",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-106-3202.jpg?v=1687274282"
   },
-  "gid://shopify/ProductVariant/43280754114787": {
-    "product_title": "Natchathra Navarathna Studs",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-3167",
-    "price": 7980.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/natchathra-navarathna-studs?variant=gid://shopify/ProductVariant/43280754114787",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-3167.jpg?v=1748859658"
-  },
   "gid://shopify/ProductVariant/43287200432355": {
     "product_title": "Nirali Drops",
     "variant_title": "Default Title",
@@ -1858,7 +1849,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-104-0476",
     "price": 15904.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/calista-stone-pendant?variant=gid://shopify/ProductVariant/43301480071395",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-0476.jpg?v=1764589755"
   },
@@ -15150,7 +15141,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 26600.0,
     "stock": 3,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -17188,15 +17179,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/sarnitha-nagas-oddiyanam?variant=gid://shopify/ProductVariant/46425545900259",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0585.jpg?v=1749112211"
-  },
-  "gid://shopify/ProductVariant/46434691875043": {
-    "product_title": "Mayina Short Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-9473",
-    "price": 32067.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/mayina-short-necklace?variant=gid://shopify/ProductVariant/46434691875043",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-9473.jpg?v=1749194848"
   },
   "gid://shopify/ProductVariant/46457218007267": {
     "product_title": "Zuhin Layer Necklace",
@@ -19840,7 +19822,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-105-0382-M",
     "price": 8200.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/mangalsutra-chain-double-layer-24?variant=gid://shopify/ProductVariant/46779086012643",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-0382_M.jpg?v=1775371745"
   },
@@ -23128,15 +23110,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/krishmika-anklets?variant=gid://shopify/ProductVariant/46997201617123",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-114-0594_3.jpg?v=1754648659"
-  },
-  "gid://shopify/ProductVariant/46997286912227": {
-    "product_title": "Raveena Anklets",
-    "variant_title": "Default Title",
-    "sku": "AMS-114-0597",
-    "price": 13000.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/raveena-anklets?variant=gid://shopify/ProductVariant/46997286912227",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-114-0597.jpg?v=1754650290"
   },
   "gid://shopify/ProductVariant/46997346812131": {
     "product_title": "Yalina Anklets",
@@ -66586,7 +66559,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-15403",
     "price": 4500.0,
-    "stock": 1,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/diamond-design-stud-7?variant=gid://shopify/ProductVariant/49442367471843",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15403.jpg?v=1784878324"
   },
@@ -112922,6 +112895,15 @@
     "url": "https://www.theamethyststore.com/products/fiyama-stone-studs?variant=gid://shopify/ProductVariant/43278731772131",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-3210.jpg?v=1716038723"
   },
+  "gid://shopify/ProductVariant/43280754114787": {
+    "product_title": "Natchathra Navarathna Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-3167",
+    "price": 7980.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/natchathra-navarathna-studs?variant=gid://shopify/ProductVariant/43280754114787",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-3167.jpg?v=1748859658"
+  },
   "gid://shopify/ProductVariant/43291777532131": {
     "product_title": "Flashing Stone Jhumkas",
     "variant_title": "Default Title",
@@ -118664,6 +118646,15 @@
     "url": "https://www.theamethyststore.com/products/lathika-short-necklace?variant=gid://shopify/ProductVariant/46431509151971",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-9471.jpg?v=1749189235"
   },
+  "gid://shopify/ProductVariant/46434691875043": {
+    "product_title": "Mayina Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-9473",
+    "price": 32067.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/mayina-short-necklace?variant=gid://shopify/ProductVariant/46434691875043",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-9473.jpg?v=1749194848"
+  },
   "gid://shopify/ProductVariant/46434744697059": {
     "product_title": "Grazian Short Necklace",
     "variant_title": "Default Title",
@@ -121354,6 +121345,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/ishmita-bracelet?variant=gid://shopify/ProductVariant/46997086830819",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-0873_1.jpg?v=1754645811"
+  },
+  "gid://shopify/ProductVariant/46997286912227": {
+    "product_title": "Raveena Anklets",
+    "variant_title": "Default Title",
+    "sku": "AMS-114-0597",
+    "price": 13000.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/raveena-anklets?variant=gid://shopify/ProductVariant/46997286912227",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-114-0597.jpg?v=1754650290"
   },
   "gid://shopify/ProductVariant/46997322825955": {
     "product_title": "Triyona Anklets",
