@@ -3140,15 +3140,6 @@
     "url": "https://www.rasasilver.com/products/empriva-studs?variant=gid://shopify/ProductVariant/50829261046057",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/COMPRESSP258_1.jpg?v=1756547897"
   },
-  "gid://shopify/ProductVariant/50829342114089": {
-    "product_title": "Roja Sparkler Studs",
-    "variant_title": "Default Title",
-    "sku": "R17358",
-    "price": 2380.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/roja-sparkler-studs?variant=gid://shopify/ProductVariant/50829342114089",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/COMPRESSP243_1.jpg?v=1756552987"
-  },
   "gid://shopify/ProductVariant/50829389005097": {
     "product_title": "Squavia Stud Earrings",
     "variant_title": "Default Title",
@@ -15484,7 +15475,7 @@
     "variant_title": "Default Title",
     "sku": "R31487",
     "price": 3830.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.rasasilver.com/products/pear-navaratna-pendant-set?variant=gid://shopify/ProductVariant/53290470867241",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_25Jun2406_resized.jpg?v=1783510632"
   },
@@ -15592,7 +15583,7 @@
     "variant_title": "Default Title",
     "sku": "R31946",
     "price": 3400.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/starry-shine-stone-pendant-set?variant=gid://shopify/ProductVariant/53290726785321",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_25Jun2421_resized.jpg?v=1783590147"
   },
@@ -15781,7 +15772,7 @@
     "variant_title": "Default Title",
     "sku": "R31923",
     "price": 4845.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.rasasilver.com/products/ratna-pushpam-stone-studs?variant=gid://shopify/ProductVariant/53292365021481",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_25Jun2267_resized.jpg?v=1782893261"
   },
@@ -15790,7 +15781,7 @@
     "variant_title": "Default Title",
     "sku": "R31924",
     "price": 1960.0,
-    "stock": 5,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/petal-sparkle-stone-studs?variant=gid://shopify/ProductVariant/53296567877929",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_25Jun2197_resized.jpg?v=1782893595"
   },
@@ -15835,7 +15826,7 @@
     "variant_title": "Default Title",
     "sku": "R31485",
     "price": 3660.0,
-    "stock": 8,
+    "stock": 7,
     "url": "https://www.rasasilver.com/products/mango-flora-stone-studs?variant=gid://shopify/ProductVariant/53296605528361",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_25Jun2114_resized.jpg?v=1782825543"
   },
@@ -15862,7 +15853,7 @@
     "variant_title": "Default Title",
     "sku": "R31497",
     "price": 4250.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.rasasilver.com/products/panna-moti-stone-danglers?variant=gid://shopify/ProductVariant/53296661889321",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_25Jun2365_resized.jpg?v=1784354782"
   },
@@ -18634,7 +18625,7 @@
     "variant_title": "Default Title",
     "sku": "R30484",
     "price": 4300.0,
-    "stock": 36,
+    "stock": 35,
     "url": "https://www.rasasilver.com/products/back-chain?variant=gid://shopify/ProductVariant/53426656870697",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/ChatGPTImageAug24_2026_12_36_13PM.png?v=1787555201"
   },
@@ -23371,6 +23362,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/morjhari-kusuma-studs?variant=gid://shopify/ProductVariant/50829332381993",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/COMPRESSP186_1.jpg?v=1756552467"
+  },
+  "gid://shopify/ProductVariant/50829342114089": {
+    "product_title": "Roja Sparkler Studs",
+    "variant_title": "Default Title",
+    "sku": "R17358",
+    "price": 2380.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/roja-sparkler-studs?variant=gid://shopify/ProductVariant/50829342114089",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/COMPRESSP243_1.jpg?v=1756552987"
   },
   "gid://shopify/ProductVariant/50829400867113": {
     "product_title": "Pearlora Chand Studs",
