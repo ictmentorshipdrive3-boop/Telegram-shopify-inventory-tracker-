@@ -7456,7 +7456,7 @@
     "variant_title": "2.4",
     "sku": "R20179",
     "price": 22780.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.rasasilver.com/products/ratna-harini-bangles?variant=gid://shopify/ProductVariant/52209708990761",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0205copy_resized_fbd98776-4e70-471d-b5a7-c1f430b633dc.jpg?v=1764661858"
   },
@@ -21382,6 +21382,15 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/temple-necklace-8?variant=gid://shopify/ProductVariant/67849889513769",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R39795.jpg?v=1795500760"
+  },
+  "gid://shopify/ProductVariant/67992703828265": {
+    "product_title": "Andal Antique Ring",
+    "variant_title": "Default Title",
+    "sku": "R16099",
+    "price": 4930.0,
+    "stock": 2,
+    "url": "https://www.rasasilver.com/products/andal-antique-ring?variant=gid://shopify/ProductVariant/67992703828265",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_12_Mar16266_resized_3f5ce40b-8920-4f1c-b6b7-83065122b7b1.jpg?v=1796888771"
   },
   "gid://shopify/ProductVariant/49817219170601": {
     "product_title": "Floral Gemstone Necklace",
@@ -50110,14 +50119,5 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/aavira-kundan-necklace?variant=gid://shopify/ProductVariant/67959339581737",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/OrnatePinkandGreenFloralNecklace.png?v=1796450293"
-  },
-  "gid://shopify/ProductVariant/67992703828265": {
-    "product_title": "Andal Antique Ring",
-    "variant_title": "Default Title",
-    "sku": "R16099",
-    "price": 4930.0,
-    "stock": 0,
-    "url": "https://www.rasasilver.com/products/andal-antique-ring?variant=gid://shopify/ProductVariant/67992703828265",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_12_Mar16266_resized_3f5ce40b-8920-4f1c-b6b7-83065122b7b1.jpg?v=1796888771"
   }
 }
