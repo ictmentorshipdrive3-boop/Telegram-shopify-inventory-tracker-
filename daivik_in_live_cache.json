@@ -9553,7 +9553,7 @@
     "variant_title": "Default Title",
     "sku": "1522",
     "price": 799.0,
-    "stock": 20,
+    "stock": 19,
     "url": "https://www.daivik.in/products/jadau-kemp-lotus-pearl-chain-anklets?variant=gid://shopify/ProductVariant/46152725430494",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/362EB78E-D420-4B06-A79E-4DBCCED82C6A.jpg?v=1734271145"
   },
@@ -18958,7 +18958,7 @@
     "variant_title": "Default Title",
     "sku": "1392",
     "price": 1399.0,
-    "stock": 10,
+    "stock": 9,
     "url": "https://www.daivik.in/products/diamond-look-alike-droplet-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/48349854826718",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/193E0811-E902-465F-969F-CA6DB724521D.jpg?v=1781975628"
   },
@@ -21469,7 +21469,7 @@
     "variant_title": "Default Title",
     "sku": "D26111",
     "price": 1199.0,
-    "stock": 20,
+    "stock": 19,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26111?variant=gid://shopify/ProductVariant/49169749049566",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_68212.jpg?v=1791457431"
   },
@@ -22976,15 +22976,6 @@
     "url": "https://www.daivik.in/products/hipchain-1?variant=gid://shopify/ProductVariant/49219097985246",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D85958B3-3275-41B8-AC90-AF79E87173B9.jpg?v=1792079728"
   },
-  "gid://shopify/ProductVariant/49230125564126": {
-    "product_title": "AD Ruby Green Balis",
-    "variant_title": "Default Title",
-    "sku": "1994",
-    "price": 799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/ad-ruby-green-balis?variant=gid://shopify/ProductVariant/49230125564126",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3922.heic?v=1792254792"
-  },
   "gid://shopify/ProductVariant/49230129037534": {
     "product_title": "Hydrodoublet Small Balis",
     "variant_title": "Default Title",
@@ -23107,7 +23098,7 @@
     "variant_title": "Ruby",
     "sku": "2004",
     "price": 799.0,
-    "stock": 14,
+    "stock": 13,
     "url": "https://www.daivik.in/products/untitled-oct24_09-41-32?variant=gid://shopify/ProductVariant/49275793932510",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4BD7C784-014B-41FA-9BD4-54980C153E51.jpg?v=1792840599"
   },
@@ -23323,7 +23314,7 @@
     "variant_title": "Default Title",
     "sku": "2015",
     "price": 499.0,
-    "stock": 31,
+    "stock": 30,
     "url": "https://www.daivik.in/products/ad-droplet-earrings?variant=gid://shopify/ProductVariant/49428003848414",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-BC294F45-13B3-4C08-8361-0016035795E5-L0-001.jpg?v=1794500826"
   },
@@ -23395,7 +23386,7 @@
     "variant_title": "Default Title",
     "sku": "358",
     "price": 699.0,
-    "stock": 31,
+    "stock": 30,
     "url": "https://www.daivik.in/products/ghungroo-beads-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/49477109383390",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5783.jpg?v=1795154861"
   },
@@ -36430,6 +36421,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/hipchain?variant=gid://shopify/ProductVariant/49219095167198",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/38C926B1-9D55-4D9F-BAD5-764F553AECBF.jpg?v=1791971406"
+  },
+  "gid://shopify/ProductVariant/49230125564126": {
+    "product_title": "AD Ruby Green Balis",
+    "variant_title": "Default Title",
+    "sku": "1994",
+    "price": 799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/ad-ruby-green-balis?variant=gid://shopify/ProductVariant/49230125564126",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3922.heic?v=1792254792"
   },
   "gid://shopify/ProductVariant/49242253721822": {
     "product_title": "Simple AD Peacock Necklace with Earrings",
