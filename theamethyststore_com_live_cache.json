@@ -15159,7 +15159,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 26600.0,
+    "price": 25000.0,
     "stock": 3,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -23012,15 +23012,6 @@
     "url": "https://www.theamethyststore.com/products/classic-kundan-jhumkhas?variant=gid://shopify/ProductVariant/46994302894307",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-9612.jpg?v=1754575198"
   },
-  "gid://shopify/ProductVariant/46996377403619": {
-    "product_title": "Krivya Stone Short Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-10773",
-    "price": 48279.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/krivya-stone-long-necklace?variant=gid://shopify/ProductVariant/46996377403619",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-10773.jpg?v=1754631709"
-  },
   "gid://shopify/ProductVariant/46996410794211": {
     "product_title": "Shanaya Stone Short Necklace",
     "variant_title": "Default Title",
@@ -23227,15 +23218,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/unique-designed-anklets?variant=gid://shopify/ProductVariant/47000662409443",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-114-0708.jpg?v=1754802389"
-  },
-  "gid://shopify/ProductVariant/47000662474979": {
-    "product_title": "Sparkle Star Anklets",
-    "variant_title": "Default Title",
-    "sku": "AMS-114-0709",
-    "price": 5700.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/sparkle-star-anklets?variant=gid://shopify/ProductVariant/47000662474979",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-114-0709_1.jpg?v=1754821280"
   },
   "gid://shopify/ProductVariant/47000704745699": {
     "product_title": "Prathikha Anklets",
@@ -88181,15 +88163,6 @@
     "url": "https://www.theamethyststore.com/products/graceful-stone-short-necklace?variant=gid://shopify/ProductVariant/67619200729315",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18464.jpg?v=1791028539"
   },
-  "gid://shopify/ProductVariant/67619204563171": {
-    "product_title": "Fantastic Bugadi Earrings",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-16328",
-    "price": 5278.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/fantastic-bugadi-earrings?variant=gid://shopify/ProductVariant/67619204563171",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16328.jpg?v=1791028822"
-  },
   "gid://shopify/ProductVariant/67619209478371": {
     "product_title": "Shivanikaa Stone Short Necklace",
     "variant_title": "Default Title",
@@ -112364,6 +112337,33 @@
     "url": "https://www.theamethyststore.com/products/gorgeous-3d-spl-bracelet?variant=gid://shopify/ProductVariant/69199887270115",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1683.jpg?v=1796886036"
   },
+  "gid://shopify/ProductVariant/69199929802979": {
+    "product_title": "Exquisite 3D Spl Bracelet",
+    "variant_title": "Default Title",
+    "sku": "AMS-103-1684",
+    "price": 10300.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/exquisite-3d-spl-bracelet?variant=gid://shopify/ProductVariant/69199929802979",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1684.jpg?v=1796886280"
+  },
+  "gid://shopify/ProductVariant/69200018440419": {
+    "product_title": "Alluring 3D Spl Bracelet",
+    "variant_title": "Default Title",
+    "sku": "AMS-103-1685",
+    "price": 10800.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/alluring-3d-spl-bracelet?variant=gid://shopify/ProductVariant/69200018440419",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1685.jpg?v=1796886521"
+  },
+  "gid://shopify/ProductVariant/69200083943651": {
+    "product_title": "Radiant 3D Spl Bracelet",
+    "variant_title": "Default Title",
+    "sku": "AMS-103-1687",
+    "price": 9800.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/radiant-3d-spl-bracelet-1?variant=gid://shopify/ProductVariant/69200083943651",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1687.jpg?v=1796886933"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -121517,6 +121517,15 @@
     "url": "https://www.theamethyststore.com/products/vianna-stone-long-necklace?variant=gid://shopify/ProductVariant/46996363280611",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-10769.jpg?v=1754631067"
   },
+  "gid://shopify/ProductVariant/46996377403619": {
+    "product_title": "Krivya Stone Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-10773",
+    "price": 48279.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/krivya-stone-long-necklace?variant=gid://shopify/ProductVariant/46996377403619",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-10773.jpg?v=1754631709"
+  },
   "gid://shopify/ProductVariant/46996430356707": {
     "product_title": "Aashni Stone Short Necklace",
     "variant_title": "Default Title",
@@ -121606,6 +121615,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/trendy-look-anklets?variant=gid://shopify/ProductVariant/47000662212835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-114-0707.jpg?v=1754802228"
+  },
+  "gid://shopify/ProductVariant/47000662474979": {
+    "product_title": "Sparkle Star Anklets",
+    "variant_title": "Default Title",
+    "sku": "AMS-114-0709",
+    "price": 5700.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/sparkle-star-anklets?variant=gid://shopify/ProductVariant/47000662474979",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-114-0709_1.jpg?v=1754821280"
   },
   "gid://shopify/ProductVariant/47000684986595": {
     "product_title": "Cute Floral Anklets",
@@ -158947,6 +158965,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/pretty-precious-bugadi-earrings?variant=gid://shopify/ProductVariant/67619182608611",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16330.jpg?v=1791026319"
+  },
+  "gid://shopify/ProductVariant/67619204563171": {
+    "product_title": "Fantastic Bugadi Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-16328",
+    "price": 5278.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/fantastic-bugadi-earrings?variant=gid://shopify/ProductVariant/67619204563171",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16328.jpg?v=1791028822"
   },
   "gid://shopify/ProductVariant/67619207446755": {
     "product_title": "Vibrant Stone Short Necklace",
