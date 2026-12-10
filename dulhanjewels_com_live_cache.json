@@ -4877,15 +4877,6 @@
     "url": "https://www.dulhanjewels.com/products/triple-layer-victorian-emerald-polki-necklace-with-matching-earrings?variant=gid://shopify/ProductVariant/68917474492722",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5624.jpg?v=1796886082"
   },
-  "gid://shopify/ProductVariant/68917482848562": {
-    "product_title": "Radiant Victorian Necklace With Beads Hangings And Matching Earrings",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 2800.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/radiant-victorian-necklace-with-beads-hangings-and-matching-earrings?variant=gid://shopify/ProductVariant/68917482848562",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5607.jpg?v=1796886385"
-  },
   "gid://shopify/ProductVariant/68917502738738": {
     "product_title": "Simple Victorian Necklace With Matching Earrings",
     "variant_title": "Default Title",
@@ -5317,5 +5308,14 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/unique-multicolour-single-kada-with-emerald-centerpiece?variant=gid://shopify/ProductVariant/68917471084850",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5643.jpg?v=1796885539"
+  },
+  "gid://shopify/ProductVariant/68917482848562": {
+    "product_title": "Radiant Victorian Necklace With Beads Hangings And Matching Earrings",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 2800.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/radiant-victorian-necklace-with-beads-hangings-and-matching-earrings?variant=gid://shopify/ProductVariant/68917482848562",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5607.jpg?v=1796886385"
   }
 }
