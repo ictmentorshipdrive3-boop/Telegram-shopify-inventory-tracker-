@@ -868,7 +868,7 @@
     "variant_title": "Ruby Pink",
     "sku": "R23211",
     "price": 16240.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.rasasilver.com/products/meadow-muse-pendant?variant=gid://shopify/ProductVariant/52518560825641",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R2675.jpg?v=1769672524"
   },
@@ -1465,15 +1465,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/damyanti-drops-danglers?variant=gid://shopify/ProductVariant/50389424734505",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/SSP00947copy.jpg?v=1748000107"
-  },
-  "gid://shopify/ProductVariant/50400372359465": {
-    "product_title": "Kamal Pankhuri Danglers",
-    "variant_title": "Default Title",
-    "sku": "R3614",
-    "price": 13345.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/kamal-pankhuri-danglers?variant=gid://shopify/ProductVariant/50400372359465",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/SSP01227copy.jpg?v=1748076282"
   },
   "gid://shopify/ProductVariant/50400962216233": {
     "product_title": "Amrapali Spark Short Necklace",
@@ -9016,15 +9007,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/ovala-victorian-necklace-set?variant=gid://shopify/ProductVariant/52463930310953",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_14Jan0945_resized.jpg?v=1769076308"
-  },
-  "gid://shopify/ProductVariant/52463934701865": {
-    "product_title": "Hemvya Victorian Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "R20565",
-    "price": 34085.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/hemvya-victorian-necklace-set?variant=gid://shopify/ProductVariant/52463934701865",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_14Jan0921_resized.jpg?v=1769076507"
   },
   "gid://shopify/ProductVariant/52463936700713": {
     "product_title": "Archira Victorian Necklace Set",
@@ -17797,7 +17779,7 @@
     "variant_title": "Default Title",
     "sku": "R29111",
     "price": 935.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.rasasilver.com/products/heart-stone-buggadi?variant=gid://shopify/ProductVariant/53398610116905",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Cat_41_107_4Aug38665.jpg?v=1786712936"
   },
@@ -21841,6 +21823,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/rajeswari-danglers?variant=gid://shopify/ProductVariant/50389530411305",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/SSP01129copy.jpg?v=1748064654"
+  },
+  "gid://shopify/ProductVariant/50400372359465": {
+    "product_title": "Kamal Pankhuri Danglers",
+    "variant_title": "Default Title",
+    "sku": "R3614",
+    "price": 13345.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/kamal-pankhuri-danglers?variant=gid://shopify/ProductVariant/50400372359465",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/SSP01227copy.jpg?v=1748076282"
   },
   "gid://shopify/ProductVariant/50420296843561": {
     "product_title": "Shriya Kal\u0101 Nakash Daab",
@@ -34765,6 +34756,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/pear-detachable-victorian-set?variant=gid://shopify/ProductVariant/52463904817449",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_14Jan1027_resized.jpg?v=1769076102"
+  },
+  "gid://shopify/ProductVariant/52463934701865": {
+    "product_title": "Hemvya Victorian Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "R20565",
+    "price": 34085.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/hemvya-victorian-necklace-set?variant=gid://shopify/ProductVariant/52463934701865",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_14Jan0921_resized.jpg?v=1769076507"
   },
   "gid://shopify/ProductVariant/52463944696105": {
     "product_title": "Kanvitha Victorian Necklace Set",
