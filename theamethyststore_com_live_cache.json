@@ -12622,7 +12622,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-8279",
     "price": 34962.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/rishit-short-necklace-set?variant=gid://shopify/ProductVariant/45953239711971",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-8279.jpg?v=1738335885"
   },
@@ -15132,7 +15132,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 26600.0,
+    "price": 25000.0,
     "stock": 3,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -87830,15 +87830,6 @@
     "url": "https://www.theamethyststore.com/products/vivid-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/67614906253539",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18643.jpg?v=1790928805"
   },
-  "gid://shopify/ProductVariant/67614956159203": {
-    "product_title": "Brilliance Moissanite Short Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-18646",
-    "price": 59100.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/brilliance-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/67614956159203",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18646.jpg?v=1790930042"
-  },
   "gid://shopify/ProductVariant/67615307923683": {
     "product_title": "Lovely Mangalsutra Chain With Earrings",
     "variant_title": "Default Title",
@@ -159082,6 +159073,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/graceful-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/67614928601315",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18645.jpg?v=1790929485"
+  },
+  "gid://shopify/ProductVariant/67614956159203": {
+    "product_title": "Brilliance Moissanite Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-18646",
+    "price": 59100.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/brilliance-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/67614956159203",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18646.jpg?v=1790930042"
   },
   "gid://shopify/ProductVariant/67615303500003": {
     "product_title": "Finely Crafted Moissanite Short Necklace Set",
