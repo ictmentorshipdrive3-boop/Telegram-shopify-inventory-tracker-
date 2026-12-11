@@ -7474,7 +7474,7 @@
     "variant_title": "Default Title",
     "sku": "1113",
     "price": 1199.0,
-    "stock": 40,
+    "stock": 39,
     "url": "https://www.daivik.in/products/kids-adult-kemp-pearl-choker?variant=gid://shopify/ProductVariant/45885074571486",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3906CCD9-E87A-4AFC-B898-C5D7FA1F8414.jpg?v=1726241478"
   },
@@ -9535,7 +9535,7 @@
     "variant_title": "Default Title",
     "sku": "1522",
     "price": 799.0,
-    "stock": 17,
+    "stock": 16,
     "url": "https://www.daivik.in/products/jadau-kemp-lotus-pearl-chain-anklets?variant=gid://shopify/ProductVariant/46152725430494",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/362EB78E-D420-4B06-A79E-4DBCCED82C6A.jpg?v=1734271145"
   },
@@ -12496,7 +12496,7 @@
     "variant_title": "Lotus",
     "sku": "1665",
     "price": 1299.0,
-    "stock": 36,
+    "stock": 35,
     "url": "https://www.daivik.in/products/antique-jadau-adjustable-finger-ring?variant=gid://shopify/ProductVariant/47476202602718",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/8EBA8974-AE2C-4F0B-B913-2BE70CC184C3.jpg?v=1756399265"
   },
@@ -14521,7 +14521,7 @@
     "variant_title": "8 Inches String - Half Moolam",
     "sku": "3502",
     "price": 1299.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.daivik.in/products/elegant-bloomed-jasmine-flower-artificial-gajra-16-inches?variant=gid://shopify/ProductVariant/47542601154782",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0354.heic?v=1758199815"
   },
@@ -14593,7 +14593,7 @@
     "variant_title": "8 Inches String - Half Moolam",
     "sku": "3507",
     "price": 1299.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.daivik.in/products/elegant-jasmine-mullai-flower-artificial-gajra-16-inches?variant=gid://shopify/ProductVariant/47542601515230",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0344.heic?v=1758199863"
   },
@@ -15460,15 +15460,6 @@
     "stock": 21,
     "url": "https://www.daivik.in/products/ad-peacock-earcuff?variant=gid://shopify/ProductVariant/47681078493406",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/B1013000-FED6-4FCB-B4D4-7FF947E5D6E5.jpg?v=1763205799"
-  },
-  "gid://shopify/ProductVariant/47683033366750": {
-    "product_title": "Detachable 3 in 1 Pendant with Lakshmi Long Haram & Earrings",
-    "variant_title": "Default Title",
-    "sku": "1336",
-    "price": 11999.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/detachable-3-in-1-pendant-with-lakshmi-long-haram-earrings?variant=gid://shopify/ProductVariant/47683033366750",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/FDBA761C-B621-49B3-A6B7-5CB0596B548D.jpg?v=1763222858"
   },
   "gid://shopify/ProductVariant/47686605537502": {
     "product_title": "Pure kemp Brass Jadau Jhumkas with Kemp Mattal",
@@ -32056,6 +32047,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/untitled-nov15_20-02?variant=gid://shopify/ProductVariant/47681210187998",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/5ECF83A6-5C20-42F2-8058-A97016C70211.jpg?v=1763268878"
+  },
+  "gid://shopify/ProductVariant/47683033366750": {
+    "product_title": "Detachable 3 in 1 Pendant with Lakshmi Long Haram & Earrings",
+    "variant_title": "Default Title",
+    "sku": "1336",
+    "price": 11999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/detachable-3-in-1-pendant-with-lakshmi-long-haram-earrings?variant=gid://shopify/ProductVariant/47683033366750",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/FDBA761C-B621-49B3-A6B7-5CB0596B548D.jpg?v=1763222858"
   },
   "gid://shopify/ProductVariant/47686210584798": {
     "product_title": "Antique Jadau Peacock Billai with Mattal",
