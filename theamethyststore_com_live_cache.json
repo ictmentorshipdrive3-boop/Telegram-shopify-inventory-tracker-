@@ -15132,7 +15132,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 26600.0,
+    "price": 25000.0,
     "stock": 3,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -63836,15 +63836,6 @@
     "url": "https://www.theamethyststore.com/products/hasli-necklace-108?variant=gid://shopify/ProductVariant/49396993523939",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16582_4709a6f8-273c-4f12-aad8-cf4c9b6465e9.jpg?v=1783859394"
   },
-  "gid://shopify/ProductVariant/49397034189027": {
-    "product_title": "Vinitha Bracelet",
-    "variant_title": "Default Title",
-    "sku": "AMS-103-1335",
-    "price": 3800.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/bracelet-20?variant=gid://shopify/ProductVariant/49397034189027",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1335.jpg?v=1783862253"
-  },
   "gid://shopify/ProductVariant/49405079847139": {
     "product_title": "Trendy Look Long Necklace",
     "variant_title": "Default Title",
@@ -87478,15 +87469,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/swan-pendant?variant=gid://shopify/ProductVariant/67609129156835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5220.jpg?v=1790843245"
-  },
-  "gid://shopify/ProductVariant/67609138594019": {
-    "product_title": "Effortlessly Wearable Stone Single Bangle",
-    "variant_title": "2.8",
-    "sku": "AMS-107-3619-2.8\"",
-    "price": 12314.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/effortlessly-wearable-stone-single-bangle?variant=gid://shopify/ProductVariant/67609138594019",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3619-2.8.jpg?v=1790843832"
   },
   "gid://shopify/ProductVariant/67609218089187": {
     "product_title": "Radiant Pendant",
@@ -112597,6 +112579,24 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/glittering-short-necklace-2?variant=gid://shopify/ProductVariant/69270917841123",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20263_2.jpg?v=1796973317"
+  },
+  "gid://shopify/ProductVariant/69270996025571": {
+    "product_title": "Chic Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20264",
+    "price": 29700.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/chic-short-necklace?variant=gid://shopify/ProductVariant/69270996025571",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20264_2.jpg?v=1796973690"
+  },
+  "gid://shopify/ProductVariant/69271084794083": {
+    "product_title": "Splendorous  Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20266",
+    "price": 28900.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/splendorous-short-necklace?variant=gid://shopify/ProductVariant/69271084794083",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20266_2.jpg?v=1796974132"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
@@ -147581,6 +147581,15 @@
     "url": "https://www.theamethyststore.com/products/hasli-with-pendant-set-18?variant=gid://shopify/ProductVariant/49397017903331",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16598.jpg?v=1783861048"
   },
+  "gid://shopify/ProductVariant/49397034189027": {
+    "product_title": "Vinitha Bracelet",
+    "variant_title": "Default Title",
+    "sku": "AMS-103-1335",
+    "price": 3800.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/bracelet-20?variant=gid://shopify/ProductVariant/49397034189027",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1335.jpg?v=1783862253"
+  },
   "gid://shopify/ProductVariant/49397096579299": {
     "product_title": "Charm Chain",
     "variant_title": "Default Title",
@@ -158884,6 +158893,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/ornate-verde-stone-single-bangle?variant=gid://shopify/ProductVariant/67609129189603",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3618-2.8.jpg?v=1790843291"
+  },
+  "gid://shopify/ProductVariant/67609138594019": {
+    "product_title": "Effortlessly Wearable Stone Single Bangle",
+    "variant_title": "2.8",
+    "sku": "AMS-107-3619-2.8\"",
+    "price": 12314.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/effortlessly-wearable-stone-single-bangle?variant=gid://shopify/ProductVariant/67609138594019",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3619-2.8.jpg?v=1790843832"
   },
   "gid://shopify/ProductVariant/67609272451299": {
     "product_title": "Impressive Earrings",
