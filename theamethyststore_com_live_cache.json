@@ -15132,7 +15132,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 26600.0,
+    "price": 25000.0,
     "stock": 3,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -29200,7 +29200,7 @@
     "variant_title": "2.8\"",
     "sku": "AMS-107-2412-2.8''",
     "price": 35000.0,
-    "stock": 2,
+    "stock": 4,
     "url": "https://www.theamethyststore.com/products/farzana-stone-pair-bangle?variant=gid://shopify/ProductVariant/49396531200227",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2412_1a1d760f-36a8-45b5-a735-47563361ae3f.jpg?v=1758457522"
   },
@@ -72467,6 +72467,15 @@
     "url": "https://www.theamethyststore.com/products/diamond-design-pair-bangles?variant=gid://shopify/ProductVariant/49527581737187",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3396_2.jpg?v=1786618217"
   },
+  "gid://shopify/ProductVariant/49527627481315": {
+    "product_title": "Sparkling Diamond Design Pair Bangles",
+    "variant_title": "2.8\"",
+    "sku": "AMS-107-3397-2.8\"",
+    "price": 28000.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/sparkling-diamond-design-pair-bangles?variant=gid://shopify/ProductVariant/49527627481315",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3397_2.jpg?v=1786618369"
+  },
   "gid://shopify/ProductVariant/49527681450211": {
     "product_title": "Spark Diamond Design Pair Bangles",
     "variant_title": "2.6\"",
@@ -83311,15 +83320,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/grand-bridal-3d-spl-oddiyanam?variant=gid://shopify/ProductVariant/49741482623203",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0965.jpg?v=1789477459"
-  },
-  "gid://shopify/ProductVariant/49741824426211": {
-    "product_title": "Unique Catchy 3D Oddiyanam",
-    "variant_title": "Default Title",
-    "sku": "AMS-110-0968",
-    "price": 188700.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/unique-catchy-3d-oddiyanam?variant=gid://shopify/ProductVariant/49741824426211",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0968.jpg?v=1789480960"
   },
   "gid://shopify/ProductVariant/49746577031395": {
     "product_title": "Glitzy Nagas Long Necklace",
@@ -112606,6 +112606,15 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/divinity-short-necklace?variant=gid://shopify/ProductVariant/69271135453411",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20267_2.jpg?v=1796974792"
+  },
+  "gid://shopify/ProductVariant/69271260463331": {
+    "product_title": "Timeless Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20269",
+    "price": 23000.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/timeless-short-necklace-2?variant=gid://shopify/ProductVariant/69271260463331",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20269_2.jpg?v=1796975174"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
@@ -152540,15 +152549,6 @@
     "url": "https://www.theamethyststore.com/products/nagas-long-necklace-set-2?variant=gid://shopify/ProductVariant/49527506600163",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17596.jpg?v=1786616940"
   },
-  "gid://shopify/ProductVariant/49527627481315": {
-    "product_title": "Sparkling Diamond Design Pair Bangles",
-    "variant_title": "2.8\"",
-    "sku": "AMS-107-3397-2.8\"",
-    "price": 29800.0,
-    "stock": 0,
-    "url": "https://www.theamethyststore.com/products/sparkling-diamond-design-pair-bangles?variant=gid://shopify/ProductVariant/49527627481315",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3397_2.jpg?v=1786618369"
-  },
   "gid://shopify/ProductVariant/49527633051875": {
     "product_title": "Pranitha Diamond Design Pair Bangles",
     "variant_title": "2.4\"",
@@ -157354,6 +157354,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/grand-3d-spl-oddiyanam?variant=gid://shopify/ProductVariant/49741570113763",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0967.jpg?v=1789479935"
+  },
+  "gid://shopify/ProductVariant/49741824426211": {
+    "product_title": "Unique Catchy 3D Oddiyanam",
+    "variant_title": "Default Title",
+    "sku": "AMS-110-0968",
+    "price": 188700.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/unique-catchy-3d-oddiyanam?variant=gid://shopify/ProductVariant/49741824426211",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0968.jpg?v=1789480960"
   },
   "gid://shopify/ProductVariant/49747632521443": {
     "product_title": "Bindhu Vibrant Kundan Short Necklace",
