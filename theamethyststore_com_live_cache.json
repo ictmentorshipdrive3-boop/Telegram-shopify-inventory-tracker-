@@ -13063,7 +13063,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-8260",
     "price": 51800.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/varshi-choker-set?variant=gid://shopify/ProductVariant/45993666674915",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-8260_7ee8bc02-c62d-43b9-81f5-8080fe16dd65.jpg?v=1756719719"
   },
@@ -15087,7 +15087,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 27400.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -18439,15 +18439,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/shakshi-studs?variant=gid://shopify/ProductVariant/46739992150243",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-8581.jpg?v=1750492907"
-  },
-  "gid://shopify/ProductVariant/46740029276387": {
-    "product_title": "Samyuktha Studs",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-8585",
-    "price": 16800.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/samyuktha-studs?variant=gid://shopify/ProductVariant/46740029276387",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-8585.jpg?v=1750493275"
   },
   "gid://shopify/ProductVariant/46740408795363": {
     "product_title": "Vikasha kundan Drops",
@@ -26025,6 +26016,15 @@
     "price": 31340.0,
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/traditional-nagas-pair-bangle?variant=gid://shopify/ProductVariant/49674845782243",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2518.jpg?v=1756188824"
+  },
+  "gid://shopify/ProductVariant/49681948967139": {
+    "product_title": "Traditional Nagas Pair Bangle",
+    "variant_title": "2.6\"",
+    "sku": "AMS-107-2518-2.6\"",
+    "price": 33387.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/traditional-nagas-pair-bangle?variant=gid://shopify/ProductVariant/49681948967139",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2518.jpg?v=1756188824"
   },
   "gid://shopify/ProductVariant/47067544551651": {
@@ -89108,15 +89108,6 @@
     "url": "https://www.theamethyststore.com/products/elevated-elegance-avikam-pendant?variant=gid://shopify/ProductVariant/67646597529827",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5213_28372732-d4de-4446-870c-e7034f8d63ee.jpg?v=1793687249"
   },
-  "gid://shopify/ProductVariant/67651165716707": {
-    "product_title": "Grand Allure Stone Short Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-18407",
-    "price": 63536.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/grand-allure-stone-short-necklace?variant=gid://shopify/ProductVariant/67651165716707",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18407.jpg?v=1791521893"
-  },
   "gid://shopify/ProductVariant/67651220472035": {
     "product_title": "Timeless Majesty Nagas Choker",
     "variant_title": "Default Title",
@@ -102508,15 +102499,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/divine-aristocracy?variant=gid://shopify/ProductVariant/68793895092451",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18955.jpg?v=1794922128"
-  },
-  "gid://shopify/ProductVariant/68794640433379": {
-    "product_title": "Dazzling Stone Short Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-19162",
-    "price": 41285.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/dazzling-stone-short-necklace-set?variant=gid://shopify/ProductVariant/68794640433379",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19162.jpg?v=1794922583"
   },
   "gid://shopify/ProductVariant/68794943537379": {
     "product_title": "Holy Heritage Nagas Short Necklace",
@@ -119870,6 +119852,15 @@
     "url": "https://www.theamethyststore.com/products/vargavi-kundan-ring?variant=gid://shopify/ProductVariant/46735484256483",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-0953.jpg?v=1750418377"
   },
+  "gid://shopify/ProductVariant/46740029276387": {
+    "product_title": "Samyuktha Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-8585",
+    "price": 16800.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/samyuktha-studs?variant=gid://shopify/ProductVariant/46740029276387",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-8585.jpg?v=1750493275"
+  },
   "gid://shopify/ProductVariant/46740056637667": {
     "product_title": "Trendy Look Studs",
     "variant_title": "Default Title",
@@ -123172,15 +123163,6 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/catherine-stone-pair-bangles?variant=gid://shopify/ProductVariant/49695937233123",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2538.jpg?v=1756188183"
-  },
-  "gid://shopify/ProductVariant/49681948967139": {
-    "product_title": "Traditional Nagas Pair Bangle",
-    "variant_title": "2.6\"",
-    "sku": "AMS-107-2518-2.6\"",
-    "price": 18904.0,
-    "stock": 0,
-    "url": "https://www.theamethyststore.com/products/traditional-nagas-pair-bangle?variant=gid://shopify/ProductVariant/49681948967139",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-2518.jpg?v=1756188824"
   },
   "gid://shopify/ProductVariant/49681951195363": {
     "product_title": "Traditional Nagas Pair Bangle",
@@ -159668,6 +159650,15 @@
     "url": "https://www.theamethyststore.com/products/crafted-grace-nagas-pair-bangles?variant=gid://shopify/ProductVariant/67646559486179",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3698-2.4.jpg?v=1791467989"
   },
+  "gid://shopify/ProductVariant/67651165716707": {
+    "product_title": "Grand Allure Stone Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-18407",
+    "price": 63536.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/grand-allure-stone-short-necklace?variant=gid://shopify/ProductVariant/67651165716707",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18407.jpg?v=1791521893"
+  },
   "gid://shopify/ProductVariant/67651449192675": {
     "product_title": "Dazzelique One Kind of a Dual Tone Necklace",
     "variant_title": "Default Title",
@@ -161530,6 +161521,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/henisha-stone-short-necklace?variant=gid://shopify/ProductVariant/68780879511779",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19166.jpg?v=1794914608"
+  },
+  "gid://shopify/ProductVariant/68794640433379": {
+    "product_title": "Dazzling Stone Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-19162",
+    "price": 41285.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/dazzling-stone-short-necklace-set?variant=gid://shopify/ProductVariant/68794640433379",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19162.jpg?v=1794922583"
   },
   "gid://shopify/ProductVariant/68856474894563": {
     "product_title": "Vibrant Floral Stone Pendant",
