@@ -15096,7 +15096,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -16423,15 +16423,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/shravya-deep-nagas-earrings?variant=gid://shopify/ProductVariant/46388876443875",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-8279.jpg?v=1747912848"
-  },
-  "gid://shopify/ProductVariant/46390725673187": {
-    "product_title": "Cute Floral Gold Plated Kundan Anklet",
-    "variant_title": "Default Title",
-    "sku": "AMS-114-0497",
-    "price": 16750.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/cute-floral-gold-plated-kundan-anklet?variant=gid://shopify/ProductVariant/46390725673187",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-114-0497_4.jpg?v=1747978594"
   },
   "gid://shopify/ProductVariant/46390801924323": {
     "product_title": "Royal White Kundan Anklet",
@@ -66373,15 +66364,6 @@
     "stock": 2,
     "url": "https://www.theamethyststore.com/products/stone-bracelet-15?variant=gid://shopify/ProductVariant/49442167292131",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1372.jpg?v=1784875202"
-  },
-  "gid://shopify/ProductVariant/49442172010723": {
-    "product_title": "Elishaa Stone Bracelet",
-    "variant_title": "Default Title",
-    "sku": "AMS-103-1375",
-    "price": 8134.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/stone-bracelet-16?variant=gid://shopify/ProductVariant/49442172010723",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1375.jpg?v=1784875561"
   },
   "gid://shopify/ProductVariant/49442175221987": {
     "product_title": "Gorgeous Avikam Necklace Set",
@@ -118745,6 +118727,15 @@
     "url": "https://www.theamethyststore.com/products/mahalakshmi-deep-nagas-earrings?variant=gid://shopify/ProductVariant/46388607877347",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-8292.jpg?v=1747907969"
   },
+  "gid://shopify/ProductVariant/46390725673187": {
+    "product_title": "Cute Floral Gold Plated Kundan Anklet",
+    "variant_title": "Default Title",
+    "sku": "AMS-114-0497",
+    "price": 16750.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/cute-floral-gold-plated-kundan-anklet?variant=gid://shopify/ProductVariant/46390725673187",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-114-0497_4.jpg?v=1747978594"
+  },
   "gid://shopify/ProductVariant/46390791864547": {
     "product_title": "Heart Designed Kundan Anklet",
     "variant_title": "Default Title",
@@ -148759,6 +148750,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/stone-bracelet-11?variant=gid://shopify/ProductVariant/49442164113635",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1367.jpg?v=1784874668"
+  },
+  "gid://shopify/ProductVariant/49442172010723": {
+    "product_title": "Elishaa Stone Bracelet",
+    "variant_title": "Default Title",
+    "sku": "AMS-103-1375",
+    "price": 8134.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/stone-bracelet-16?variant=gid://shopify/ProductVariant/49442172010723",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1375.jpg?v=1784875561"
   },
   "gid://shopify/ProductVariant/49442333720803": {
     "product_title": "Harithaa  Mugappu Chain",
