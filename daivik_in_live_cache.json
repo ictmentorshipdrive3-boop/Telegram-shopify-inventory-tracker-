@@ -4270,7 +4270,7 @@
     "variant_title": "Default Title",
     "sku": "524",
     "price": 2499.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/a-95?variant=gid://shopify/ProductVariant/44350302224606",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D0C89C2F-EB05-4ED6-80B5-152CA9C3D541.jpg?v=1694873118"
   },
@@ -9823,7 +9823,7 @@
     "variant_title": "Default Title",
     "sku": "1206",
     "price": 1099.0,
-    "stock": 56,
+    "stock": 55,
     "url": "https://www.daivik.in/products/ad-peacock-ruby-green-choker-with-earrings?variant=gid://shopify/ProductVariant/46254270906590",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/CB0F7D4C-70DF-403C-9443-5594681997C6.jpg?v=1738156233"
   },
@@ -10570,7 +10570,7 @@
     "variant_title": "Default Title",
     "sku": "1243",
     "price": 799.0,
-    "stock": 12,
+    "stock": 11,
     "url": "https://www.daivik.in/products/ad-droplet-pendant-mangalsutra-with-studs?variant=gid://shopify/ProductVariant/46508274385118",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/13EEA801-9267-4995-8EE2-893E4D64D257.jpg?v=1743229820"
   },
@@ -16258,7 +16258,7 @@
     "variant_title": "Default Title",
     "sku": "1789",
     "price": 1199.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.daivik.in/products/half-moon-pearl-anklets?variant=gid://shopify/ProductVariant/47839081332958",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/BE5ABD48-4AB9-4EB9-B346-1DA544273FC4.jpg?v=1768652833"
   },
@@ -19741,7 +19741,7 @@
     "variant_title": "Default Title",
     "sku": "316",
     "price": 1499.0,
-    "stock": 32,
+    "stock": 31,
     "url": "https://www.daivik.in/products/diamond-look-alike-3-layer-flower-neckalace-with-earrings?variant=gid://shopify/ProductVariant/48630564880606",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1184.jpg?v=1787466208"
   },
@@ -22189,7 +22189,7 @@
     "variant_title": "Default Title",
     "sku": "D26602",
     "price": 299.0,
-    "stock": 16,
+    "stock": 15,
     "url": "https://www.daivik.in/products/diwali-sale-other-essentials-d26602?variant=gid://shopify/ProductVariant/49178382139614",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_7156.jpg?v=1791537209"
   },
@@ -23380,15 +23380,6 @@
     "stock": 18,
     "url": "https://www.daivik.in/products/lakshmi-ricepearl-layered-necklace-with-earrings?variant=gid://shopify/ProductVariant/49501373300958",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6005_cf9b6e8b-e320-4423-a6e0-b44926cbd844.jpg?v=1795690909"
-  },
-  "gid://shopify/ProductVariant/49503841616094": {
-    "product_title": "Moissanite AD Earrings/ Studs with Mattals",
-    "variant_title": "Default Title",
-    "sku": "2021",
-    "price": 999.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/moissanite-ad-earrings-studs-with-mattal?variant=gid://shopify/ProductVariant/49503841616094",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8975.jpg?v=1795708199"
   },
   "gid://shopify/ProductVariant/49509605867742": {
     "product_title": "Laksmhi Kemp Manga Long Haram with Earrings",
@@ -36493,6 +36484,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/ad-antique-peacock-layered-jhumkas?variant=gid://shopify/ProductVariant/49497054511326",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8901.jpg?v=1795585807"
+  },
+  "gid://shopify/ProductVariant/49503841616094": {
+    "product_title": "Moissanite AD Earrings/ Studs with Mattals",
+    "variant_title": "Default Title",
+    "sku": "2021",
+    "price": 999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/moissanite-ad-earrings-studs-with-mattal?variant=gid://shopify/ProductVariant/49503841616094",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8975.jpg?v=1795708199"
   },
   "gid://shopify/ProductVariant/49508955554014": {
     "product_title": "Simple Pearl AD Necklace with Earrings",
