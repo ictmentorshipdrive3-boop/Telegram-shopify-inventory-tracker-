@@ -5543,15 +5543,6 @@
     "url": "https://www.theamethyststore.com/products/savya-diamond-design-choker-set?variant=gid://shopify/ProductVariant/44285278224611",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-5372.jpg?v=1704526985"
   },
-  "gid://shopify/ProductVariant/44286420910307": {
-    "product_title": "Anin Diamond Like Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-5257",
-    "price": 162400.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/anin-diamond-like-necklace-set?variant=gid://shopify/ProductVariant/44286420910307",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-5257-_14.jpg?v=1735816400"
-  },
   "gid://shopify/ProductVariant/44288147554531": {
     "product_title": "Vikshi Diamond Like Oddiyanam",
     "variant_title": "Default Title",
@@ -15096,7 +15087,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -112625,6 +112616,15 @@
     "url": "https://www.theamethyststore.com/products/decorated-floral-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/69290113073379",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20458.jpg?v=1797063348"
   },
+  "gid://shopify/ProductVariant/69290425712867": {
+    "product_title": "Soft Serenity Moissanite Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20459",
+    "price": 111800.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/soft-serenity-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/69290425712867",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20459.jpg?v=1797064601"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -114766,6 +114766,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/lishma-kundan-jhumkas?variant=gid://shopify/ProductVariant/44274875138275",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-5247.jpg?v=1704027477"
+  },
+  "gid://shopify/ProductVariant/44286420910307": {
+    "product_title": "Anin Diamond Like Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-5257",
+    "price": 162400.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/anin-diamond-like-necklace-set?variant=gid://shopify/ProductVariant/44286420910307",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-5257-_14.jpg?v=1735816400"
   },
   "gid://shopify/ProductVariant/44286422483171": {
     "product_title": "Lakshan Avikam Necklace Set",
