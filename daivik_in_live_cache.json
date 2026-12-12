@@ -5953,7 +5953,7 @@
     "variant_title": "Default Title",
     "sku": "862",
     "price": 1299.0,
-    "stock": 49,
+    "stock": 48,
     "url": "https://www.daivik.in/products/antique-ruby-green-necklace-with-balis?variant=gid://shopify/ProductVariant/44960557859038",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/43A57464-9020-4F51-9514-97EFF7369910.jpg?v=1711038648"
   },
@@ -19655,15 +19655,6 @@
     "url": "https://www.daivik.in/products/ad-pink-bangle-combo-price-for-both-hands?variant=gid://shopify/ProductVariant/48594088132830",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1455.jpg?v=1786552757"
   },
-  "gid://shopify/ProductVariant/48597123301598": {
-    "product_title": "AD Hanging Pendants Earcuff in 2 Colors (Price for Each)",
-    "variant_title": "Green",
-    "sku": "1948",
-    "price": 1399.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/ad-hanging-pendants-earcuff-in-2-colors-price-for-each?variant=gid://shopify/ProductVariant/48597123301598",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1249.jpg?v=1786618747"
-  },
   "gid://shopify/ProductVariant/48597722071262": {
     "product_title": "Kemp Hasli Necklace with Earrings",
     "variant_title": "Default Title",
@@ -23557,7 +23548,7 @@
     "variant_title": "Default Title",
     "sku": "267",
     "price": 599.0,
-    "stock": 26,
+    "stock": 25,
     "url": "https://www.daivik.in/products/simple-gold-finish-hasli-necklace-with-studds?variant=gid://shopify/ProductVariant/49631312806110",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3010.jpg?v=1796661979"
   },
@@ -23668,6 +23659,15 @@
     "stock": 3,
     "url": "https://www.daivik.in/products/bridal-layered-green-beads-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690508361950",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9287.jpg?v=1797092002"
+  },
+  "gid://shopify/ProductVariant/49690774765790": {
+    "product_title": "AD Pendant Hasli Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "303",
+    "price": 499.0,
+    "stock": 50,
+    "url": "https://www.daivik.in/products/ad-pendant-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690774765790",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9284.jpg?v=1797094779"
   },
   "gid://shopify/ProductVariant/44177048076510": {
     "product_title": "Tribal Kemp Dangles",
@@ -33594,6 +33594,15 @@
     "price": 1399.0,
     "stock": 0,
     "url": "https://www.daivik.in/products/ad-hanging-pendants-earcuff-in-2-colors-price-for-each?variant=gid://shopify/ProductVariant/48597123268830",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1249.jpg?v=1786618747"
+  },
+  "gid://shopify/ProductVariant/48597123301598": {
+    "product_title": "AD Hanging Pendants Earcuff in 2 Colors (Price for Each)",
+    "variant_title": "Green",
+    "sku": "1948",
+    "price": 1399.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/ad-hanging-pendants-earcuff-in-2-colors-price-for-each?variant=gid://shopify/ProductVariant/48597123301598",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1249.jpg?v=1786618747"
   },
   "gid://shopify/ProductVariant/48606013096158": {
