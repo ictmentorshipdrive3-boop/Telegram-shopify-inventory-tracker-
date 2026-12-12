@@ -34942,7 +34942,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-101-1632",
     "price": 3866.0,
-    "stock": 11,
+    "stock": 10,
     "url": "https://www.theamethyststore.com/products/lakkesh-stone-ring?variant=gid://shopify/ProductVariant/47392959496419",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-1632.jpg?v=1761375972"
   },
@@ -35473,7 +35473,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-103-0994",
     "price": 15200.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/tanisha-bracelet?variant=gid://shopify/ProductVariant/47439228436707",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-0994.jpg?v=1762090016"
   },
@@ -94346,15 +94346,6 @@
     "url": "https://www.theamethyststore.com/products/enchanting-glow-nagas-short-necklace?variant=gid://shopify/ProductVariant/67802866581731",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18944.jpg?v=1792925023"
   },
-  "gid://shopify/ProductVariant/67802874609891": {
-    "product_title": "Admirable Bless Nagas Short Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-18951",
-    "price": 26868.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/admirable-bless-nagas-short-necklace?variant=gid://shopify/ProductVariant/67802874609891",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18951.jpg?v=1792925645"
-  },
   "gid://shopify/ProductVariant/67802883653859": {
     "product_title": "Heritage Craft Nagas Short Necklace",
     "variant_title": "Default Title",
@@ -94606,15 +94597,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/mystic-majesty-nagas-long-necklace?variant=gid://shopify/ProductVariant/67810464432355",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19094.jpg?v=1792999585"
-  },
-  "gid://shopify/ProductVariant/67810512371939": {
-    "product_title": "Reverential Craft Nagas Long Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-19095",
-    "price": 59558.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/reverential-craft-nagas-long-necklace?variant=gid://shopify/ProductVariant/67810512371939",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19095.jpg?v=1793000023"
   },
   "gid://shopify/ProductVariant/67810583740643": {
     "product_title": "Artisanal Devout Nagas Long Necklace",
@@ -160982,6 +160964,15 @@
     "url": "https://www.theamethyststore.com/products/most-unique-3d-spl-short-necklace-set?variant=gid://shopify/ProductVariant/67787577688291",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19107.jpg?v=1792762049"
   },
+  "gid://shopify/ProductVariant/67802874609891": {
+    "product_title": "Admirable Bless Nagas Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-18951",
+    "price": 26868.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/admirable-bless-nagas-short-necklace?variant=gid://shopify/ProductVariant/67802874609891",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18951.jpg?v=1792925645"
+  },
   "gid://shopify/ProductVariant/67802901184739": {
     "product_title": "Blessed Craft Nagas Short Necklace",
     "variant_title": "Default Title",
@@ -161044,6 +161035,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/iraivi-nagas-long-necklace?variant=gid://shopify/ProductVariant/67810492874979",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19168.jpg?v=1793000749"
+  },
+  "gid://shopify/ProductVariant/67810512371939": {
+    "product_title": "Reverential Craft Nagas Long Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-19095",
+    "price": 59558.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/reverential-craft-nagas-long-necklace?variant=gid://shopify/ProductVariant/67810512371939",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19095.jpg?v=1793000023"
   },
   "gid://shopify/ProductVariant/67810709405923": {
     "product_title": "Crafted Opulence Nagas Long Necklace",
