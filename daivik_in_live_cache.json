@@ -562,7 +562,7 @@
     "variant_title": "Default Title",
     "sku": "402",
     "price": 849.0,
-    "stock": 9,
+    "stock": 8,
     "url": "https://www.daivik.in/products/golden-pearl-peacock-balis?variant=gid://shopify/ProductVariant/36692498677913",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/golden-pearl-peacock-balis-earrings-519.jpg?v=1602599466"
   },
@@ -13409,15 +13409,6 @@
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d25100?variant=gid://shopify/ProductVariant/47535318794462",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6312.jpg?v=1757924695"
   },
-  "gid://shopify/ProductVariant/47535522808030": {
-    "product_title": "Bridal Bangles Combo (Price for Both Hands)",
-    "variant_title": "2.4",
-    "sku": "1689",
-    "price": 10999.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/bridal-bangles-combo-price-for-both-hands?variant=gid://shopify/ProductVariant/47535522808030",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/66C8938D-F42A-4D8C-B22D-4550702E97B4.jpg?v=1757943898"
-  },
   "gid://shopify/ProductVariant/47535522840798": {
     "product_title": "Bridal Bangles Combo (Price for Both Hands)",
     "variant_title": "2.6",
@@ -16114,7 +16105,7 @@
     "variant_title": "Default Title",
     "sku": "870",
     "price": 3599.0,
-    "stock": 19,
+    "stock": 18,
     "url": "https://www.daivik.in/products/antique-lakshmi-pearl-hanging-necklace-with-balis?variant=gid://shopify/ProductVariant/47797500575966",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/C263EF27-F38A-4C5B-8B40-09E9FD67CAA1.jpg?v=1767458681"
   },
@@ -23251,7 +23242,7 @@
     "variant_title": "Default Title",
     "sku": "358",
     "price": 699.0,
-    "stock": 24,
+    "stock": 23,
     "url": "https://www.daivik.in/products/ghungroo-beads-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/49477109383390",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5783.jpg?v=1795154861"
   },
@@ -31219,6 +31210,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d25095?variant=gid://shopify/ProductVariant/47543103488222",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6289.jpg?v=1757924668"
+  },
+  "gid://shopify/ProductVariant/47535522808030": {
+    "product_title": "Bridal Bangles Combo (Price for Both Hands)",
+    "variant_title": "2.4",
+    "sku": "1689",
+    "price": 10999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/bridal-bangles-combo-price-for-both-hands?variant=gid://shopify/ProductVariant/47535522808030",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/66C8938D-F42A-4D8C-B22D-4550702E97B4.jpg?v=1757943898"
   },
   "gid://shopify/ProductVariant/47543105323230": {
     "product_title": "Diwali Sale Necklace D25123",
