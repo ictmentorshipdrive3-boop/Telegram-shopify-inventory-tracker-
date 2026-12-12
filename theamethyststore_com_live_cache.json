@@ -4018,7 +4018,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-4486",
     "price": 56000.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/gulika-short-necklace?variant=gid://shopify/ProductVariant/43889911890147",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-4486_22510f8a-4c0e-4753-9c7d-381ad112f7c0.jpg?v=1727089597"
   },
@@ -15087,7 +15087,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -50557,7 +50557,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-15265",
     "price": 75500.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/mawrina-victorian-necklace?variant=gid://shopify/ProductVariant/48625224548579",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-15265.jpg?v=1775040749"
   },
@@ -54733,7 +54733,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-13787",
     "price": 13700.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/victorian-studs-2?variant=gid://shopify/ProductVariant/48927030608099",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-13787.jpg?v=1778309187"
   },
@@ -112651,6 +112651,24 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/refined-brilliance-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/69291905253603",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20463.jpg?v=1797071633"
+  },
+  "gid://shopify/ProductVariant/69291966038243": {
+    "product_title": "Vibrant Garnet Moissanite Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20464",
+    "price": 65900.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/vibrant-garnet-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/69291966038243",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20464.jpg?v=1797072440"
+  },
+  "gid://shopify/ProductVariant/69291989893347": {
+    "product_title": "Gleaming Elegance Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20465",
+    "price": 66900.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/gleaming-elegance-short-necklace-set?variant=gid://shopify/ProductVariant/69291989893347",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20465.jpg?v=1797072932"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
