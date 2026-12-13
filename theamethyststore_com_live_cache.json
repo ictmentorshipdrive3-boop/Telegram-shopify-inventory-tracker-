@@ -4994,15 +4994,6 @@
     "url": "https://www.theamethyststore.com/products/manasi-nagas-nakshi-necklace-1?variant=gid://shopify/ProductVariant/44071540588771",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-5113.jpg?v=1697961049"
   },
-  "gid://shopify/ProductVariant/44071565689059": {
-    "product_title": "Paarija Short Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-5119",
-    "price": 76682.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/paarija-short-necklace?variant=gid://shopify/ProductVariant/44071565689059",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-5119-_2_c9829903-aefd-4fad-b4cf-5b062cf5f70e.jpg?v=1742448027"
-  },
   "gid://shopify/ProductVariant/44071574307043": {
     "product_title": "Prachi Nagas Short Necklace",
     "variant_title": "Default Title",
@@ -15060,7 +15051,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -35806,7 +35797,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-10807",
     "price": 4615.0,
-    "stock": 1,
+    "stock": 10,
     "url": "https://www.theamethyststore.com/products/pretty-look-bugadi-earrings?variant=gid://shopify/ProductVariant/47442174083299",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-10807.jpg?v=1762163011"
   },
@@ -48544,15 +48535,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/kundan-pendant-10?variant=gid://shopify/ProductVariant/48293495308515",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-3779.jpg?v=1771583157"
-  },
-  "gid://shopify/ProductVariant/48293782257891": {
-    "product_title": "Traditional Nagas Drops",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-12769",
-    "price": 11628.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/nagas-drops-5?variant=gid://shopify/ProductVariant/48293782257891",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-12769.jpg?v=1771585299"
   },
   "gid://shopify/ProductVariant/48294229180643": {
     "product_title": "Facinate Mugappu Chain",
@@ -71260,15 +71242,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/lunara-kundan-short-necklace?variant=gid://shopify/ProductVariant/49519801336035",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17475.jpg?v=1786424878"
-  },
-  "gid://shopify/ProductVariant/49519846686947": {
-    "product_title": "Jashvikaa Nagas Jada Billa",
-    "variant_title": "Default Title",
-    "sku": "AMS-112-0943",
-    "price": 11267.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/nagas-jada-billa-4?variant=gid://shopify/ProductVariant/49519846686947",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-0943.jpg?v=1786427172"
   },
   "gid://shopify/ProductVariant/49519847866595": {
     "product_title": "Aditya Nagas Jada Billa",
@@ -113255,6 +113228,15 @@
     "url": "https://www.theamethyststore.com/products/poetry-in-craft-kundan-vanki?variant=gid://shopify/ProductVariant/69336886378723",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-1174.jpg?v=1797170091"
   },
+  "gid://shopify/ProductVariant/69337139577059": {
+    "product_title": "Eternal  Kundan Vanki",
+    "variant_title": "Default Title",
+    "sku": "AMS-112-1175",
+    "price": 30788.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/eternal-kundan-vanki?variant=gid://shopify/ProductVariant/69337139577059",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-1175.jpg?v=1797170723"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -134243,6 +134225,15 @@
     "url": "https://www.theamethyststore.com/products/bridal-kundan-jada-billa?variant=gid://shopify/ProductVariant/48293673599203",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-0744.jpg?v=1771584470"
   },
+  "gid://shopify/ProductVariant/48293782257891": {
+    "product_title": "Traditional Nagas Drops",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-12769",
+    "price": 11628.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/nagas-drops-5?variant=gid://shopify/ProductVariant/48293782257891",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-12769.jpg?v=1771585299"
+  },
   "gid://shopify/ProductVariant/48293875908835": {
     "product_title": "Stylish Bracelet",
     "variant_title": "Default Title",
@@ -152593,6 +152584,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/nagas-jada-billa-3?variant=gid://shopify/ProductVariant/49519840854243",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-0942.jpg?v=1786426039"
+  },
+  "gid://shopify/ProductVariant/49519846686947": {
+    "product_title": "Jashvikaa Nagas Jada Billa",
+    "variant_title": "Default Title",
+    "sku": "AMS-112-0943",
+    "price": 11267.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/nagas-jada-billa-4?variant=gid://shopify/ProductVariant/49519846686947",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-0943.jpg?v=1786427172"
   },
   "gid://shopify/ProductVariant/49519856287971": {
     "product_title": "Yashi Kundan Short Necklace",
