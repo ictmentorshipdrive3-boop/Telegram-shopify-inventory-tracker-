@@ -11065,7 +11065,7 @@
     "variant_title": "Default Title",
     "sku": "1262",
     "price": 799.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.daivik.in/products/invisible-kemp-ruby-chain-with-earrings?variant=gid://shopify/ProductVariant/46685345841374",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4EB246FF-FAA7-43D0-9CBC-1B0E0DB80847.jpg?v=1746978159"
   },
@@ -22810,7 +22810,7 @@
     "variant_title": "Default Title",
     "sku": "1995",
     "price": 599.0,
-    "stock": 55,
+    "stock": 54,
     "url": "https://www.daivik.in/products/hydrodoublet-small-balis?variant=gid://shopify/ProductVariant/49230129037534",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3924.heic?v=1792254982"
   },
@@ -23935,9 +23935,18 @@
     "variant_title": "Default Title",
     "sku": "303",
     "price": 499.0,
-    "stock": 1,
+    "stock": 40,
     "url": "https://www.daivik.in/products/ad-pendant-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690774765790",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9284.jpg?v=1797094779"
+  },
+  "gid://shopify/ProductVariant/49697104232670": {
+    "product_title": "Kids Antique Lakshmi Vanki (Armlet) (price for 1 pc)",
+    "variant_title": "Default Title",
+    "sku": "2030",
+    "price": 999.0,
+    "stock": 1,
+    "url": "https://www.daivik.in/products/kids-antique-lakshmi-vanki-armlet?variant=gid://shopify/ProductVariant/49697104232670",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9391.jpg?v=1797170473"
   },
   "gid://shopify/ProductVariant/44177048076510": {
     "product_title": "Tribal Kemp Dangles",
