@@ -2056,7 +2056,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-3320",
     "price": 4487.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.theamethyststore.com/products/lolita-stone-studs?variant=gid://shopify/ProductVariant/43316414218467",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-106-3320.jpg?v=1687274493"
   },
@@ -15060,7 +15060,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 27400.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -101375,15 +101375,6 @@
     "url": "https://www.theamethyststore.com/products/chromatic-charm-moissanite-short-necklace-set?variant=gid://shopify/ProductVariant/68619166679267",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19259.jpg?v=1794814143"
   },
-  "gid://shopify/ProductVariant/68619310629091": {
-    "product_title": "Floral Stone Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-5587",
-    "price": 3986.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/floral-stone-pendant?variant=gid://shopify/ProductVariant/68619310629091",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5587.jpg?v=1794815389"
-  },
   "gid://shopify/ProductVariant/68619349295331": {
     "product_title": "Krishna  Stone Pendant",
     "variant_title": "Default Title",
@@ -113002,6 +112993,24 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/eternal-classics-kundan-vanki?variant=gid://shopify/ProductVariant/69336504598755",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-1165.jpg?v=1797164905"
+  },
+  "gid://shopify/ProductVariant/69336520786147": {
+    "product_title": "Vintage Elegance  Kundan Vanki",
+    "variant_title": "Default Title",
+    "sku": "AMS-112-1167",
+    "price": 22932.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/vintage-elegance-kundan-vanki?variant=gid://shopify/ProductVariant/69336520786147",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-1167.jpg?v=1797165423"
+  },
+  "gid://shopify/ProductVariant/69336521277667": {
+    "product_title": "Crafted Perfection Stone Chain",
+    "variant_title": "Default Title",
+    "sku": "AMS-105-2610",
+    "price": 20982.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/crafted-perfection-stone-chain?variant=gid://shopify/ProductVariant/69336521277667",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2610.jpg?v=1797165513"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
@@ -162025,6 +162034,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/glowing-moissanite-drops?variant=gid://shopify/ProductVariant/68599174955235",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16841.jpg?v=1794748046"
+  },
+  "gid://shopify/ProductVariant/68619310629091": {
+    "product_title": "Floral Stone Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-5587",
+    "price": 3986.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/floral-stone-pendant?variant=gid://shopify/ProductVariant/68619310629091",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5587.jpg?v=1794815389"
   },
   "gid://shopify/ProductVariant/68631372136675": {
     "product_title": "Floral Peacock Stone Pendant",
