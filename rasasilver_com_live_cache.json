@@ -598,7 +598,7 @@
     "variant_title": "Swarovski",
     "sku": "R11727",
     "price": 3825.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.rasasilver.com/products/amrapali-earrings?variant=gid://shopify/ProductVariant/50869229322537",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/SSP05539_copy.jpg?v=1743660082"
   },
@@ -6910,15 +6910,6 @@
     "stock": 3,
     "url": "https://www.rasasilver.com/products/rossi-ring?variant=gid://shopify/ProductVariant/52166981583145",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0059copy_resized_ecc8542e-3cfe-487b-903d-58ea3e221ef6.jpg?v=1763970956"
-  },
-  "gid://shopify/ProductVariant/52166987907369": {
-    "product_title": "Rosalya Stone Ring",
-    "variant_title": "Ruby Pink / 5.4",
-    "sku": "R16685",
-    "price": 3230.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/rosalya-ring?variant=gid://shopify/ProductVariant/52166987907369",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0045copy_resized.jpg?v=1763971241"
   },
   "gid://shopify/ProductVariant/52166987940137": {
     "product_title": "Rosalya Stone Ring",
@@ -31147,6 +31138,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/rossi-ring?variant=gid://shopify/ProductVariant/52166981615913",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0059copy_resized_ecc8542e-3cfe-487b-903d-58ea3e221ef6.jpg?v=1763970956"
+  },
+  "gid://shopify/ProductVariant/52166987907369": {
+    "product_title": "Rosalya Stone Ring",
+    "variant_title": "Ruby Pink / 5.4",
+    "sku": "R16685",
+    "price": 3230.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/rosalya-ring?variant=gid://shopify/ProductVariant/52166987907369",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0045copy_resized.jpg?v=1763971241"
   },
   "gid://shopify/ProductVariant/52166999998761": {
     "product_title": "Emera Bud Ring",
