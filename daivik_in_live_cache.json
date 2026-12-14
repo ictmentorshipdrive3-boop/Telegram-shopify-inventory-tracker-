@@ -2155,7 +2155,7 @@
     "variant_title": "Default Title",
     "sku": "202",
     "price": 1299.0,
-    "stock": 10,
+    "stock": 9,
     "url": "https://www.daivik.in/products/a-27?variant=gid://shopify/ProductVariant/45963428561118",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_0c619d51-6ef7-4d60-8e2f-4e1a3e878f05.heic?v=1651408127"
   },
@@ -4216,7 +4216,7 @@
     "variant_title": "Default Title",
     "sku": "910",
     "price": 1099.0,
-    "stock": 30,
+    "stock": 29,
     "url": "https://www.daivik.in/products/untitled-sep7_21-09?variant=gid://shopify/ProductVariant/44338668208350",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D54EFA73-AB4B-4A50-8663-86F80E2924BA.jpg?v=1694101215"
   },
@@ -5620,7 +5620,7 @@
     "variant_title": "Default Title",
     "sku": "835",
     "price": 1599.0,
-    "stock": 47,
+    "stock": 46,
     "url": "https://www.daivik.in/products/navarathna-uncut-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/44757128806622",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/41C83F88-8426-4254-8373-0F84EA260CE2.jpg?v=1707058725"
   },
@@ -6736,7 +6736,7 @@
     "variant_title": "Default Title",
     "sku": "466",
     "price": 699.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/ad-mesh-necklace-with-earrings?variant=gid://shopify/ProductVariant/45635376939230",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/791832A7-4453-44AB-9327-0A400319B232.jpg?v=1719236590"
   },
@@ -9490,7 +9490,7 @@
     "variant_title": "Short",
     "sku": "1187",
     "price": 1699.0,
-    "stock": 37,
+    "stock": 36,
     "url": "https://www.daivik.in/products/1187?variant=gid://shopify/ProductVariant/46162809454814",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/E458D140-F8E1-4FBC-8260-89D969C318CB.jpg?v=1734533412"
   },
@@ -15709,7 +15709,7 @@
     "variant_title": "Default Title",
     "sku": "1352",
     "price": 1399.0,
-    "stock": 21,
+    "stock": 20,
     "url": "https://www.daivik.in/products/palakka-kerala-necklace-with-earrings?variant=gid://shopify/ProductVariant/47748046782686",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8430.heic?v=1765543182"
   },
@@ -18913,7 +18913,7 @@
     "variant_title": "Default Title",
     "sku": "1920",
     "price": 499.0,
-    "stock": 34,
+    "stock": 33,
     "url": "https://www.daivik.in/products/cz-kids-adult-floral-earcuff-earrings?variant=gid://shopify/ProductVariant/48404578631902",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/264310C9-3F25-40B7-9AFC-F8736E53AD68.jpg?v=1783010182"
   },
@@ -20083,7 +20083,7 @@
     "variant_title": "Default Title",
     "sku": "487",
     "price": 1799.0,
-    "stock": 9,
+    "stock": 8,
     "url": "https://www.daivik.in/products/diamond-look-alike-ad-three-line-flower-necklace-with-earrings?variant=gid://shopify/ProductVariant/49139680346334",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_2316.jpg?v=1790862880"
   },
@@ -22846,7 +22846,7 @@
     "variant_title": "Dark Green",
     "sku": "2004",
     "price": 799.0,
-    "stock": 31,
+    "stock": 30,
     "url": "https://www.daivik.in/products/untitled-oct24_09-41-32?variant=gid://shopify/ProductVariant/49275793998046",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4BD7C784-014B-41FA-9BD4-54980C153E51.jpg?v=1792840599"
   },
@@ -23287,7 +23287,7 @@
     "variant_title": "Default Title",
     "sku": "703",
     "price": 599.0,
-    "stock": 55,
+    "stock": 54,
     "url": "https://www.daivik.in/products/ad-floral-necklace-with-earrings?variant=gid://shopify/ProductVariant/49518887633118",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8978.jpg?v=1795888252"
   },
@@ -23854,9 +23854,18 @@
     "variant_title": "Default Title",
     "sku": "2030",
     "price": 999.0,
-    "stock": 1,
+    "stock": 9,
     "url": "https://www.daivik.in/products/kids-antique-lakshmi-vanki-armlet?variant=gid://shopify/ProductVariant/49697104232670",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9391.jpg?v=1797170473"
+  },
+  "gid://shopify/ProductVariant/49710044283102": {
+    "product_title": "Antique Lakshmi Openable Kada",
+    "variant_title": "Default Title",
+    "sku": "2032",
+    "price": 1199.0,
+    "stock": 1,
+    "url": "https://www.daivik.in/products/antique-lakshmi-openable-kada?variant=gid://shopify/ProductVariant/49710044283102",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9294.jpg?v=1797264907"
   },
   "gid://shopify/ProductVariant/44177048076510": {
     "product_title": "Tribal Kemp Dangles",
