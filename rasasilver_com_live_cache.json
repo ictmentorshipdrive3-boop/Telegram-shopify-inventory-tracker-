@@ -16658,15 +16658,6 @@
     "url": "https://www.rasasilver.com/products/dusky-dew-nakshi-studs?variant=gid://shopify/ProductVariant/53346882388265",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_CAT_40_20July02261.jpg?v=1786341750"
   },
-  "gid://shopify/ProductVariant/53348978196777": {
-    "product_title": "Blossia Studs",
-    "variant_title": "Default Title",
-    "sku": "R30802",
-    "price": 5015.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/blossia-gemstone-studs?variant=gid://shopify/ProductVariant/53348978196777",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_CAT_40_20July0796.jpg?v=1786349326"
-  },
   "gid://shopify/ProductVariant/53349015355689": {
     "product_title": "Vasantika Antique Studs",
     "variant_title": "Default Title",
@@ -16819,15 +16810,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/lavender-gemstone-ring?variant=gid://shopify/ProductVariant/53416814313769",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_CAT_40_20July0902.jpg?v=1786346625"
-  },
-  "gid://shopify/ProductVariant/53350554075433": {
-    "product_title": "Half-Moon Ring",
-    "variant_title": "Default Title",
-    "sku": "R30853",
-    "price": 3825.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/half-moon-gemstone-ring?variant=gid://shopify/ProductVariant/53350554075433",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_CAT_40_20July0914.jpg?v=1786346279"
   },
   "gid://shopify/ProductVariant/53350587105577": {
     "product_title": "Pearl Mosaic Ring",
@@ -17576,15 +17558,6 @@
     "url": "https://www.rasasilver.com/products/vivah-glow-manglsutra?variant=gid://shopify/ProductVariant/53399130669353",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/WhatsAppImage2026-08-03at5.12.30PM_1.jpg?v=1785758898"
   },
-  "gid://shopify/ProductVariant/53403110539561": {
-    "product_title": "Cupid' Blush Necklace",
-    "variant_title": "Pink",
-    "sku": "R32234",
-    "price": 27500.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/cupid-blush-necklace?variant=gid://shopify/ProductVariant/53403110539561",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Cat_41_107_4Aug19537.jpg?v=1786624453"
-  },
   "gid://shopify/ProductVariant/53403110572329": {
     "product_title": "Cupid' Blush Necklace",
     "variant_title": "Blue",
@@ -17698,7 +17671,7 @@
     "variant_title": "7",
     "sku": "R32325",
     "price": 5300.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.rasasilver.com/products/blue-sparkle-ring?variant=gid://shopify/ProductVariant/53426534940969",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Cat_41_107_4Aug193871.jpg?v=1786689678"
   },
@@ -17752,7 +17725,7 @@
     "variant_title": "8",
     "sku": "R32368",
     "price": 3300.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.rasasilver.com/products/blooming-beauty-ring?variant=gid://shopify/ProductVariant/53426564596009",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Cat_41_107_4Aug19363.jpg?v=1786692294"
   },
@@ -17950,7 +17923,7 @@
     "variant_title": "Default Title",
     "sku": "R32241",
     "price": 14600.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/aurora-lariat-necklace?variant=gid://shopify/ProductVariant/53410022424873",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Cat_41_107_4Aug19546.jpg?v=1786703210"
   },
@@ -17968,7 +17941,7 @@
     "variant_title": "Default Title",
     "sku": "R32244",
     "price": 11300.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/nova-line-necklace?variant=gid://shopify/ProductVariant/53410033205545",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Cat_41_107_4Aug19524.jpg?v=1786704091"
   },
@@ -46898,6 +46871,15 @@
     "url": "https://www.rasasilver.com/products/coral-mother-of-pearl-studs?variant=gid://shopify/ProductVariant/53348887494953",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_CAT_40_20July08101.jpg?v=1786348861"
   },
+  "gid://shopify/ProductVariant/53348978196777": {
+    "product_title": "Blossia Studs",
+    "variant_title": "Default Title",
+    "sku": "R30802",
+    "price": 5015.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/blossia-gemstone-studs?variant=gid://shopify/ProductVariant/53348978196777",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_CAT_40_20July0796.jpg?v=1786349326"
+  },
   "gid://shopify/ProductVariant/53348983931177": {
     "product_title": "Florique CZ Studs",
     "variant_title": "Default Title",
@@ -47077,6 +47059,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/aira-crown-ring?variant=gid://shopify/ProductVariant/53350544638249",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_CAT_40_20July1095.jpg?v=1786098727"
+  },
+  "gid://shopify/ProductVariant/53350554075433": {
+    "product_title": "Half-Moon Ring",
+    "variant_title": "Default Title",
+    "sku": "R30853",
+    "price": 3825.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/half-moon-gemstone-ring?variant=gid://shopify/ProductVariant/53350554075433",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_CAT_40_20July0914.jpg?v=1786346279"
   },
   "gid://shopify/ProductVariant/53350813761833": {
     "product_title": "Lady Charlotte Victorian Pendant",
@@ -47743,6 +47734,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/aaradhya-temple-necklace?variant=gid://shopify/ProductVariant/53399103734057",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/WhatsAppImage2026-08-03at5.01.09PM_1.jpg?v=1785757932"
+  },
+  "gid://shopify/ProductVariant/53403110539561": {
+    "product_title": "Cupid' Blush Necklace",
+    "variant_title": "Pink",
+    "sku": "R32234",
+    "price": 27500.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/cupid-blush-necklace?variant=gid://shopify/ProductVariant/53403110539561",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Cat_41_107_4Aug19537.jpg?v=1786624453"
   },
   "gid://shopify/ProductVariant/53403196129577": {
     "product_title": "Radha-Krishna Temple Necklace",
