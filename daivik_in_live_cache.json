@@ -2411,15 +2411,6 @@
     "url": "https://www.daivik.in/products/a-209?variant=gid://shopify/ProductVariant/43108876452062",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_6e6bd1f7-b14e-413c-bc1f-323c2dd4c01e.heic?v=1657809950"
   },
-  "gid://shopify/ProductVariant/43157328003294": {
-    "product_title": "AD Kemp Pearl Choker with earring",
-    "variant_title": "Default Title",
-    "sku": "94",
-    "price": 1399.0,
-    "stock": 4,
-    "url": "https://www.daivik.in/products/a-215?variant=gid://shopify/ProductVariant/43157328003294",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_f61ca97d-154c-44ba-bf5b-967d10a629f9.heic?v=1658503148"
-  },
   "gid://shopify/ProductVariant/43183293235422": {
     "product_title": "Antique Lakshmi Long Haram with jhumkas",
     "variant_title": "Default Title",
@@ -4247,15 +4238,6 @@
     "url": "https://www.daivik.in/products/premium-gold-plated-rice-pearl-jadau-brass-haram-with-earrings-\u2764\ufe0f?variant=gid://shopify/ProductVariant/44348886843614",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG-1471.heic?v=1694788867"
   },
-  "gid://shopify/ProductVariant/44350302224606": {
-    "product_title": "Jaipuri carved stone Pendant set with earrings",
-    "variant_title": "Default Title",
-    "sku": "524",
-    "price": 2499.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/a-95?variant=gid://shopify/ProductVariant/44350302224606",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D0C89C2F-EB05-4ED6-80B5-152CA9C3D541.jpg?v=1694873118"
-  },
   "gid://shopify/ProductVariant/44353752793310": {
     "product_title": "AD White Stone bangles (Price for a pair)",
     "variant_title": "2.4",
@@ -4972,7 +4954,7 @@
     "variant_title": "Default Title",
     "sku": "955",
     "price": 899.0,
-    "stock": 33,
+    "stock": 32,
     "url": "https://www.daivik.in/products/simple-gold-finish-necklace-with-earrings-1?variant=gid://shopify/ProductVariant/44484582473950",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/59E649AD-2BDE-440C-AF2B-CE543D20A69C.jpg?v=1699097010"
   },
@@ -25586,6 +25568,15 @@
     "url": "https://www.daivik.in/products/a-214?variant=gid://shopify/ProductVariant/43152861593822",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_aaba0c7e-52c0-4995-a609-bdba71b66e22.heic?v=1658413927"
   },
+  "gid://shopify/ProductVariant/43157328003294": {
+    "product_title": "AD Kemp Pearl Choker with earring",
+    "variant_title": "Default Title",
+    "sku": "94",
+    "price": 1399.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/a-215?variant=gid://shopify/ProductVariant/43157328003294",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_f61ca97d-154c-44ba-bf5b-967d10a629f9.heic?v=1658503148"
+  },
   "gid://shopify/ProductVariant/43162222592222": {
     "product_title": "Guttaspusalu Necklace in 3 colours with earrings (price for each)",
     "variant_title": "Green",
@@ -27151,6 +27142,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/mossanite-double-line-chain-with-studs?variant=gid://shopify/ProductVariant/44346079740126",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_7930.heic?v=1694614804"
+  },
+  "gid://shopify/ProductVariant/44350302224606": {
+    "product_title": "Jaipuri carved stone Pendant set with earrings",
+    "variant_title": "Default Title",
+    "sku": "524",
+    "price": 2499.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/a-95?variant=gid://shopify/ProductVariant/44350302224606",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D0C89C2F-EB05-4ED6-80B5-152CA9C3D541.jpg?v=1694873118"
   },
   "gid://shopify/ProductVariant/44351278252254": {
     "product_title": "Simple AD Necklace with earrings (Price for each)",
