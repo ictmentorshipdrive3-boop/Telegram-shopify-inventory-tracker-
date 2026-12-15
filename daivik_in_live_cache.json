@@ -1453,7 +1453,7 @@
     "variant_title": "Default Title",
     "sku": "909",
     "price": 1099.0,
-    "stock": 41,
+    "stock": 40,
     "url": "https://www.daivik.in/products/simple-kemp-studs-in-2-variants?variant=gid://shopify/ProductVariant/41359794864281",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_858e6c74-1aac-4152-b929-262cb3e584d2.jpg?v=1634309760"
   },
@@ -3559,7 +3559,7 @@
     "variant_title": "Default Title",
     "sku": "817",
     "price": 1199.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/multicolour-pearl-chain?variant=gid://shopify/ProductVariant/44195427713246",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_ee2b36b9-e729-480d-81bf-bf88b3f0d671.heic?v=1684498714"
   },
@@ -4371,15 +4371,6 @@
     "price": 2199.0,
     "stock": 1,
     "url": "https://www.daivik.in/products/lakshmi-ruby-green-ad-kada?variant=gid://shopify/ProductVariant/44381628268766",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/FullSizeRender_f15bb346-0580-4f5d-9e06-488318882f92.jpg?v=1696515681"
-  },
-  "gid://shopify/ProductVariant/44381628301534": {
-    "product_title": "Lakshmi Ruby Green AD Kadac",
-    "variant_title": "2.8",
-    "sku": "980",
-    "price": 2199.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/lakshmi-ruby-green-ad-kada?variant=gid://shopify/ProductVariant/44381628301534",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/FullSizeRender_f15bb346-0580-4f5d-9e06-488318882f92.jpg?v=1696515681"
   },
   "gid://shopify/ProductVariant/44401061822686": {
@@ -27214,6 +27205,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/cluster-of-white-pearl-long-chain?variant=gid://shopify/ProductVariant/44374744006878",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/03101DD1-D1A3-4B75-8451-4C6957C397DA.jpg?v=1696262934"
+  },
+  "gid://shopify/ProductVariant/44381628301534": {
+    "product_title": "Lakshmi Ruby Green AD Kadac",
+    "variant_title": "2.8",
+    "sku": "980",
+    "price": 2199.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/lakshmi-ruby-green-ad-kada?variant=gid://shopify/ProductVariant/44381628301534",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/FullSizeRender_f15bb346-0580-4f5d-9e06-488318882f92.jpg?v=1696515681"
   },
   "gid://shopify/ProductVariant/44402779128030": {
     "product_title": "Diwali sale Necklace 56",
