@@ -8761,7 +8761,7 @@
     "variant_title": "Default Title",
     "sku": "1136",
     "price": 999.0,
-    "stock": 49,
+    "stock": 48,
     "url": "https://www.daivik.in/products/reversible-2-sided-box-lakshmi-and-ruby-green-necklace-with-2-pairs-of-earrings?variant=gid://shopify/ProductVariant/45993472786654",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/EA3CDA6D-8549-4605-AA3B-1A30174C0259.jpg?v=1730211484"
   },
@@ -11335,7 +11335,7 @@
     "variant_title": "Short",
     "sku": "687",
     "price": 799.0,
-    "stock": 28,
+    "stock": 27,
     "url": "https://www.daivik.in/products/mango-lakshmi-short-and-long-coin-necklace-with-earrings?variant=gid://shopify/ProductVariant/47005411311838",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/A61A0EA3-3605-4B14-8EE8-675549E8D3CD.jpg?v=1749569639"
   },
@@ -20672,15 +20672,6 @@
     "url": "https://www.daivik.in/products/simple-lakshmi-antique-jhumkas-with-mattal?variant=gid://shopify/ProductVariant/49149771710686",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/5CAECB1D-E61B-4EE3-B4E4-ECA6FD5DF575.jpg?v=1791111265"
   },
-  "gid://shopify/ProductVariant/49149773906142": {
-    "product_title": "Simple Floral Antique Jhumkas with Mattal",
-    "variant_title": "Default Title",
-    "sku": "1982",
-    "price": 799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/simple-floral-antique-jhumkas-with-mattal?variant=gid://shopify/ProductVariant/49149773906142",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/50290B5C-2D07-4A49-BBB4-F698CCA99EC1.jpg?v=1791111602"
-  },
   "gid://shopify/ProductVariant/49149774004446": {
     "product_title": "Simple Antique AD Jhumkas with Mattal",
     "variant_title": "Default Title",
@@ -23197,7 +23188,7 @@
     "variant_title": "Default Title",
     "sku": "358",
     "price": 699.0,
-    "stock": 10,
+    "stock": 9,
     "url": "https://www.daivik.in/products/ghungroo-beads-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/49477109383390",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5783.jpg?v=1795154861"
   },
@@ -34882,6 +34873,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26093?variant=gid://shopify/ProductVariant/49149628383454",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6516.jpg?v=1791223834"
+  },
+  "gid://shopify/ProductVariant/49149773906142": {
+    "product_title": "Simple Floral Antique Jhumkas with Mattal",
+    "variant_title": "Default Title",
+    "sku": "1982",
+    "price": 799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/simple-floral-antique-jhumkas-with-mattal?variant=gid://shopify/ProductVariant/49149773906142",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/50290B5C-2D07-4A49-BBB4-F698CCA99EC1.jpg?v=1791111602"
   },
   "gid://shopify/ProductVariant/49155188162782": {
     "product_title": "Diwali Sale Earrings D26301",
