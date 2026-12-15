@@ -10606,7 +10606,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-7526",
     "price": 83855.0,
-    "stock": 1,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/lathikasri-nagas-long-necklace?variant=gid://shopify/ProductVariant/45619709772003",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-7526.jpg?v=1728994874"
   },
@@ -15051,7 +15051,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 27400.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -114352,6 +114352,60 @@
     "stock": 2,
     "url": "https://www.theamethyststore.com/products/artistic-wonder-pakshi-pair-bangles?variant=gid://shopify/ProductVariant/69363077677283",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4059.jpg?v=1797318877"
+  },
+  "gid://shopify/ProductVariant/69363154944227": {
+    "product_title": "Exquisite Nagas Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6591",
+    "price": 19000.0,
+    "stock": 8,
+    "url": "https://www.theamethyststore.com/products/exquisite-nagas-pendant-2?variant=gid://shopify/ProductVariant/69363154944227",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6591.jpg?v=1797319182"
+  },
+  "gid://shopify/ProductVariant/69363155075299": {
+    "product_title": "Elegant Wear Pakshi Pair Bangles",
+    "variant_title": "2.6",
+    "sku": "AMS-107-4060-2.6\"",
+    "price": 31700.0,
+    "stock": 2,
+    "url": "https://www.theamethyststore.com/products/elegant-wear-pakshi-pair-bangles?variant=gid://shopify/ProductVariant/69363155075299",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4060-2.6_2.jpg?v=1797319266"
+  },
+  "gid://shopify/ProductVariant/69363231949027": {
+    "product_title": "Most Lovable Nagas Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6592",
+    "price": 19900.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/most-lovable-nagas-pendant?variant=gid://shopify/ProductVariant/69363231949027",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6592.jpg?v=1797319369"
+  },
+  "gid://shopify/ProductVariant/69363340738787": {
+    "product_title": "Finely Crafted Pakshi Pair Bangles",
+    "variant_title": "2.8",
+    "sku": "AMS-107-4061-2.8\"",
+    "price": 18900.0,
+    "stock": 2,
+    "url": "https://www.theamethyststore.com/products/finely-crafted-pakshi-pair-bangles?variant=gid://shopify/ProductVariant/69363340738787",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4061-2.8_2.jpg?v=1797319493"
+  },
+  "gid://shopify/ProductVariant/69363388874979": {
+    "product_title": "Meenakshi Nagas Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6593",
+    "price": 17300.0,
+    "stock": 7,
+    "url": "https://www.theamethyststore.com/products/meenakshi-nagas-pendant-1?variant=gid://shopify/ProductVariant/69363388874979",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6593.jpg?v=1797319599"
+  },
+  "gid://shopify/ProductVariant/69363548225763": {
+    "product_title": "Chromatic Pakshi Pair Bangles",
+    "variant_title": "Default Title",
+    "sku": "AMS-107-4062-2.6\"",
+    "price": 36300.0,
+    "stock": 2,
+    "url": "https://www.theamethyststore.com/products/chromatic-pakshi-pair-bangles?variant=gid://shopify/ProductVariant/69363548225763",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4062-2.6_2.jpg?v=1797319830"
   },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
