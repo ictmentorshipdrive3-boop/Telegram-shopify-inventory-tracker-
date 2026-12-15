@@ -11420,15 +11420,6 @@
     "url": "https://www.rasasilver.com/products/stone-chandbali?variant=gid://shopify/ProductVariant/52798430085417",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_9Mar0830.jpg?v=1773474768"
   },
-  "gid://shopify/ProductVariant/52799728353577": {
-    "product_title": "Lakshmi Temple Necklace",
-    "variant_title": "Default Title",
-    "sku": "R26109",
-    "price": 41990.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/saraswati-temple-necklace?variant=gid://shopify/ProductVariant/52799728353577",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/RasaSiver_115_Pics_6Mar365821_resized.jpg?v=1773730388"
-  },
   "gid://shopify/ProductVariant/52799775473961": {
     "product_title": "Tirumala Balaji Temple Necklace",
     "variant_title": "Default Title",
@@ -16393,7 +16384,7 @@
     "variant_title": "Default Title",
     "sku": "R32950",
     "price": 8160.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/dusky-dew-nakshi-studs?variant=gid://shopify/ProductVariant/53346882388265",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_CAT_40_20July02261.jpg?v=1786341750"
   },
@@ -19376,15 +19367,6 @@
     "url": "https://www.rasasilver.com/products/indira-temple-studs?variant=gid://shopify/ProductVariant/67541723185449",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_49_81Pics_22Sep21132_1.jpg?v=1791360466"
   },
-  "gid://shopify/ProductVariant/67542042870057": {
-    "product_title": "Kamala Temple Studs",
-    "variant_title": "Default Title",
-    "sku": "R37470",
-    "price": 9435.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/kamala-temple-studs?variant=gid://shopify/ProductVariant/67542042870057",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_49_81Pics_22Sep21144_1.jpg?v=1791361303"
-  },
   "gid://shopify/ProductVariant/67542188917033": {
     "product_title": "Pakshi-Pushp Nakshi Maang Tikka",
     "variant_title": "Default Title",
@@ -19447,15 +19429,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/adaa-stone-short-necklace?variant=gid://shopify/ProductVariant/67559472496937",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_50_54Pics_1Oct32761.jpg?v=1791353443"
-  },
-  "gid://shopify/ProductVariant/67559484424489": {
-    "product_title": "Moraya-Floral Stone Choker",
-    "variant_title": "Default Title",
-    "sku": "R35410",
-    "price": 10965.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/amara-stone-short-necklace?variant=gid://shopify/ProductVariant/67559484424489",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_50_54Pics_1Oct32801.jpg?v=1791354443"
   },
   "gid://shopify/ProductVariant/67559753417001": {
     "product_title": "Ananti-Peacock Temple Choker",
@@ -39023,6 +38996,15 @@
     "url": "https://www.rasasilver.com/products/sundar-nakshi-danglers?variant=gid://shopify/ProductVariant/52798393123113",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_9Mar0904_resized.jpg?v=1773732081"
   },
+  "gid://shopify/ProductVariant/52799728353577": {
+    "product_title": "Lakshmi Temple Necklace",
+    "variant_title": "Default Title",
+    "sku": "R26109",
+    "price": 41990.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/saraswati-temple-necklace?variant=gid://shopify/ProductVariant/52799728353577",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/RasaSiver_115_Pics_6Mar365821_resized.jpg?v=1773730388"
+  },
   "gid://shopify/ProductVariant/52799819612457": {
     "product_title": "Lakshira Temple Danglers",
     "variant_title": "Default Title",
@@ -49436,6 +49418,15 @@
     "url": "https://www.rasasilver.com/products/kalasha-phool-nakshi-necklace?variant=gid://shopify/ProductVariant/67542024421673",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_48_108Pics_10Sep20958A.jpg?v=1790403572"
   },
+  "gid://shopify/ProductVariant/67542042870057": {
+    "product_title": "Kamala Temple Studs",
+    "variant_title": "Default Title",
+    "sku": "R37470",
+    "price": 9435.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/kamala-temple-studs?variant=gid://shopify/ProductVariant/67542042870057",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_49_81Pics_22Sep21144_1.jpg?v=1791361303"
+  },
   "gid://shopify/ProductVariant/67542073114921": {
     "product_title": "Bhagavati Temple Studs",
     "variant_title": "Default Title",
@@ -49489,6 +49480,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/nirvi-stone-short-necklace?variant=gid://shopify/ProductVariant/67559430553897",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R35376.jpg?v=1791352747"
+  },
+  "gid://shopify/ProductVariant/67559484424489": {
+    "product_title": "Moraya-Floral Stone Choker",
+    "variant_title": "Default Title",
+    "sku": "R35410",
+    "price": 10965.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/amara-stone-short-necklace?variant=gid://shopify/ProductVariant/67559484424489",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_50_54Pics_1Oct32801.jpg?v=1791354443"
   },
   "gid://shopify/ProductVariant/67559958806825": {
     "product_title": "Kumudini-Mor Kundan Danglers",
