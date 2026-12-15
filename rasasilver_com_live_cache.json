@@ -2110,7 +2110,7 @@
     "variant_title": "Default Title",
     "sku": "R2821",
     "price": 3230.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.rasasilver.com/products/no-image-11?variant=gid://shopify/ProductVariant/50677089304873",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Untitled-1_bb5643c6-3b7f-4b51-a79c-d7b8fc3d15fb.jpg?v=1754038998"
   },
@@ -4309,15 +4309,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/petal-lotusique-studs?variant=gid://shopify/ProductVariant/51363059794217",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0214copy_1_1.jpg?v=1761390839"
-  },
-  "gid://shopify/ProductVariant/51363143483689": {
-    "product_title": "Chatur Bloom\u00e9 Stud Earrings",
-    "variant_title": "Default Title",
-    "sku": "R16368",
-    "price": 2805.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/chatur-bloome-studs?variant=gid://shopify/ProductVariant/51363143483689",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0277_copy.jpg?v=1761382252"
   },
   "gid://shopify/ProductVariant/52273489379625": {
     "product_title": "Ovoline Stone Bangles",
@@ -25531,6 +25522,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/rubymehka-studs?variant=gid://shopify/ProductVariant/51363105571113",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/COMPRESS597.jpg?v=1761373466"
+  },
+  "gid://shopify/ProductVariant/51363143483689": {
+    "product_title": "Chatur Bloom\u00e9 Stud Earrings",
+    "variant_title": "Default Title",
+    "sku": "R16368",
+    "price": 2805.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/chatur-bloome-studs?variant=gid://shopify/ProductVariant/51363143483689",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0277_copy.jpg?v=1761382252"
   },
   "gid://shopify/ProductVariant/51363755327785": {
     "product_title": "Fleurina Stud Earrings",
