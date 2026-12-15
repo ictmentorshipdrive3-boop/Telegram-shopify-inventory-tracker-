@@ -5084,15 +5084,6 @@
     "url": "https://www.dulhanjewels.com/products/unique-jadau-kundan-chandbali-earrings-with-emerald-hangings?variant=gid://shopify/ProductVariant/68909537624370",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5536.jpg?v=1796819073"
   },
-  "gid://shopify/ProductVariant/68909551616306": {
-    "product_title": "Floral Studded Jadau Kundan With Strawberry Beads",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1850.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/floral-studded-jadau-kundan-with-strawberry-beads?variant=gid://shopify/ProductVariant/68909551616306",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5706.jpg?v=1796899797"
-  },
   "gid://shopify/ProductVariant/68909849018674": {
     "product_title": "2-in-1 Swarovski Pearl Jadau Kundan Long Haram",
     "variant_title": "Default Title",
@@ -5362,15 +5353,6 @@
     "stock": 1,
     "url": "https://www.dulhanjewels.com/products/bridal-polki-peacock-jhumki-earrings-with-emerald-drops?variant=gid://shopify/ProductVariant/68941635813682",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5755.jpg?v=1797064124"
-  },
-  "gid://shopify/ProductVariant/68941642203442": {
-    "product_title": "Delicate Necklace Set With Ruby And Emerald Green Stones",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 3800.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/delicate-necklace-set-with-ruby-and-emerald-green-stones?variant=gid://shopify/ProductVariant/68941642203442",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5730.jpg?v=1797064301"
   },
   "gid://shopify/ProductVariant/68941652885810": {
     "product_title": "Exclusive Beads Choker With Swarovski Pearls And Earrings",
@@ -5957,6 +5939,15 @@
     "url": "https://www.dulhanjewels.com/products/radiant-bridal-victorian-choker-with-earrings-and-maang-tikka?variant=gid://shopify/ProductVariant/68012684542258",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/AB079355-2795-473C-91B9-D4423FD50AB5.jpg?v=1792665031"
   },
+  "gid://shopify/ProductVariant/68909551616306": {
+    "product_title": "Floral Studded Jadau Kundan With Strawberry Beads",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1850.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/floral-studded-jadau-kundan-with-strawberry-beads?variant=gid://shopify/ProductVariant/68909551616306",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5706.jpg?v=1796899797"
+  },
   "gid://shopify/ProductVariant/68909821886770": {
     "product_title": "Swarovski Pearl Triple Layer Jadau Kundan Long Necklace",
     "variant_title": "Default Title",
@@ -5965,5 +5956,14 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/swarovski-pearl-triple-layer-jadau-kundan-long-necklace?variant=gid://shopify/ProductVariant/68909821886770",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5601.jpg?v=1796822049"
+  },
+  "gid://shopify/ProductVariant/68941642203442": {
+    "product_title": "Delicate Necklace Set With Ruby And Emerald Green Stones",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 3800.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/delicate-necklace-set-with-ruby-and-emerald-green-stones?variant=gid://shopify/ProductVariant/68941642203442",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5730.jpg?v=1797064301"
   }
 }
