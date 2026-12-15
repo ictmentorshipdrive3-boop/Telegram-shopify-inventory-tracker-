@@ -332,15 +332,6 @@
     "url": "https://www.dulhanjewels.com/products/fusion-polki-kundan-necklace-with-earrings?variant=gid://shopify/ProductVariant/49444397023538",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/F370FB01-0C4F-4362-AA20-FA664E924E69.jpg?v=1781079371"
   },
-  "gid://shopify/ProductVariant/49444397056306": {
-    "product_title": "Fusion Polki Kundan Necklace With Earrings",
-    "variant_title": "Green",
-    "sku": null,
-    "price": 6200.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/fusion-polki-kundan-necklace-with-earrings?variant=gid://shopify/ProductVariant/49444397056306",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/F370FB01-0C4F-4362-AA20-FA664E924E69.jpg?v=1781079371"
-  },
   "gid://shopify/ProductVariant/49402379075890": {
     "product_title": "Luxurious Jadau Kundan Necklace Set with Coral Accents",
     "variant_title": "Default Title",
@@ -1087,15 +1078,6 @@
     "stock": 1,
     "url": "https://www.dulhanjewels.com/products/grand-floral-design-moissanite-polki-necklace-with-green-beads?variant=gid://shopify/ProductVariant/50295868391730",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/F14CEF6A-997F-44A5-9804-9ED24CCDF9E3.jpg?v=1784626982"
-  },
-  "gid://shopify/ProductVariant/50390142615858": {
-    "product_title": "Traditional Fusion Kundan & Polki Victorian Bangles",
-    "variant_title": "Green / 2.6",
-    "sku": null,
-    "price": 5100.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/traditional-fusion-kundan-polki-victorian-bangles?variant=gid://shopify/ProductVariant/50390142615858",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG-9235.jpg?v=1784809809"
   },
   "gid://shopify/ProductVariant/50296887345458": {
     "product_title": "Peacock Design Fusion Kundan & Polki Victorian Necklace Set",
@@ -5219,15 +5201,6 @@
     "url": "https://www.dulhanjewels.com/products/victorian-polki-pendant-set-with-emerald-centerpiece?variant=gid://shopify/ProductVariant/68917453095218",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5637.jpg?v=1796885362"
   },
-  "gid://shopify/ProductVariant/68917471084850": {
-    "product_title": "Unique Multicolour Single Kada With Emerald Centerpiece",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1750.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/unique-multicolour-single-kada-with-emerald-centerpiece?variant=gid://shopify/ProductVariant/68917471084850",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5643.jpg?v=1796885539"
-  },
   "gid://shopify/ProductVariant/68917471805746": {
     "product_title": "Delicate Victorian Necklace With Matching Earrings",
     "variant_title": "Default Title",
@@ -5804,6 +5777,24 @@
     "url": "https://www.dulhanjewels.com/products/moissanite-victorian-choker-set-with-maang-tikka-earrings?variant=gid://shopify/ProductVariant/48813700579634",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/EF0462DB-3B85-4BD3-AE20-1340F35D5024.jpg?v=1781002462"
   },
+  "gid://shopify/ProductVariant/49444397056306": {
+    "product_title": "Fusion Polki Kundan Necklace With Earrings",
+    "variant_title": "Green",
+    "sku": null,
+    "price": 6200.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/fusion-polki-kundan-necklace-with-earrings?variant=gid://shopify/ProductVariant/49444397056306",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/F370FB01-0C4F-4362-AA20-FA664E924E69.jpg?v=1781079371"
+  },
+  "gid://shopify/ProductVariant/50390142615858": {
+    "product_title": "Traditional Fusion Kundan & Polki Victorian Bangles",
+    "variant_title": "Green / 2.6",
+    "sku": null,
+    "price": 5100.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/traditional-fusion-kundan-polki-victorian-bangles?variant=gid://shopify/ProductVariant/50390142615858",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG-9235.jpg?v=1784809809"
+  },
   "gid://shopify/ProductVariant/50820460085554": {
     "product_title": "Mehandi Victorian Polki Kundan Bangles",
     "variant_title": "Multi / 2.6",
@@ -5947,5 +5938,14 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/swarovski-pearl-triple-layer-jadau-kundan-long-necklace?variant=gid://shopify/ProductVariant/68909821886770",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5601.jpg?v=1796822049"
+  },
+  "gid://shopify/ProductVariant/68917471084850": {
+    "product_title": "Unique Multicolour Single Kada With Emerald Centerpiece",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1750.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/unique-multicolour-single-kada-with-emerald-centerpiece?variant=gid://shopify/ProductVariant/68917471084850",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5643.jpg?v=1796885539"
   }
 }
