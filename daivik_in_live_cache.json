@@ -3541,7 +3541,7 @@
     "variant_title": "Default Title",
     "sku": "106",
     "price": 799.0,
-    "stock": 18,
+    "stock": 17,
     "url": "https://www.daivik.in/products/ad-changeable-studs?variant=gid://shopify/ProductVariant/44192837632222",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_08e4ed6b-ba61-47e9-b771-865e36387862.heic?v=1684327210"
   },
@@ -5944,7 +5944,7 @@
     "variant_title": "Default Title",
     "sku": "272",
     "price": 499.0,
-    "stock": 48,
+    "stock": 47,
     "url": "https://www.daivik.in/products/multicolour-pearl-mala-with-earrings?variant=gid://shopify/ProductVariant/45013044068574",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/21932295-F207-4113-957B-300C1CE0E09B.jpg?v=1711811723"
   },
@@ -9904,7 +9904,7 @@
     "variant_title": "Default Title",
     "sku": "1221",
     "price": 999.0,
-    "stock": 30,
+    "stock": 29,
     "url": "https://www.daivik.in/products/kemp-pastel-beads-necklace-with-earrings?variant=gid://shopify/ProductVariant/46297625559262",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/B4A933D6-C07F-435B-B139-0299246BAA64.jpg?v=1790318797"
   },
@@ -12352,7 +12352,7 @@
     "variant_title": "Green",
     "sku": "1663",
     "price": 599.0,
-    "stock": 37,
+    "stock": 36,
     "url": "https://www.daivik.in/products/ad-flower-layer-jhumkas?variant=gid://shopify/ProductVariant/47471681732830",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3227D9E3-A3F4-463A-AF86-3E59E3A480DF.jpg?v=1756278736"
   },
@@ -19390,7 +19390,7 @@
     "variant_title": "Default Title",
     "sku": "1150",
     "price": 799.0,
-    "stock": 38,
+    "stock": 36,
     "url": "https://www.daivik.in/products/simple-ad-green-pendant-necklace-with-earrings?variant=gid://shopify/ProductVariant/48550497583326",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/652C9996-8E2A-40F9-87B5-3C976003D04F.jpg?v=1785942584"
   },
@@ -19570,7 +19570,7 @@
     "variant_title": "Default Title",
     "sku": "1950",
     "price": 1799.0,
-    "stock": 45,
+    "stock": 44,
     "url": "https://www.daivik.in/products/pearl-kemp-floral-droplet-balis?variant=gid://shopify/ProductVariant/48623898886366",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/F07B3D62-F7C5-4A9C-AF33-EA3958501861.jpg?v=1787313150"
   },
@@ -19582,15 +19582,6 @@
     "stock": 23,
     "url": "https://www.daivik.in/products/balaji-haram?variant=gid://shopify/ProductVariant/48624208937182",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/5F1292F7-1238-4DCB-B513-CCB1A7D8A251.jpg?v=1787331525"
-  },
-  "gid://shopify/ProductVariant/48629356986590": {
-    "product_title": "Balaji Black Thread Bracelet",
-    "variant_title": "Default Title",
-    "sku": "1951",
-    "price": 499.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/balaji-black-thread-bracelet?variant=gid://shopify/ProductVariant/48629356986590",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/0C8C6CF4-59B8-47AB-94C1-9DB2B7F85904.jpg?v=1787399713"
   },
   "gid://shopify/ProductVariant/48630564880606": {
     "product_title": "Diamond Look Alike 3 Layer Flower Necklace with Earrings",
@@ -33946,6 +33937,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/kolam-pendant-with-diamond-look-alike-hasli-set?variant=gid://shopify/ProductVariant/48618244210910",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D597295A-62DA-4C98-98DE-8779075B2B05.jpg?v=1787223206"
+  },
+  "gid://shopify/ProductVariant/48629356986590": {
+    "product_title": "Balaji Black Thread Bracelet",
+    "variant_title": "Default Title",
+    "sku": "1951",
+    "price": 499.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/balaji-black-thread-bracelet?variant=gid://shopify/ProductVariant/48629356986590",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/0C8C6CF4-59B8-47AB-94C1-9DB2B7F85904.jpg?v=1787399713"
   },
   "gid://shopify/ProductVariant/48630569435358": {
     "product_title": "Diamond Look Alike 2 Layer Flower Necklace with Earrings",
