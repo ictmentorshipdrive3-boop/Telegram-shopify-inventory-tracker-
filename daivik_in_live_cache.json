@@ -571,7 +571,7 @@
     "variant_title": "Default Title",
     "sku": "402",
     "price": 849.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.daivik.in/products/golden-pearl-peacock-balis?variant=gid://shopify/ProductVariant/36692498677913",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/golden-pearl-peacock-balis-earrings-519.jpg?v=1602599466"
   },
@@ -5443,6 +5443,15 @@
     "stock": 45,
     "url": "https://www.daivik.in/products/antique-matte-finish-lakshmi-peacock-jhumkas?variant=gid://shopify/ProductVariant/44665226035422",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/0140D6CA-AE5E-456B-9707-71FA3598F63A.jpg?v=1705071171"
+  },
+  "gid://shopify/ProductVariant/44667373748446": {
+    "product_title": "Long Pearl Antique Brass Lakshmi haram",
+    "variant_title": "Default Title",
+    "sku": "271",
+    "price": 4999.0,
+    "stock": 2,
+    "url": "https://www.daivik.in/products/long-pearl-antique-brass-lakshmi-haram?variant=gid://shopify/ProductVariant/44667373748446",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/2DAF5C60-094E-4E5D-A42F-976B6D330133.jpg?v=1705155636"
   },
   "gid://shopify/ProductVariant/44670778048734": {
     "product_title": "Victorian Premium Ruby Bangle",
@@ -11641,7 +11650,7 @@
     "variant_title": "Short",
     "sku": "1295",
     "price": 799.0,
-    "stock": 25,
+    "stock": 24,
     "url": "https://www.daivik.in/products/jyothika-mam-inspired-ad-green-pendant-necklace?variant=gid://shopify/ProductVariant/47092708573406",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/6D306FEB-C930-4743-A32A-FBEB4ECF8E48.jpg?v=1752941521"
   },
@@ -20389,7 +20398,7 @@
     "variant_title": "Default Title",
     "sku": "D26040",
     "price": 2299.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26040?variant=gid://shopify/ProductVariant/49149625630942",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6122.jpg?v=1791221830"
   },
@@ -23110,15 +23119,6 @@
     "stock": 2,
     "url": "https://www.daivik.in/products/ghungroo-beads-flexible-kada-freesize?variant=gid://shopify/ProductVariant/49396528611550",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5683.jpg?v=1794326331"
-  },
-  "gid://shopify/ProductVariant/49428003848414": {
-    "product_title": "AD Droplet Earrings",
-    "variant_title": "Default Title",
-    "sku": "2015",
-    "price": 499.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/ad-droplet-earrings?variant=gid://shopify/ProductVariant/49428003848414",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-BC294F45-13B3-4C08-8361-0016035795E5-L0-001.jpg?v=1794500826"
   },
   "gid://shopify/ProductVariant/49444262543582": {
     "product_title": "Antique Temple Lakshmi Rice Pearl Necklace with Earrings",
@@ -27673,15 +27673,6 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/simple-pearl-kemp-choker-with-earrings-in-2-variants?variant=gid://shopify/ProductVariant/44661107065054",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/8967991B-4D20-4170-AFF8-73015A1DAB87.jpg?v=1704974070"
-  },
-  "gid://shopify/ProductVariant/44667373748446": {
-    "product_title": "Long Pearl Antique Brass Lakshmi haram",
-    "variant_title": "Default Title",
-    "sku": "271",
-    "price": 4999.0,
-    "stock": 0,
-    "url": "https://www.daivik.in/products/long-pearl-antique-brass-lakshmi-haram?variant=gid://shopify/ProductVariant/44667373748446",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/2DAF5C60-094E-4E5D-A42F-976B6D330133.jpg?v=1705155636"
   },
   "gid://shopify/ProductVariant/44673492844766": {
     "product_title": "Victorian AD Necklace with Earrings in 2 Colours",
@@ -36808,6 +36799,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/untitled-oct24_09-41-32?variant=gid://shopify/ProductVariant/49275794030814",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4BD7C784-014B-41FA-9BD4-54980C153E51.jpg?v=1792840599"
+  },
+  "gid://shopify/ProductVariant/49428003848414": {
+    "product_title": "AD Droplet Earrings",
+    "variant_title": "Default Title",
+    "sku": "2015",
+    "price": 499.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/ad-droplet-earrings?variant=gid://shopify/ProductVariant/49428003848414",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-BC294F45-13B3-4C08-8361-0016035795E5-L0-001.jpg?v=1794500826"
   },
   "gid://shopify/ProductVariant/49497054511326": {
     "product_title": "AD Antique Peacock Layered Jhumkas",
