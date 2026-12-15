@@ -2785,7 +2785,7 @@
     "variant_title": "Default Title",
     "sku": "R11743",
     "price": 3060.0,
-    "stock": 2,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/ovalika-danglers?variant=gid://shopify/ProductVariant/50808249778473",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_33pc_18Aug2542.jpg?v=1756538914"
   },
@@ -8297,6 +8297,15 @@
     "url": "https://www.rasasilver.com/products/sleek-cz-necklace-set?variant=gid://shopify/ProductVariant/52419741679913",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_72Pics_10Jan3062_resized.jpg?v=1769595732"
   },
+  "gid://shopify/ProductVariant/53323393335593": {
+    "product_title": "Prism CZ Necklace Set",
+    "variant_title": "Ruby Pink",
+    "sku": "R22903",
+    "price": 25415.0,
+    "stock": 1,
+    "url": "https://www.rasasilver.com/products/prism-cz-necklace-set?variant=gid://shopify/ProductVariant/53323393335593",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_72Pics_10Jan3049_resized.jpg?v=1769596702"
+  },
   "gid://shopify/ProductVariant/52419983573289": {
     "product_title": "Moonlight CZ Necklace Set",
     "variant_title": "Default Title",
@@ -10777,7 +10786,7 @@
     "variant_title": "Ruby Pink",
     "sku": "R33829",
     "price": 1190.0,
-    "stock": 1,
+    "stock": 2,
     "url": "https://www.rasasilver.com/products/mor-madhavi-nath-1?variant=gid://shopify/ProductVariant/52724317684009",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_4459251.jpg?v=1789123934"
   },
@@ -18202,7 +18211,7 @@
     "variant_title": "Default Title",
     "sku": "R33849",
     "price": 1190.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/phool-pearl-stone-nath?variant=gid://shopify/ProductVariant/53479814791465",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_4459265.jpg?v=1789124219"
   },
@@ -33289,15 +33298,6 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/starburst-cz-necklace-set?variant=gid://shopify/ProductVariant/52419948609833",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_72Pics_10Jan3126_resized.jpg?v=1769596584"
-  },
-  "gid://shopify/ProductVariant/53323393335593": {
-    "product_title": "Prism CZ Necklace Set",
-    "variant_title": "Ruby Pink",
-    "sku": "R22903",
-    "price": 25415.0,
-    "stock": 0,
-    "url": "https://www.rasasilver.com/products/prism-cz-necklace-set?variant=gid://shopify/ProductVariant/53323393335593",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_72Pics_10Jan3049_resized.jpg?v=1769596702"
   },
   "gid://shopify/ProductVariant/53323393368361": {
     "product_title": "Prism CZ Necklace Set",
