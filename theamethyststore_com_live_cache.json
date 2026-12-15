@@ -2830,7 +2830,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-104-1093",
     "price": 4077.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.theamethyststore.com/products/ziya-pendant?variant=gid://shopify/ProductVariant/43631222128867",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-1093_9276c0e4-6dd4-4706-8644-99b0e165bf57.jpg?v=1709290174"
   },
@@ -15042,7 +15042,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 27400.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -22633,15 +22633,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/tanishasri-kundan-drops?variant=gid://shopify/ProductVariant/46986097459427",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-9532.jpg?v=1754371184"
-  },
-  "gid://shopify/ProductVariant/46986130096355": {
-    "product_title": "Cute Leaf Kundan Drops",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-9512",
-    "price": 5328.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/cute-leaf-kundan-drops?variant=gid://shopify/ProductVariant/46986130096355",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-9512.jpg?v=1754371613"
   },
   "gid://shopify/ProductVariant/46986130718947": {
     "product_title": "Livika Kundan Ring",
@@ -114452,6 +114443,78 @@
     "url": "https://www.theamethyststore.com/products/angelic-stone-studs?variant=gid://shopify/ProductVariant/69364426572003",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17485.jpg?v=1797327810"
   },
+  "gid://shopify/ProductVariant/69364448624867": {
+    "product_title": "Sculpted Beauty 3D SPL Maangtikka",
+    "variant_title": "Default Title",
+    "sku": "AMS-109-2649",
+    "price": 6900.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/sculpted-beauty-3d-spl-maangtikka?variant=gid://shopify/ProductVariant/69364448624867",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-2649.jpg?v=1797327973"
+  },
+  "gid://shopify/ProductVariant/69364449312995": {
+    "product_title": "Bliss Stone Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17487",
+    "price": 3202.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/bliss-stone-studs?variant=gid://shopify/ProductVariant/69364449312995",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17487.jpg?v=1797327980"
+  },
+  "gid://shopify/ProductVariant/69364488700131": {
+    "product_title": "Bloom  Stone Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17488",
+    "price": 3347.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/bloom-stone-studs?variant=gid://shopify/ProductVariant/69364488700131",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17488.jpg?v=1797328141"
+  },
+  "gid://shopify/ProductVariant/69364502692067": {
+    "product_title": "Enchanted Divine 3D SPL Maangtikka",
+    "variant_title": "Default Title",
+    "sku": "AMS-109-2648",
+    "price": 7300.0,
+    "stock": 10,
+    "url": "https://www.theamethyststore.com/products/enchanted-divine-3d-spl-maangtikka?variant=gid://shopify/ProductVariant/69364502692067",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-2648.jpg?v=1797328230"
+  },
+  "gid://shopify/ProductVariant/69364526973155": {
+    "product_title": "Amour Stone Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17490",
+    "price": 3679.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/amour-stone-studs?variant=gid://shopify/ProductVariant/69364526973155",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17490.jpg?v=1797328307"
+  },
+  "gid://shopify/ProductVariant/69364580483299": {
+    "product_title": "Exquisite Stone Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17491",
+    "price": 4835.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/exquisite-stone-studs-1?variant=gid://shopify/ProductVariant/69364580483299",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17491.jpg?v=1797328538"
+  },
+  "gid://shopify/ProductVariant/69364609614051": {
+    "product_title": "Remarkable 3D SPL Maangtikka",
+    "variant_title": "Default Title",
+    "sku": "AMS-109-2647",
+    "price": 6900.0,
+    "stock": 5,
+    "url": "https://www.theamethyststore.com/products/remarkable-3d-spl-maangtikka?variant=gid://shopify/ProductVariant/69364609614051",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-2647.jpg?v=1797328581"
+  },
+  "gid://shopify/ProductVariant/69364632617187": {
+    "product_title": "Sublime  Stone Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17495",
+    "price": 4261.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/sublime-stone-studs?variant=gid://shopify/ProductVariant/69364632617187",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17495.jpg?v=1797328710"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -123559,6 +123622,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/dharvni-kundan-ring?variant=gid://shopify/ProductVariant/46986121314531",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-1376.jpg?v=1754371482"
+  },
+  "gid://shopify/ProductVariant/46986130096355": {
+    "product_title": "Cute Leaf Kundan Drops",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-9512",
+    "price": 5328.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/cute-leaf-kundan-drops?variant=gid://shopify/ProductVariant/46986130096355",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-9512.jpg?v=1754371613"
   },
   "gid://shopify/ProductVariant/46986349740259": {
     "product_title": "Anamika Kundan Ring",
