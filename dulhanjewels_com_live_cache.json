@@ -4085,15 +4085,6 @@
     "url": "https://www.dulhanjewels.com/products/elegant-moissanite-polki-bangles?variant=gid://shopify/ProductVariant/67903002313010",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/BCF26D40-D8EA-4D16-8C16-A841043738E5.jpg?v=1791035570"
   },
-  "gid://shopify/ProductVariant/67903002345778": {
-    "product_title": "Elegant Moissanite Polki Bangles",
-    "variant_title": "2.8",
-    "sku": null,
-    "price": 1300.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/elegant-moissanite-polki-bangles?variant=gid://shopify/ProductVariant/67903002345778",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/BCF26D40-D8EA-4D16-8C16-A841043738E5.jpg?v=1791035570"
-  },
   "gid://shopify/ProductVariant/67931436908850": {
     "product_title": "Graceful Fusion Polki x Jadau Kundan Jhumka Earrings",
     "variant_title": "Default Title",
@@ -5084,15 +5075,6 @@
     "url": "https://www.dulhanjewels.com/products/bridal-jadau-kundan-jhumki-earrings-with-strawberry-beads?variant=gid://shopify/ProductVariant/68917101461810",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5564.jpg?v=1796882204"
   },
-  "gid://shopify/ProductVariant/68917122924850": {
-    "product_title": "Classic Jadau Kundan Pearl Ear Chain",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1500.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/classic-jadau-kundan-pearl-ear-chain?variant=gid://shopify/ProductVariant/68917122924850",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5680.jpg?v=1796894787"
-  },
   "gid://shopify/ProductVariant/68917143470386": {
     "product_title": "Traditional Jadau Kundan Multi Color Pendant",
     "variant_title": "Default Title",
@@ -5858,6 +5840,15 @@
     "url": "https://www.dulhanjewels.com/products/designer-jalebi-necklace-with-matching-earrings?variant=gid://shopify/ProductVariant/52195364700466",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/17F62E79-314D-4D7C-B995-EBCAF8D0BFE4.jpg?v=1790156878"
   },
+  "gid://shopify/ProductVariant/67903002345778": {
+    "product_title": "Elegant Moissanite Polki Bangles",
+    "variant_title": "2.8",
+    "sku": null,
+    "price": 1300.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/elegant-moissanite-polki-bangles?variant=gid://shopify/ProductVariant/67903002345778",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/BCF26D40-D8EA-4D16-8C16-A841043738E5.jpg?v=1791035570"
+  },
   "gid://shopify/ProductVariant/68673975288114": {
     "product_title": "Minimal Jadau Kundan Stud Earrings With Pearl Bordering",
     "variant_title": "Default Title",
@@ -5947,6 +5938,15 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/jadau-kundan-navratan-stud-earrings?variant=gid://shopify/ProductVariant/68910063059250",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5681.jpg?v=1796894402"
+  },
+  "gid://shopify/ProductVariant/68917122924850": {
+    "product_title": "Classic Jadau Kundan Pearl Ear Chain",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1500.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/classic-jadau-kundan-pearl-ear-chain?variant=gid://shopify/ProductVariant/68917122924850",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5680.jpg?v=1796894787"
   },
   "gid://shopify/ProductVariant/68917191672114": {
     "product_title": "Elegant Jadau Kundan Jali Necklace",
