@@ -14287,7 +14287,7 @@
     "variant_title": "Default Title",
     "sku": "R28495",
     "price": 11300.0,
-    "stock": 2,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/mayoori-nakshi-kada?variant=gid://shopify/ProductVariant/53269253849385",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_May_262003_resized.jpg?v=1781597598"
   },
@@ -14470,15 +14470,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/regal-ruby-stone-bangles?variant=gid://shopify/ProductVariant/53282936291625",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_29May1710_resized.jpg?v=1782129962"
-  },
-  "gid://shopify/ProductVariant/53283847274793": {
-    "product_title": "Srija CZ Bangles",
-    "variant_title": "2.8",
-    "sku": "R29510",
-    "price": 28815.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/srija-cz-bangles?variant=gid://shopify/ProductVariant/53283847274793",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_29May1727_resized.jpg?v=1782194206"
   },
   "gid://shopify/ProductVariant/53283855073577": {
     "product_title": "Infinite Spark Stone Bangles",
@@ -44845,6 +44836,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/svara-cz-danglers?variant=gid://shopify/ProductVariant/53283808936233",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_1May1763_resized.jpg?v=1782193581"
+  },
+  "gid://shopify/ProductVariant/53283847274793": {
+    "product_title": "Srija CZ Bangles",
+    "variant_title": "2.8",
+    "sku": "R29510",
+    "price": 28815.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/srija-cz-bangles?variant=gid://shopify/ProductVariant/53283847274793",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_29May1727_resized.jpg?v=1782194206"
   },
   "gid://shopify/ProductVariant/53283846488361": {
     "product_title": "Viridia CZ Kada",
