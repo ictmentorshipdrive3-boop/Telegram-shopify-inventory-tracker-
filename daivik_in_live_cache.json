@@ -14471,15 +14471,6 @@
     "url": "https://www.daivik.in/products/simple-flower-pearl-anklets?variant=gid://shopify/ProductVariant/47541970927838",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/0956E801-13B8-4A8B-94FD-51A98ECC9250.jpg?v=1758170880"
   },
-  "gid://shopify/ProductVariant/47542602006750": {
-    "product_title": "Jathi Malli Pink Shade Flower Reusable Gajra",
-    "variant_title": "8 Inches String - Half Moolam",
-    "sku": "3501",
-    "price": 1299.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/jathi-malli-pink-shade-flower-reusable-gajra-16-inches?variant=gid://shopify/ProductVariant/47542602006750",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0342.heic?v=1758199868"
-  },
   "gid://shopify/ProductVariant/47542602039518": {
     "product_title": "Jathi Malli Pink Shade Flower Reusable Gajra",
     "variant_title": "16 Inches String - Full Moolam",
@@ -20254,7 +20245,7 @@
     "variant_title": "Default Title",
     "sku": "1978",
     "price": 1199.0,
-    "stock": 16,
+    "stock": 15,
     "url": "https://www.daivik.in/products/balaji-antique-gold-bracelet?variant=gid://shopify/ProductVariant/49145707299038",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/WhatsAppImage2026-10-03at22.06.18.jpg?v=1791045739"
   },
@@ -20407,7 +20398,7 @@
     "variant_title": "Default Title",
     "sku": "D26038",
     "price": 2299.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26038?variant=gid://shopify/ProductVariant/49149625565406",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6116_f9e4b4d0-72eb-4561-b719-997fe1336937.jpg?v=1791221814"
   },
@@ -20803,7 +20794,7 @@
     "variant_title": "Turquoise",
     "sku": "D26319",
     "price": 999.0,
-    "stock": 31,
+    "stock": 30,
     "url": "https://www.daivik.in/products/diwali-sale-earrings-d26319?variant=gid://shopify/ProductVariant/49155192520926",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6588.jpg?v=1791377676"
   },
@@ -23224,7 +23215,7 @@
     "variant_title": "Default Title",
     "sku": "358",
     "price": 699.0,
-    "stock": 12,
+    "stock": 11,
     "url": "https://www.daivik.in/products/ghungroo-beads-pearl-choker-with-earrings?variant=gid://shopify/ProductVariant/49477109383390",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5783.jpg?v=1795154861"
   },
@@ -23647,7 +23638,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 1799.0,
-    "stock": 31,
+    "stock": 30,
     "url": "https://www.daivik.in/products/free-gift-diwali-sale-earrings-d26319?variant=gid://shopify/ProductVariant/49573842518238",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6588_df09919b-f785-4770-8369-3ba933829c46.jpg?v=1796235275"
   },
@@ -23953,7 +23944,7 @@
     "variant_title": "Default Title",
     "sku": "303",
     "price": 499.0,
-    "stock": 53,
+    "stock": 52,
     "url": "https://www.daivik.in/products/ad-pendant-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690774765790",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9284.jpg?v=1797094779"
   },
@@ -31840,6 +31831,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/pearl-flower-anklets?variant=gid://shopify/ProductVariant/47541952708830",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/C890AFF6-2EB0-4041-B76E-548B0B0FEC52.jpg?v=1758170620"
+  },
+  "gid://shopify/ProductVariant/47542602006750": {
+    "product_title": "Jathi Malli Pink Shade Flower Reusable Gajra",
+    "variant_title": "8 Inches String - Half Moolam",
+    "sku": "3501",
+    "price": 1299.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/jathi-malli-pink-shade-flower-reusable-gajra-16-inches?variant=gid://shopify/ProductVariant/47542602006750",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0342.heic?v=1758199868"
   },
   "gid://shopify/ProductVariant/47542601154782": {
     "product_title": "Elegant Bloomed Jasmine Flower Artificial Gajra",
