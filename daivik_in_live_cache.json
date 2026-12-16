@@ -5467,7 +5467,7 @@
     "variant_title": "Default Title",
     "sku": "367",
     "price": 999.0,
-    "stock": 41,
+    "stock": 40,
     "url": "https://www.daivik.in/products/antique-matte-finish-lakshmi-peacock-jhumkas?variant=gid://shopify/ProductVariant/44665226035422",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/0140D6CA-AE5E-456B-9707-71FA3598F63A.jpg?v=1705071171"
   },
@@ -11209,7 +11209,7 @@
     "variant_title": "Dark Green",
     "sku": "1270",
     "price": 1099.0,
-    "stock": 28,
+    "stock": 27,
     "url": "https://www.daivik.in/products/peacock-lakshmi-long-chain-with-jhumkas?variant=gid://shopify/ProductVariant/46838455369950",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/BF72B86F-354C-4C76-89BC-326D9C2E6F73.jpg?v=1748275651"
   },
@@ -18985,7 +18985,7 @@
     "variant_title": "Default Title",
     "sku": "485",
     "price": 899.0,
-    "stock": 31,
+    "stock": 30,
     "url": "https://www.daivik.in/products/elakkathali-ruby-choker-with-earrings?variant=gid://shopify/ProductVariant/48403799408862",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/6A18C555-AF72-4C73-B410-F4E8C48D53A0.jpg?v=1782993326"
   },
@@ -19768,7 +19768,7 @@
     "variant_title": "Default Title",
     "sku": "722",
     "price": 699.0,
-    "stock": 12,
+    "stock": 11,
     "url": "https://www.daivik.in/products/lakshmi-rashmika-inspired-mangalsutra?variant=gid://shopify/ProductVariant/48801242218718",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1820.jpg?v=1788005030"
   },
@@ -21175,15 +21175,6 @@
     "stock": 13,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26099?variant=gid://shopify/ProductVariant/49169743446238",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6773.jpg?v=1791457296"
-  },
-  "gid://shopify/ProductVariant/49169744101598": {
-    "product_title": "Diwali Sale Necklace D26100",
-    "variant_title": "Black",
-    "sku": "D26100",
-    "price": 1399.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/diwali-sale-necklace-d26100?variant=gid://shopify/ProductVariant/49169744101598",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6776.jpg?v=1791457328"
   },
   "gid://shopify/ProductVariant/49169744199902": {
     "product_title": "Diwali Sale Necklace D26103",
@@ -23755,7 +23746,7 @@
     "variant_title": "Default Title",
     "sku": "267",
     "price": 599.0,
-    "stock": 16,
+    "stock": 15,
     "url": "https://www.daivik.in/products/simple-gold-finish-hasli-necklace-with-studds?variant=gid://shopify/ProductVariant/49631312806110",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3010.jpg?v=1796661979"
   },
@@ -35475,6 +35466,15 @@
     "price": 1399.0,
     "stock": 0,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26100?variant=gid://shopify/ProductVariant/49169744068830",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6776.jpg?v=1791457328"
+  },
+  "gid://shopify/ProductVariant/49169744101598": {
+    "product_title": "Diwali Sale Necklace D26100",
+    "variant_title": "Black",
+    "sku": "D26100",
+    "price": 1399.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/diwali-sale-necklace-d26100?variant=gid://shopify/ProductVariant/49169744101598",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6776.jpg?v=1791457328"
   },
   "gid://shopify/ProductVariant/49169744134366": {
