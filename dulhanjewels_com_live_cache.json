@@ -3833,15 +3833,6 @@
     "url": "https://www.dulhanjewels.com/products/regal-jadau-kundan-pearl-choker-with-pearl-drops?variant=gid://shopify/ProductVariant/52206161396018",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/6D6F9E80-DF16-4119-8DCD-6DFD0DE39FD5.jpg?v=1790165651"
   },
-  "gid://shopify/ProductVariant/52212510490930": {
-    "product_title": "Navratna Necklace Set With Multicolor Stone Drops And Pearl Detailing",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1750.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/navratna-necklace-set-with-multicolor-stone-drops-and-pearl-detailing?variant=gid://shopify/ProductVariant/52212510490930",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/0524C0D6-49E6-41CA-82DD-ACF1DE56F891.jpg?v=1790170350"
-  },
   "gid://shopify/ProductVariant/52264209645874": {
     "product_title": "Jadau Kundan Long Necklace With Green Drops",
     "variant_title": "Default Title",
@@ -5210,15 +5201,6 @@
     "url": "https://www.dulhanjewels.com/products/elegant-polki-victorian-ruby-stud-earrings?variant=gid://shopify/ProductVariant/68917444641074",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5676.jpg?v=1796894282"
   },
-  "gid://shopify/ProductVariant/68917447754034": {
-    "product_title": "Elegant Polki Victorian Stud Earrings",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 850.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/elegant-polki-victorian-stud-earrings?variant=gid://shopify/ProductVariant/68917447754034",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5677.jpg?v=1796894259"
-  },
   "gid://shopify/ProductVariant/68917449031986": {
     "product_title": "Radiant Victorian Chandbali Earrings With Hangings",
     "variant_title": "Default Title",
@@ -5335,15 +5317,6 @@
     "stock": 1,
     "url": "https://www.dulhanjewels.com/products/dazzling-moissanite-polki-necklace-with-floral-drops?variant=gid://shopify/ProductVariant/68941632012594",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5725.jpg?v=1797064008"
-  },
-  "gid://shopify/ProductVariant/68941635813682": {
-    "product_title": "Bridal Polki Peacock Jhumki Earrings With Emerald Drops",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1600.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/bridal-polki-peacock-jhumki-earrings-with-emerald-drops?variant=gid://shopify/ProductVariant/68941635813682",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5755.jpg?v=1797064124"
   },
   "gid://shopify/ProductVariant/68941652885810": {
     "product_title": "Exclusive Beads Choker With Swarovski Pearls And Earrings",
@@ -6074,6 +6047,15 @@
     "url": "https://www.dulhanjewels.com/products/elegant-floral-design-polki-bangles?variant=gid://shopify/ProductVariant/68941210878258",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/78A0DA70-2510-4A45-8070-EDA68E69CF99.jpg?v=1788000449"
   },
+  "gid://shopify/ProductVariant/52212510490930": {
+    "product_title": "Navratna Necklace Set With Multicolor Stone Drops And Pearl Detailing",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1750.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/navratna-necklace-set-with-multicolor-stone-drops-and-pearl-detailing?variant=gid://shopify/ProductVariant/52212510490930",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/0524C0D6-49E6-41CA-82DD-ACF1DE56F891.jpg?v=1790170350"
+  },
   "gid://shopify/ProductVariant/67962610483506": {
     "product_title": "Simple Jadau Kundan Necklace With Green Drops",
     "variant_title": "Default Title",
@@ -6091,6 +6073,24 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/swarovski-pearl-triple-layer-jadau-kundan-long-necklace?variant=gid://shopify/ProductVariant/68909821886770",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5601.jpg?v=1796822049"
+  },
+  "gid://shopify/ProductVariant/68917447754034": {
+    "product_title": "Elegant Polki Victorian Stud Earrings",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 850.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/elegant-polki-victorian-stud-earrings?variant=gid://shopify/ProductVariant/68917447754034",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5677.jpg?v=1796894259"
+  },
+  "gid://shopify/ProductVariant/68941635813682": {
+    "product_title": "Bridal Polki Peacock Jhumki Earrings With Emerald Drops",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1600.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/bridal-polki-peacock-jhumki-earrings-with-emerald-drops?variant=gid://shopify/ProductVariant/68941635813682",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5755.jpg?v=1797064124"
   },
   "gid://shopify/ProductVariant/68976762356018": {
     "product_title": "Mini Jadau Kundan Jhumki Earrings",
