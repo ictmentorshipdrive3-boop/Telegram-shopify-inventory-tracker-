@@ -12226,7 +12226,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-8035",
     "price": 69600.0,
-    "stock": 1,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/royal-charm-necklace-set?variant=gid://shopify/ProductVariant/45855333318883",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-8035.jpg?v=1735644874"
   },
@@ -15060,7 +15060,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 27400.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -56950,24 +56950,6 @@
     "stock": 2,
     "url": "https://www.theamethyststore.com/products/ahalya-stone-pendant?variant=gid://shopify/ProductVariant/49252248748259",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4194.jpg?v=1781252755"
-  },
-  "gid://shopify/ProductVariant/49252274012387": {
-    "product_title": "Alankruta Stone Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-4244",
-    "price": 17804.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/alankruta-stone-pendant?variant=gid://shopify/ProductVariant/49252274012387",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4244.jpg?v=1781253765"
-  },
-  "gid://shopify/ProductVariant/49252452008163": {
-    "product_title": "Anuttara Stone Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-4247",
-    "price": 22575.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/anuttara-stone-pendant?variant=gid://shopify/ProductVariant/49252452008163",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4247.jpg?v=1781257434"
   },
   "gid://shopify/ProductVariant/49252490281187": {
     "product_title": "Apekshaa Stone Pendant",
@@ -115307,6 +115289,24 @@
     "url": "https://www.theamethyststore.com/products/divinely-crafted-stone-pair-bangles?variant=gid://shopify/ProductVariant/69382081806563",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4033-2.6.jpg?v=1797401625"
   },
+  "gid://shopify/ProductVariant/69382909624547": {
+    "product_title": "Sparkling Art Stone Pair Bangles",
+    "variant_title": "2.4",
+    "sku": "AMS-107-4032-2.4\"",
+    "price": 28396.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/sparkling-art-stone-pair-bangles?variant=gid://shopify/ProductVariant/69382909624547",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4032-2.4_8cdab563-0cca-4ba4-8aae-f918024481f9.jpg?v=1797401986"
+  },
+  "gid://shopify/ProductVariant/69384016855267": {
+    "product_title": "Aristocratic Charm Stone Pair Bangles",
+    "variant_title": "2.4",
+    "sku": "AMS-107-4031-2.4\"",
+    "price": 22041.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/aristocratic-charm-stone-pair-bangles?variant=gid://shopify/ProductVariant/69384016855267",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-4031-2.4.jpg?v=1797402204"
+  },
   "gid://shopify/ProductVariant/37371588804758": {
     "product_title": "Pavo Pendant",
     "variant_title": "Default Title",
@@ -143630,6 +143630,15 @@
     "url": "https://www.theamethyststore.com/products/vennela-stone-pendant?variant=gid://shopify/ProductVariant/49252055744739",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4193.jpg?v=1781247845"
   },
+  "gid://shopify/ProductVariant/49252274012387": {
+    "product_title": "Alankruta Stone Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-4244",
+    "price": 17804.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/alankruta-stone-pendant?variant=gid://shopify/ProductVariant/49252274012387",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4244.jpg?v=1781253765"
+  },
   "gid://shopify/ProductVariant/49252281385187": {
     "product_title": "Alekhya Nitya Nagas Pendant",
     "variant_title": "Default Title",
@@ -143647,6 +143656,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/amara-stone-pendant-1?variant=gid://shopify/ProductVariant/49252418289891",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4246.jpg?v=1781257031"
+  },
+  "gid://shopify/ProductVariant/49252452008163": {
+    "product_title": "Anuttara Stone Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-4247",
+    "price": 22575.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/anuttara-stone-pendant?variant=gid://shopify/ProductVariant/49252452008163",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4247.jpg?v=1781257434"
   },
   "gid://shopify/ProductVariant/49252527276259": {
     "product_title": "Vriteka Stone Pendant",
