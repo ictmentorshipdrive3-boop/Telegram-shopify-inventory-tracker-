@@ -9773,15 +9773,6 @@
     "url": "https://www.rasasilver.com/products/valoria-victorian-pendant-set?variant=gid://shopify/ProductVariant/52560025714985",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0276copy_resized_90df597a-d8dd-4529-9e56-afbd9a59220f.jpg?v=1770273296"
   },
-  "gid://shopify/ProductVariant/52560062349609": {
-    "product_title": "Stellavine Victorian Pendant",
-    "variant_title": "Default Title",
-    "sku": "R24034",
-    "price": 10285.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/stellavine-victorian-pendant?variant=gid://shopify/ProductVariant/52560062349609",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0109copy_resized_1.jpg?v=1770273929"
-  },
   "gid://shopify/ProductVariant/52560065102121": {
     "product_title": "Tiger Victorian Brooch",
     "variant_title": "Default Title",
@@ -14281,15 +14272,6 @@
     "stock": 2,
     "url": "https://www.rasasilver.com/products/brillia-stone-necklace?variant=gid://shopify/ProductVariant/53279692390697",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_29May1476_resized_5a31adbc-6c6c-4e56-be9a-bef418a95386.jpg?v=1785561470"
-  },
-  "gid://shopify/ProductVariant/53282511913257": {
-    "product_title": "Petal Swirl Stone Studs",
-    "variant_title": "Default Title",
-    "sku": "R29502",
-    "price": 2720.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/petal-swirl-stone-studs?variant=gid://shopify/ProductVariant/53282511913257",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_May_262392_resized.jpg?v=1782109921"
   },
   "gid://shopify/ProductVariant/53282516238633": {
     "product_title": "Stellar Bloom Stone Studs",
@@ -36404,6 +36386,15 @@
     "url": "https://www.rasasilver.com/products/devi-temple-pendant?variant=gid://shopify/ProductVariant/52559989440809",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0135copy_resized_9d654b89-7390-4113-85f2-348ec67e83c7.jpg?v=1770272977"
   },
+  "gid://shopify/ProductVariant/52560062349609": {
+    "product_title": "Stellavine Victorian Pendant",
+    "variant_title": "Default Title",
+    "sku": "R24034",
+    "price": 10285.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/stellavine-victorian-pendant?variant=gid://shopify/ProductVariant/52560062349609",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0109copy_resized_1.jpg?v=1770273929"
+  },
   "gid://shopify/ProductVariant/52560076472617": {
     "product_title": "Green Glint Victorian Pendant",
     "variant_title": "Default Title",
@@ -44333,6 +44324,15 @@
     "url": "https://www.rasasilver.com/products/bloom-spark-stone-studs?variant=gid://shopify/ProductVariant/53282509619497",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_May_262369_resized.jpg?v=1782109792"
   },
+  "gid://shopify/ProductVariant/53282511913257": {
+    "product_title": "Petal Swirl Stone Studs",
+    "variant_title": "Default Title",
+    "sku": "R29502",
+    "price": 2720.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/petal-swirl-stone-studs?variant=gid://shopify/ProductVariant/53282511913257",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_May_262392_resized.jpg?v=1782109921"
+  },
   "gid://shopify/ProductVariant/53282512765225": {
     "product_title": "Crystal Flower Stone Studs",
     "variant_title": "Default Title",
@@ -50101,14 +50101,5 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/stone-necklace?variant=gid://shopify/ProductVariant/67849888825641",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/R39784.jpg?v=1795500843"
-  },
-  "gid://shopify/ProductVariant/67959339581737": {
-    "product_title": "Aavira Kundan Necklace",
-    "variant_title": "Default Title",
-    "sku": "R25822",
-    "price": 66895.0,
-    "stock": 0,
-    "url": "https://www.rasasilver.com/products/aavira-kundan-necklace?variant=gid://shopify/ProductVariant/67959339581737",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/OrnatePinkandGreenFloralNecklace.png?v=1796450293"
   }
 }
