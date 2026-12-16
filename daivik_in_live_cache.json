@@ -2209,7 +2209,7 @@
     "variant_title": "Default Title",
     "sku": "670",
     "price": 1099.0,
-    "stock": 52,
+    "stock": 51,
     "url": "https://www.daivik.in/products/1-4?variant=gid://shopify/ProductVariant/42679325982942",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/IMG_0755.heic?v=1649768309"
   },
@@ -6172,15 +6172,6 @@
     "stock": 12,
     "url": "https://www.daivik.in/products/ad-pendant-long-chain-with-earrings?variant=gid://shopify/ProductVariant/45167765881054",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/58434AA7-CE46-4464-82BC-A7E246516ADA.jpg?v=1713105126"
-  },
-  "gid://shopify/ProductVariant/45204086194398": {
-    "product_title": "Victorian AD Pendant Choker with Earrings",
-    "variant_title": "Ruby",
-    "sku": "881",
-    "price": 999.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/victorian-ad-choker-with-earrings?variant=gid://shopify/ProductVariant/45204086194398",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0234.jpg?v=1779468898"
   },
   "gid://shopify/ProductVariant/45204086161630": {
     "product_title": "Victorian AD Pendant Choker with Earrings",
@@ -23449,7 +23440,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 699.0,
-    "stock": 1,
+    "stock": 33,
     "url": "https://www.daivik.in/products/free-gift-diwali-sale-earrings-d26303?variant=gid://shopify/ProductVariant/49573842026718",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6537_379efb32-f0a5-4a54-a2be-8c9b545c1fda.jpg?v=1796235262"
   },
@@ -23530,7 +23521,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 499.0,
-    "stock": 56,
+    "stock": 1,
     "url": "https://www.daivik.in/products/free-gift-real-look-alike-foam-handmade-jasmine-elastic-rubber-band-hair-tie-price-for-1-pc?variant=gid://shopify/ProductVariant/49573842321630",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/965E7C72-A319-4666-8B5A-09D882379028_33b42009-967d-4a54-b010-157519e41491.jpg?v=1796235268"
   },
@@ -27916,6 +27907,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/victorian-two-line-mossanite-necklace-with-studs?variant=gid://shopify/ProductVariant/45131651186910",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/FullSizeRender_50a705dc-cdfa-4fe4-acf3-e326a4459740.heic?v=1712851887"
+  },
+  "gid://shopify/ProductVariant/45204086194398": {
+    "product_title": "Victorian AD Pendant Choker with Earrings",
+    "variant_title": "Ruby",
+    "sku": "881",
+    "price": 999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/victorian-ad-choker-with-earrings?variant=gid://shopify/ProductVariant/45204086194398",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0234.jpg?v=1779468898"
   },
   "gid://shopify/ProductVariant/48276763640030": {
     "product_title": "Victorian AD Pendant Choker with Earrings",
