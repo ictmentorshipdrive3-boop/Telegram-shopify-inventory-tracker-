@@ -5764,7 +5764,7 @@
     "variant_title": "Lilac",
     "sku": "544",
     "price": 8999.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/victorian-necklace-choker-set-in-2-colours?variant=gid://shopify/ProductVariant/44801030553822",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/131C6827-5CFD-4F84-9D3A-115802ED7FB0.jpg?v=1708530116"
   },
@@ -5890,7 +5890,7 @@
     "variant_title": "Default Title",
     "sku": "775",
     "price": 3799.0,
-    "stock": 23,
+    "stock": 22,
     "url": "https://www.daivik.in/products/mossanite-pendant-long-chain-with-studs?variant=gid://shopify/ProductVariant/44906850255070",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/015E4AD8-9C93-48F4-A25D-13C06C90F881.jpg?v=1710433298"
   },
@@ -6718,7 +6718,7 @@
     "variant_title": "Default Title",
     "sku": "512",
     "price": 649.0,
-    "stock": 48,
+    "stock": 47,
     "url": "https://www.daivik.in/products/lakshmi-white-stone-choker-with-earrinbs?variant=gid://shopify/ProductVariant/45569497432286",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/B7025D39-5E68-4CE2-997A-A075248DB8EB.jpg?v=1718457274"
   },
@@ -15511,7 +15511,7 @@
     "variant_title": "Default Title",
     "sku": "770",
     "price": 6499.0,
-    "stock": 9,
+    "stock": 8,
     "url": "https://www.daivik.in/products/pure-kemp-brass-ad-choker-with-balis?variant=gid://shopify/ProductVariant/47706493944030",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/FE037017-5315-411C-ADAC-129F1669B563.jpg?v=1763997452"
   },
@@ -19996,15 +19996,6 @@
     "stock": 22,
     "url": "https://www.daivik.in/products/diamond-look-alike-premium-jalli-circular-pendant-chain-set?variant=gid://shopify/ProductVariant/49081679446238",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/F6BF49DA-ADE0-45D4-A92D-945D6019AD06.jpg?v=1789836549"
-  },
-  "gid://shopify/ProductVariant/49082393362654": {
-    "product_title": "AD Diamond Look Alike Earcuff",
-    "variant_title": "Default Title",
-    "sku": "1968",
-    "price": 1299.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/ad-diamond-look-alike-earcuff-1?variant=gid://shopify/ProductVariant/49082393362654",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/Earcuff.png?v=1789885572"
   },
   "gid://shopify/ProductVariant/49094824001758": {
     "product_title": "Antique Temple Lakshmi Necklace with Earrings",
@@ -34009,6 +34000,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/purple-pearl-combo-bangle?variant=gid://shopify/ProductVariant/49054022074590",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/B5F771A7-BCD8-4D97-8598-090D13043580.jpg?v=1789403388"
+  },
+  "gid://shopify/ProductVariant/49082393362654": {
+    "product_title": "AD Diamond Look Alike Earcuff",
+    "variant_title": "Default Title",
+    "sku": "1968",
+    "price": 1299.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/ad-diamond-look-alike-earcuff-1?variant=gid://shopify/ProductVariant/49082393362654",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/Earcuff.png?v=1789885572"
   },
   "gid://shopify/ProductVariant/49091678273758": {
     "product_title": "Antique Peacock Dial Openable Kada Watch",
