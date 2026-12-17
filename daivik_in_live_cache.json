@@ -6169,7 +6169,7 @@
     "variant_title": "Dark Green",
     "sku": "881",
     "price": 999.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.daivik.in/products/victorian-ad-choker-with-earrings?variant=gid://shopify/ProductVariant/45204086161630",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0234.jpg?v=1779468898"
   },
@@ -7429,7 +7429,7 @@
     "variant_title": "Default Title",
     "sku": "1113",
     "price": 1199.0,
-    "stock": 38,
+    "stock": 37,
     "url": "https://www.daivik.in/products/kids-adult-kemp-pearl-choker?variant=gid://shopify/ProductVariant/45885074571486",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3906CCD9-E87A-4AFC-B898-C5D7FA1F8414.jpg?v=1726241478"
   },
@@ -7630,15 +7630,6 @@
     "stock": 5,
     "url": "https://www.daivik.in/products/gold-replica-pure-kemp-brass-necklace-with-earrings?variant=gid://shopify/ProductVariant/45933181698270",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9526.heic?v=1727971721"
-  },
-  "gid://shopify/ProductVariant/45935496298718": {
-    "product_title": "AD Hasli Necklace Set in 2 Colours",
-    "variant_title": "Ruby",
-    "sku": "473",
-    "price": 1499.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/ad-hasli-necklace-set-in-2-colours?variant=gid://shopify/ProductVariant/45935496298718",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/128187FA-609C-45CE-A298-E5020674B6F0.jpg?v=1728057775"
   },
   "gid://shopify/ProductVariant/45937266032862": {
     "product_title": "Diwali Sale Necklace D24003",
@@ -9931,7 +9922,7 @@
     "variant_title": "Default Title",
     "sku": "1216",
     "price": 699.0,
-    "stock": 44,
+    "stock": 43,
     "url": "https://www.daivik.in/products/ad-hasli-ruby-green-necklace-with-balis?variant=gid://shopify/ProductVariant/46285166837982",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/1BCD5492-A557-4AD2-B765-B7F0B3AF0179.jpg?v=1780728443"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 499.0,
-    "stock": 1,
+    "stock": 56,
     "url": "https://www.daivik.in/products/free-gift-real-look-alike-foam-handmade-jasmine-elastic-rubber-band-hair-tie-price-for-1-pc?variant=gid://shopify/ProductVariant/49573842321630",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/965E7C72-A319-4666-8B5A-09D882379028_33b42009-967d-4a54-b010-157519e41491.jpg?v=1796235268"
   },
@@ -23683,7 +23674,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 999.0,
-    "stock": 56,
+    "stock": 1,
     "url": "https://www.daivik.in/products/daivik-free-gift-294?variant=gid://shopify/ProductVariant/49594176372958",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1580_2713516c-12d6-46ac-944e-97829aea8c06.jpg?v=1796290640"
   },
@@ -23854,7 +23845,7 @@
     "variant_title": "Default Title",
     "sku": "303",
     "price": 499.0,
-    "stock": 41,
+    "stock": 40,
     "url": "https://www.daivik.in/products/ad-pendant-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690774765790",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9284.jpg?v=1797094779"
   },
@@ -28482,6 +28473,15 @@
     "price": 1499.0,
     "stock": 0,
     "url": "https://www.daivik.in/products/ad-hasli-necklace-set-in-2-colours?variant=gid://shopify/ProductVariant/45935496265950",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/128187FA-609C-45CE-A298-E5020674B6F0.jpg?v=1728057775"
+  },
+  "gid://shopify/ProductVariant/45935496298718": {
+    "product_title": "AD Hasli Necklace Set in 2 Colours",
+    "variant_title": "Ruby",
+    "sku": "473",
+    "price": 1499.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/ad-hasli-necklace-set-in-2-colours?variant=gid://shopify/ProductVariant/45935496298718",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/128187FA-609C-45CE-A298-E5020674B6F0.jpg?v=1728057775"
   },
   "gid://shopify/ProductVariant/45953337065694": {
