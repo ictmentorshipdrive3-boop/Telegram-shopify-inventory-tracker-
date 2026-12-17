@@ -5210,15 +5210,6 @@
     "url": "https://www.dulhanjewels.com/products/sleek-jadau-kundan-choker-with-hangings?variant=gid://shopify/ProductVariant/68942233239858",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5808.jpg?v=1797069073"
   },
-  "gid://shopify/ProductVariant/68942372241714": {
-    "product_title": "Gold Style Jadau Kundan Necklace With Emerald Drops",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 2850.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/gold-style-jadau-kundan-necklace-with-emerald-drops?variant=gid://shopify/ProductVariant/68942372241714",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5769.jpg?v=1797069265"
-  },
   "gid://shopify/ProductVariant/68942428930354": {
     "product_title": "Gold Design Jadau Kundan Hasli",
     "variant_title": "Default Title",
@@ -5587,15 +5578,6 @@
     "stock": 1,
     "url": "https://www.dulhanjewels.com/products/graceful-jadau-kundan-studs-with-pearl-bordering?variant=gid://shopify/ProductVariant/69018252509490",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6116.jpg?v=1797505259"
-  },
-  "gid://shopify/ProductVariant/69018286555442": {
-    "product_title": "Floral Studded Jadau Kundan Jhumka Earrings With Hangings",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1550.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/floral-studded-jadau-kundan-jhumka-earrings-with-hangings?variant=gid://shopify/ProductVariant/69018286555442",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6114.jpg?v=1797505164"
   },
   "gid://shopify/ProductVariant/69018291241266": {
     "product_title": "Stylish Jadau Kundan With Emerald Drops",
@@ -6011,6 +5993,15 @@
     "url": "https://www.dulhanjewels.com/products/unique-jadau-kundan-necklace-with-pearl-drops?variant=gid://shopify/ProductVariant/68942192640306",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5918.jpg?v=1797080010"
   },
+  "gid://shopify/ProductVariant/68942372241714": {
+    "product_title": "Gold Style Jadau Kundan Necklace With Emerald Drops",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 2850.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/gold-style-jadau-kundan-necklace-with-emerald-drops?variant=gid://shopify/ProductVariant/68942372241714",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5769.jpg?v=1797069265"
+  },
   "gid://shopify/ProductVariant/68942839316786": {
     "product_title": "Crescent Moon And Sun Kundan Hairpin",
     "variant_title": "Default Title",
@@ -6028,5 +6019,14 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/peacock-studded-jadau-kundan-jhumki-earrings-3?variant=gid://shopify/ProductVariant/69018277019954",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6115.jpg?v=1797505210"
+  },
+  "gid://shopify/ProductVariant/69018286555442": {
+    "product_title": "Floral Studded Jadau Kundan Jhumka Earrings With Hangings",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1550.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/floral-studded-jadau-kundan-jhumka-earrings-with-hangings?variant=gid://shopify/ProductVariant/69018286555442",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6114.jpg?v=1797505164"
   }
 }
