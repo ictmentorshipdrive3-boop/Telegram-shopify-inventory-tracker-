@@ -7190,15 +7190,6 @@
     "url": "https://www.daivik.in/products/ganesha-textured-hipbelt?variant=gid://shopify/ProductVariant/45813241708766",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG-7171.heic?v=1723817414"
   },
-  "gid://shopify/ProductVariant/45813244985566": {
-    "product_title": "Kemp Peacock Textured Hipbelt",
-    "variant_title": "Default Title",
-    "sku": "1103",
-    "price": 2199.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/kemp-peacock-textured-hipbelt?variant=gid://shopify/ProductVariant/45813244985566",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/53884256-A102-4C5D-A7EC-7A43CE0668C5.jpg?v=1723817570"
-  },
   "gid://shopify/ProductVariant/45820095430878": {
     "product_title": "Antique Coral Lakshmi Jhumkas",
     "variant_title": "Default Title",
@@ -11272,7 +11263,7 @@
     "variant_title": "Long",
     "sku": "1279",
     "price": 7299.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.daivik.in/products/nita-ambani-mam-inspired-balaji-pure-kemp-brass-guttapusalu-necklace-with-jhumkas-seprate-price-for-short-long-and-combo?variant=gid://shopify/ProductVariant/46996613398750",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/A2B4A17E-6AA3-4665-A549-6507D19BB809.jpg?v=1749193841"
   },
@@ -22090,7 +22081,7 @@
     "variant_title": "Default Title",
     "sku": "D26611",
     "price": 499.0,
-    "stock": 43,
+    "stock": 42,
     "url": "https://www.daivik.in/products/diwali-sale-other-essentials-d26611?variant=gid://shopify/ProductVariant/49178382500062",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_7179.jpg?v=1791537318"
   },
@@ -23251,7 +23242,7 @@
     "variant_title": "Default Title",
     "sku": "703",
     "price": 599.0,
-    "stock": 52,
+    "stock": 51,
     "url": "https://www.daivik.in/products/ad-floral-necklace-with-earrings?variant=gid://shopify/ProductVariant/49518887633118",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8978.jpg?v=1795888252"
   },
@@ -23377,7 +23368,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 999.0,
-    "stock": 43,
+    "stock": 42,
     "url": "https://www.daivik.in/products/free-gift-diwali-sale-other-essentials-d26611?variant=gid://shopify/ProductVariant/49573842125022",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_7179_554a54c1-47fa-41db-936f-eabc14f2e73f.jpg?v=1796235261"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 1499.0,
-    "stock": 56,
+    "stock": 1,
     "url": "https://www.daivik.in/products/free-gift-monica-song-inspired-ad-long-earrings?variant=gid://shopify/ProductVariant/49573842485470",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/DB237FD6-17F5-485C-953C-665BD5943918_e1efaa66-0d00-4b10-a9e4-2601ea4f0500.jpg?v=1796235273"
   },
@@ -28312,6 +28303,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/mossanite-pastel-green-beads-hipbelt?variant=gid://shopify/ProductVariant/45813231255774",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/A5468AC6-DC2B-4D97-9A8A-A1B68FA66A1B.jpg?v=1723817278"
+  },
+  "gid://shopify/ProductVariant/45813244985566": {
+    "product_title": "Kemp Peacock Textured Hipbelt",
+    "variant_title": "Default Title",
+    "sku": "1103",
+    "price": 2199.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/kemp-peacock-textured-hipbelt?variant=gid://shopify/ProductVariant/45813244985566",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/53884256-A102-4C5D-A7EC-7A43CE0668C5.jpg?v=1723817570"
   },
   "gid://shopify/ProductVariant/45813247803614": {
     "product_title": "Victorian Peacock Bridal Hipbelt",
