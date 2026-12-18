@@ -980,15 +980,6 @@
     "url": "https://www.rasasilver.com/products/sankalita-bangles?variant=gid://shopify/ProductVariant/50283021140265",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/SSP02096copy.jpg?v=1746173193"
   },
-  "gid://shopify/ProductVariant/50283143201065": {
-    "product_title": "Navya Mayur Long Necklace",
-    "variant_title": "Default Title",
-    "sku": "R4092",
-    "price": 105655.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/navya-mayur-long-necklace?variant=gid://shopify/ProductVariant/50283143201065",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/SSP02510copy.jpg?v=1746179058"
-  },
   "gid://shopify/ProductVariant/50355787759913": {
     "product_title": "Zamormud Victorian Necklace",
     "variant_title": "Default Title",
@@ -6367,7 +6358,7 @@
     "variant_title": "Default Title",
     "sku": "R18532",
     "price": 23545.0,
-    "stock": 8,
+    "stock": 6,
     "url": "https://www.rasasilver.com/products/zirnova-pear-necklace-set-copy?variant=gid://shopify/ProductVariant/51872732905769",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Sliver_123Pics_13Nov2362_resized.jpg?v=1763463065"
   },
@@ -7681,7 +7672,7 @@
     "variant_title": "Default Title",
     "sku": "R22250",
     "price": 56525.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/cz-necklace-set-3?variant=gid://shopify/ProductVariant/52390351110441",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0200_copy_resized.jpg?v=1767685445"
   },
@@ -20464,6 +20455,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/cg?variant=gid://shopify/ProductVariant/50282989191465",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/ascdewf.jpg?v=1750142168"
+  },
+  "gid://shopify/ProductVariant/50283143201065": {
+    "product_title": "Navya Mayur Long Necklace",
+    "variant_title": "Default Title",
+    "sku": "R4092",
+    "price": 105655.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/navya-mayur-long-necklace?variant=gid://shopify/ProductVariant/50283143201065",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/SSP02510copy.jpg?v=1746179058"
   },
   "gid://shopify/ProductVariant/50283175739689": {
     "product_title": "Bloom Tear Necklace",
