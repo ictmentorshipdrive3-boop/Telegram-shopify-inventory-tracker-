@@ -616,7 +616,7 @@
     "variant_title": "Default Title",
     "sku": "416",
     "price": 1099.0,
-    "stock": 50,
+    "stock": 49,
     "url": "https://www.daivik.in/products/rose-gold-star-necklace-with-earrings?variant=gid://shopify/ProductVariant/36865451950233",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_4880d1b6-082b-4d2d-9ab6-4d2a3dd94ece.jpg?v=1639998965"
   },
@@ -7411,7 +7411,7 @@
     "variant_title": "Default Title",
     "sku": "1113",
     "price": 1199.0,
-    "stock": 36,
+    "stock": 35,
     "url": "https://www.daivik.in/products/kids-adult-kemp-pearl-choker?variant=gid://shopify/ProductVariant/45885074571486",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3906CCD9-E87A-4AFC-B898-C5D7FA1F8414.jpg?v=1726241478"
   },
@@ -19444,7 +19444,7 @@
     "variant_title": "Default Title",
     "sku": "1150",
     "price": 799.0,
-    "stock": 21,
+    "stock": 20,
     "url": "https://www.daivik.in/products/simple-ad-green-pendant-necklace-with-earrings?variant=gid://shopify/ProductVariant/48550497583326",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/652C9996-8E2A-40F9-87B5-3C976003D04F.jpg?v=1785942584"
   },
@@ -20212,15 +20212,6 @@
     "stock": 20,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26007?variant=gid://shopify/ProductVariant/49149622845662",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5948.jpg?v=1791220903"
-  },
-  "gid://shopify/ProductVariant/49149622943966": {
-    "product_title": "Diwali Sale Necklace D26009",
-    "variant_title": "Default Title",
-    "sku": "D26009",
-    "price": 1399.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/diwali-sale-necklace-d26009?variant=gid://shopify/ProductVariant/49149622943966",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5954.jpg?v=1791220914"
   },
   "gid://shopify/ProductVariant/49149623271646": {
     "product_title": "Diwali Sale Necklace D26016",
@@ -23638,7 +23629,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 1499.0,
-    "stock": 50,
+    "stock": 49,
     "url": "https://www.daivik.in/products/daivik-free-gift-416?variant=gid://shopify/ProductVariant/49594176405726",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_f80102ed-0e01-4607-a8ee-f2379f38ce2b.jpg?v=1796290642"
   },
@@ -34135,6 +34126,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26008?variant=gid://shopify/ProductVariant/49149622878430",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5951.jpg?v=1791220907"
+  },
+  "gid://shopify/ProductVariant/49149622943966": {
+    "product_title": "Diwali Sale Necklace D26009",
+    "variant_title": "Default Title",
+    "sku": "D26009",
+    "price": 1399.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/diwali-sale-necklace-d26009?variant=gid://shopify/ProductVariant/49149622943966",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5954.jpg?v=1791220914"
   },
   "gid://shopify/ProductVariant/49152684097758": {
     "product_title": "Diwali Sale Necklace D26010",
