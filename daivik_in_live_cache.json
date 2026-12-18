@@ -1543,7 +1543,7 @@
     "variant_title": "2.4",
     "sku": "951",
     "price": 999.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.daivik.in/products/white-stone-bangles-4-bangles?variant=gid://shopify/ProductVariant/42060601163998",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_2a6687dc-c1be-4dfd-9d83-e59b62d8f05f.jpg?v=1636992035"
   },
@@ -6331,7 +6331,7 @@
     "variant_title": "Light green",
     "sku": "102",
     "price": 999.0,
-    "stock": 16,
+    "stock": 15,
     "url": "https://www.daivik.in/products/ad-doublet-stone-designer-earrings?variant=gid://shopify/ProductVariant/45291773788382",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/1C8B0B54-9702-4641-BDEB-DFBAD3E4A568.jpg?v=1714322429"
   },
@@ -8770,7 +8770,7 @@
     "variant_title": "Default Title",
     "sku": "1138",
     "price": 799.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/simple-ruby-green-necklace-with-earrings?variant=gid://shopify/ProductVariant/45993508208862",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/A4D5FEA3-75D3-463C-9DB6-A85502633544.jpg?v=1730214597"
   },
@@ -10957,7 +10957,7 @@
     "variant_title": "Default Title",
     "sku": "1258",
     "price": 799.0,
-    "stock": 27,
+    "stock": 26,
     "url": "https://www.daivik.in/products/half-moon-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/46675256312030",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/F4136161-FB12-4394-8EDD-72E3FE92901F.jpg?v=1746545689"
   },
@@ -17095,7 +17095,7 @@
     "variant_title": "Default Title",
     "sku": "1837",
     "price": 149.0,
-    "stock": 53,
+    "stock": 52,
     "url": "https://www.daivik.in/products/simple-ad-nose-pin-nath-screw-type?variant=gid://shopify/ProductVariant/48017606148318",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8635.jpg?v=1774274523"
   },
@@ -19600,15 +19600,6 @@
     "stock": 56,
     "url": "https://www.daivik.in/products/peacock-real-look-alike-foam-hair-accessory-hair-clip?variant=gid://shopify/ProductVariant/48604346908894",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/DE390A53-E1DB-4A00-B072-7637E0279F93.jpg?v=1786811357"
-  },
-  "gid://shopify/ProductVariant/48607713263838": {
-    "product_title": "Designer Flower Ruby Green Necklace with Earrings",
-    "variant_title": "Default Title",
-    "sku": "403",
-    "price": 3799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/designer-flower-ruby-green-necklace-with-earrings?variant=gid://shopify/ProductVariant/48607713263838",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1280.jpg?v=1786966734"
   },
   "gid://shopify/ProductVariant/48623898886366": {
     "product_title": "Pearl Kemp Floral Droplet Balis",
@@ -23674,7 +23665,7 @@
     "variant_title": "Default Title",
     "sku": "267",
     "price": 599.0,
-    "stock": 14,
+    "stock": 13,
     "url": "https://www.daivik.in/products/simple-gold-finish-hasli-necklace-with-studds?variant=gid://shopify/ProductVariant/49631312806110",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3010.jpg?v=1796661979"
   },
@@ -33856,6 +33847,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/antique-lakshmi-kada?variant=gid://shopify/ProductVariant/48606013161694",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/C212A11D-8F23-46DE-8894-E34661B11E0C.jpg?v=1786900231"
+  },
+  "gid://shopify/ProductVariant/48607713263838": {
+    "product_title": "Designer Flower Ruby Green Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "403",
+    "price": 3799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/designer-flower-ruby-green-necklace-with-earrings?variant=gid://shopify/ProductVariant/48607713263838",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1280.jpg?v=1786966734"
   },
   "gid://shopify/ProductVariant/48618244210910": {
     "product_title": "Kolam Pendant with Diamond look alike Hasli set",
