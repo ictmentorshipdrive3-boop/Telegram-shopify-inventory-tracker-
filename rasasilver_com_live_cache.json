@@ -8752,7 +8752,7 @@
     "variant_title": "Default Title",
     "sku": "R16872",
     "price": 11560.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.rasasilver.com/products/retro-regal-antique-danglers?variant=gid://shopify/ProductVariant/52527491055913",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0232copy_1.jpg?v=1770100489"
   },
@@ -10762,15 +10762,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/pushpra-kundan-necklace?variant=gid://shopify/ProductVariant/52753164534057",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_21Feb5315_resized.jpg?v=1772545581"
-  },
-  "gid://shopify/ProductVariant/52753303241001": {
-    "product_title": "Chandini Kundan Necklace",
-    "variant_title": "Default Title",
-    "sku": "R25080",
-    "price": 58650.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/chandini-kundan-necklace?variant=gid://shopify/ProductVariant/52753303241001",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_21Feb5501_resized.jpg?v=1772545710"
   },
   "gid://shopify/ProductVariant/52753535861033": {
     "product_title": "Pearviya Kundan Necklace",
@@ -14719,7 +14710,7 @@
     "variant_title": "Default Title",
     "sku": "R31428",
     "price": 8420.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.rasasilver.com/products/pear-of-green-stone-necklace?variant=gid://shopify/ProductVariant/53290771415337",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_25Jun0652_resized.jpg?v=1783596759"
   },
@@ -17626,7 +17617,7 @@
     "variant_title": "Default Title",
     "sku": "R30484",
     "price": 4300.0,
-    "stock": 32,
+    "stock": 31,
     "url": "https://www.rasasilver.com/products/back-chain?variant=gid://shopify/ProductVariant/53426656870697",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/ChatGPTImageAug24_2026_12_36_13PM.png?v=1787555201"
   },
@@ -38482,6 +38473,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/pearika-kundan-necklace?variant=gid://shopify/ProductVariant/52752695197993",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_21Feb5325_resized.jpg?v=1772543565"
+  },
+  "gid://shopify/ProductVariant/52753303241001": {
+    "product_title": "Chandini Kundan Necklace",
+    "variant_title": "Default Title",
+    "sku": "R25080",
+    "price": 58650.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/chandini-kundan-necklace?variant=gid://shopify/ProductVariant/52753303241001",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Mood_21Feb5501_resized.jpg?v=1772545710"
   },
   "gid://shopify/ProductVariant/52759227269417": {
     "product_title": "Twin Spark Kada",
