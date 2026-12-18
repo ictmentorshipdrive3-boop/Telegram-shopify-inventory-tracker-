@@ -4396,7 +4396,7 @@
     "variant_title": "2.6",
     "sku": "73",
     "price": 699.0,
-    "stock": 20,
+    "stock": 19,
     "url": "https://www.daivik.in/products/antique-lakshmi-white-stone-bangles?variant=gid://shopify/ProductVariant/44369095000286",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/77947BBF-DB6F-4632-B632-B2DBC4C85B6D.jpg?v=1696002712"
   },
@@ -12703,7 +12703,7 @@
     "variant_title": "Default Title",
     "sku": "1683",
     "price": 799.0,
-    "stock": 27,
+    "stock": 26,
     "url": "https://www.daivik.in/products/antique-kids-jhumkas-1?variant=gid://shopify/ProductVariant/47521442529502",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/326F4D0F-A649-4EF1-B6A8-CD06CB53B495.jpg?v=1757483142"
   },
@@ -19399,7 +19399,7 @@
     "variant_title": "Default Title",
     "sku": "1150",
     "price": 799.0,
-    "stock": 16,
+    "stock": 15,
     "url": "https://www.daivik.in/products/simple-ad-green-pendant-necklace-with-earrings?variant=gid://shopify/ProductVariant/48550497583326",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/652C9996-8E2A-40F9-87B5-3C976003D04F.jpg?v=1785942584"
   },
@@ -23755,9 +23755,18 @@
     "variant_title": "Default Title",
     "sku": "2032",
     "price": 1199.0,
-    "stock": 1,
+    "stock": 25,
     "url": "https://www.daivik.in/products/antique-lakshmi-openable-kada?variant=gid://shopify/ProductVariant/49710044283102",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9294.jpg?v=1797264907"
+  },
+  "gid://shopify/ProductVariant/49784112349406": {
+    "product_title": "Premium AD Green Stone Earcuff",
+    "variant_title": "Default Title",
+    "sku": "2033",
+    "price": 1699.0,
+    "stock": 1,
+    "url": "https://www.daivik.in/products/premium-ad-green-stone-earcuff?variant=gid://shopify/ProductVariant/49784112349406",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-30E14E92-F87F-447F-B6F6-A40D0606E43D-L0-001.jpg?v=1797611648"
   },
   "gid://shopify/ProductVariant/44177048076510": {
     "product_title": "Tribal Kemp Dangles",
@@ -36826,14 +36835,5 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/simple-pearl-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/49508955554014",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-5DD03094-E8B4-429B-9449-F750771B2A77-L0-001.jpg?v=1795780230"
-  },
-  "gid://shopify/ProductVariant/49784112349406": {
-    "product_title": "Premium AD Green Stone Earcuff",
-    "variant_title": "Default Title",
-    "sku": "2033",
-    "price": 1699.0,
-    "stock": 0,
-    "url": "https://www.daivik.in/products/premium-ad-green-stone-earcuff?variant=gid://shopify/ProductVariant/49784112349406",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-30E14E92-F87F-447F-B6F6-A40D0606E43D-L0-001.jpg?v=1797611648"
   }
 }
