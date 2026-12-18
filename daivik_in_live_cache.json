@@ -1111,7 +1111,7 @@
     "variant_title": "2",
     "sku": "756",
     "price": 699.0,
-    "stock": 15,
+    "stock": 14,
     "url": "https://www.daivik.in/products/traditional-teeka-in-2-variants-1?variant=gid://shopify/ProductVariant/40399475310745",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_0066045a-8bf2-4b6c-b69e-6d4d3128735b.jpg?v=1624462201"
   },
@@ -19399,7 +19399,7 @@
     "variant_title": "Default Title",
     "sku": "1150",
     "price": 799.0,
-    "stock": 15,
+    "stock": 14,
     "url": "https://www.daivik.in/products/simple-ad-green-pendant-necklace-with-earrings?variant=gid://shopify/ProductVariant/48550497583326",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/652C9996-8E2A-40F9-87B5-3C976003D04F.jpg?v=1785942584"
   },
@@ -22666,7 +22666,7 @@
     "variant_title": "Default Title",
     "sku": "1015",
     "price": 999.0,
-    "stock": 26,
+    "stock": 25,
     "url": "https://www.daivik.in/products/simple-1?variant=gid://shopify/ProductVariant/49266995691742",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/5ACF96DD-19DA-4B0C-8338-5FA40DFBA975.jpg?v=1792686965"
   },
@@ -22678,15 +22678,6 @@
     "stock": 5,
     "url": "https://www.daivik.in/products/simple-green-stone-peacock-necklace-with-earrings?variant=gid://shopify/ProductVariant/49267016630494",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3928.heic?v=1792687405"
-  },
-  "gid://shopify/ProductVariant/49267023347934": {
-    "product_title": "Simple Ruby Green Necklace with Earrings",
-    "variant_title": "Default Title",
-    "sku": "1027",
-    "price": 699.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/simple-ruby-green-necklace-with-earrings-1?variant=gid://shopify/ProductVariant/49267023347934",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3931.heic?v=1792687405"
   },
   "gid://shopify/ProductVariant/49270569599198": {
     "product_title": "Reversible Pure Kemp Brass Short and Long Necklace with Earrings",
@@ -23737,7 +23728,7 @@
     "variant_title": "Default Title",
     "sku": "303",
     "price": 499.0,
-    "stock": 22,
+    "stock": 21,
     "url": "https://www.daivik.in/products/ad-pendant-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690774765790",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9284.jpg?v=1797094779"
   },
@@ -36781,6 +36772,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/necklace?variant=gid://shopify/ProductVariant/49242253721822",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/7E33E2A9-0EA4-4A83-9C7E-5A81478B59E0.jpg?v=1792428269"
+  },
+  "gid://shopify/ProductVariant/49267023347934": {
+    "product_title": "Simple Ruby Green Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "1027",
+    "price": 699.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/simple-ruby-green-necklace-with-earrings-1?variant=gid://shopify/ProductVariant/49267023347934",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3931.heic?v=1792687405"
   },
   "gid://shopify/ProductVariant/49275793965278": {
     "product_title": "AD Droplet Earrings in 4 Colours",
