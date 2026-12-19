@@ -7177,7 +7177,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-6017",
     "price": 4051.0,
-    "stock": 9,
+    "stock": 8,
     "url": "https://www.theamethyststore.com/products/navila-stone-studs-1?variant=gid://shopify/ProductVariant/45197742473443",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-6017.jpg?v=1719493186"
   },
@@ -14871,7 +14871,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -37376,15 +37376,6 @@
     "url": "https://www.theamethyststore.com/products/heart-shape-studs?variant=gid://shopify/ProductVariant/47691856969955",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-11361.jpg?v=1764673157"
   },
-  "gid://shopify/ProductVariant/47691857035491": {
-    "product_title": "Akalya Nagas Short Necklace Set",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-13123",
-    "price": 74500.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/akalya-nagas-short-necklace-set?variant=gid://shopify/ProductVariant/47691857035491",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13123.jpg?v=1764673181"
-  },
   "gid://shopify/ProductVariant/47691874173155": {
     "product_title": "Iyalinka  Diamond Design Pair Bangle",
     "variant_title": "2.6\"",
@@ -41962,7 +41953,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-11940",
     "price": 4148.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/vinithsri-stone-studs?variant=gid://shopify/ProductVariant/47852009095395",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-11940..jpg?v=1768799363"
   },
@@ -115298,6 +115289,60 @@
     "url": "https://www.theamethyststore.com/products/angelic-short-necklace?variant=gid://shopify/ProductVariant/69451325014243",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19620.jpg?v=1797677951"
   },
+  "gid://shopify/ProductVariant/69451378655459": {
+    "product_title": "Endearing Charm Pendant Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6220",
+    "price": 14800.0,
+    "stock": 2,
+    "url": "https://www.theamethyststore.com/products/endearing-charm-pendant-set?variant=gid://shopify/ProductVariant/69451378655459",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6220.jpg?v=1797678156"
+  },
+  "gid://shopify/ProductVariant/69451380424931": {
+    "product_title": "Serene Short  Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-19621",
+    "price": 11506.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/serene-short-necklace-1?variant=gid://shopify/ProductVariant/69451380424931",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19621.jpg?v=1797678183"
+  },
+  "gid://shopify/ProductVariant/69451435344099": {
+    "product_title": "Alluring Beauty Pendant Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6216",
+    "price": 12100.0,
+    "stock": 2,
+    "url": "https://www.theamethyststore.com/products/alluring-beauty-pendant-set?variant=gid://shopify/ProductVariant/69451435344099",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6216.jpg?v=1797678367"
+  },
+  "gid://shopify/ProductVariant/69451447304419": {
+    "product_title": "Dreamy Short  Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-19623",
+    "price": 11732.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/dreamy-short-necklace?variant=gid://shopify/ProductVariant/69451447304419",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19623.jpg?v=1797678374"
+  },
+  "gid://shopify/ProductVariant/69451491279075": {
+    "product_title": "Graceful Glamour Pendant Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6214",
+    "price": 12500.0,
+    "stock": 2,
+    "url": "https://www.theamethyststore.com/products/graceful-glamour-pendant-set?variant=gid://shopify/ProductVariant/69451491279075",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6214.jpg?v=1797678652"
+  },
+  "gid://shopify/ProductVariant/69451492557027": {
+    "product_title": "Luminous Short  Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-19624",
+    "price": 11619.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/luminous-short-necklace-1?variant=gid://shopify/ProductVariant/69451492557027",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19624.jpg?v=1797678566"
+  },
   "gid://shopify/ProductVariant/45281358971107": {
     "product_title": "Olivia Diamond Design Tikka",
     "variant_title": "Default Title",
@@ -115351,6 +115396,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/ring-48?variant=gid://shopify/ProductVariant/47487889604835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-1757.jpg?v=1762607115"
+  },
+  "gid://shopify/ProductVariant/47691857035491": {
+    "product_title": "Akalya Nagas Short Necklace Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-13123",
+    "price": 74500.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/akalya-nagas-short-necklace-set?variant=gid://shopify/ProductVariant/47691857035491",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13123.jpg?v=1764673181"
   },
   "gid://shopify/ProductVariant/47850871488739": {
     "product_title": "Virinka Studs",
