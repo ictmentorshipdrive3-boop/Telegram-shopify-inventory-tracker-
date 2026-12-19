@@ -229,7 +229,7 @@
     "variant_title": "Default Title",
     "sku": "241",
     "price": 849.0,
-    "stock": 48,
+    "stock": 47,
     "url": "https://www.daivik.in/products/super-lightweight-peacock-kemp-balis?variant=gid://shopify/ProductVariant/34474268721305",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/IMG_2207.jpg?v=1590503121"
   },
@@ -319,7 +319,7 @@
     "variant_title": "Default Title",
     "sku": "280",
     "price": 1999.0,
-    "stock": 16,
+    "stock": 15,
     "url": "https://www.daivik.in/products/two-layered-coin-lakshmi-short-haram?variant=gid://shopify/ProductVariant/34623538888857",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/two-layered-coin-lakshmi-short-haram-neckwearnecklace-491.jpg?v=1594481501"
   },
@@ -19403,15 +19403,6 @@
     "url": "https://www.daivik.in/products/manga-pure-kemp-brass-earrings?variant=gid://shopify/ProductVariant/48550210273502",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4891DBA9-A6F9-450D-BAB6-A69C94E80743.jpg?v=1785928507"
   },
-  "gid://shopify/ProductVariant/48550497583326": {
-    "product_title": "Simple AD Green Pendant Necklace with Earrings",
-    "variant_title": "Default Title",
-    "sku": "1150",
-    "price": 799.0,
-    "stock": 13,
-    "url": "https://www.daivik.in/products/simple-ad-green-pendant-necklace-with-earrings?variant=gid://shopify/ProductVariant/48550497583326",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/652C9996-8E2A-40F9-87B5-3C976003D04F.jpg?v=1785942584"
-  },
   "gid://shopify/ProductVariant/48555218370782": {
     "product_title": "Moissanite Simple Droplet Necklace with Studs in 3 colours",
     "variant_title": "White",
@@ -23620,7 +23611,7 @@
     "variant_title": "Default Title",
     "sku": "267",
     "price": 599.0,
-    "stock": 10,
+    "stock": 4,
     "url": "https://www.daivik.in/products/simple-gold-finish-hasli-necklace-with-studds?variant=gid://shopify/ProductVariant/49631312806110",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3010.jpg?v=1796661979"
   },
@@ -33757,6 +33748,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/heritage-watch-bracelet-14?variant=gid://shopify/ProductVariant/48547820536030",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5652.jpg?v=1785854130"
+  },
+  "gid://shopify/ProductVariant/48550497583326": {
+    "product_title": "Simple AD Green Pendant Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "1150",
+    "price": 799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/simple-ad-green-pendant-necklace-with-earrings?variant=gid://shopify/ProductVariant/48550497583326",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/652C9996-8E2A-40F9-87B5-3C976003D04F.jpg?v=1785942584"
   },
   "gid://shopify/ProductVariant/48566325051614": {
     "product_title": "Ruby Green Golden Beads Mattals",
