@@ -14871,7 +14871,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -38329,15 +38329,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/liyana-stone-maangtikka?variant=gid://shopify/ProductVariant/47734719807715",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1678.jpg?v=1765715559"
-  },
-  "gid://shopify/ProductVariant/47734735864035": {
-    "product_title": "Little Charm Stone Maangtikka",
-    "variant_title": "Default Title",
-    "sku": "AMS-109-1684",
-    "price": 4431.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/little-charm-stone-maangtikka?variant=gid://shopify/ProductVariant/47734735864035",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1684.jpg?v=1765716900"
   },
   "gid://shopify/ProductVariant/47734760079587": {
     "product_title": "Hamsini Stone Maangtikka",
@@ -93662,15 +93653,6 @@
     "url": "https://www.theamethyststore.com/products/grand-allure-nagas-short-necklace-2?variant=gid://shopify/ProductVariant/67818753884387",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19150.jpg?v=1793087423"
   },
-  "gid://shopify/ProductVariant/67818780131555": {
-    "product_title": "Classic Art Stone Short Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-19028",
-    "price": 40630.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/classic-allure-stone-short-necklace?variant=gid://shopify/ProductVariant/67818780131555",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19028.jpg?v=1793077295"
-  },
   "gid://shopify/ProductVariant/67818796548323": {
     "product_title": "Shining Bloom Stone Attigai Necklace",
     "variant_title": "Default Title",
@@ -104407,15 +104389,6 @@
     "stock": 3,
     "url": "https://www.theamethyststore.com/products/trivya-elegant-stone-short-necklace?variant=gid://shopify/ProductVariant/68918088138979",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19666.jpg?v=1795587384"
-  },
-  "gid://shopify/ProductVariant/68918169272547": {
-    "product_title": "Celadon Charm Stone Short Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-19803",
-    "price": 21184.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/celadon-charm-stone-short-necklace?variant=gid://shopify/ProductVariant/68918169272547",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19803.jpg?v=1795587933"
   },
   "gid://shopify/ProductVariant/68918395076835": {
     "product_title": "Ornate Creations Stone Short Necklace Set",
@@ -115721,6 +115694,15 @@
     "url": "https://www.theamethyststore.com/products/akalya-nagas-short-necklace-set?variant=gid://shopify/ProductVariant/47691857035491",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13123.jpg?v=1764673181"
   },
+  "gid://shopify/ProductVariant/47734735864035": {
+    "product_title": "Little Charm Stone Maangtikka",
+    "variant_title": "Default Title",
+    "sku": "AMS-109-1684",
+    "price": 4431.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/little-charm-stone-maangtikka?variant=gid://shopify/ProductVariant/47734735864035",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1684.jpg?v=1765716900"
+  },
   "gid://shopify/ProductVariant/47850871488739": {
     "product_title": "Virinka Studs",
     "variant_title": "Default Title",
@@ -115873,6 +115855,24 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/fanisha-diamond-design-necklace-set?variant=gid://shopify/ProductVariant/50283487527139",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18219.jpg?v=1790245886"
+  },
+  "gid://shopify/ProductVariant/67818780131555": {
+    "product_title": "Classic Art Stone Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-19028",
+    "price": 40630.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/classic-allure-stone-short-necklace?variant=gid://shopify/ProductVariant/67818780131555",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19028.jpg?v=1793077295"
+  },
+  "gid://shopify/ProductVariant/68918169272547": {
+    "product_title": "Celadon Charm Stone Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-19803",
+    "price": 21184.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/celadon-charm-stone-short-necklace?variant=gid://shopify/ProductVariant/68918169272547",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19803.jpg?v=1795587933"
   },
   "gid://shopify/ProductVariant/69120427491555": {
     "product_title": "Divine Short Necklace",
