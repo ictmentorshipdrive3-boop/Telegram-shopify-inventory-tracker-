@@ -5449,7 +5449,7 @@
     "variant_title": "Default Title",
     "sku": "367",
     "price": 999.0,
-    "stock": 38,
+    "stock": 37,
     "url": "https://www.daivik.in/products/antique-matte-finish-lakshmi-peacock-jhumkas?variant=gid://shopify/ProductVariant/44665226035422",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/0140D6CA-AE5E-456B-9707-71FA3598F63A.jpg?v=1705071171"
   },
@@ -7901,15 +7901,6 @@
     "url": "https://www.daivik.in/products/heavy-bridal-ad-stone-necklace-with-earrings-and-teeka?variant=gid://shopify/ProductVariant/45937488429278",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9571.heic?v=1728143729"
   },
-  "gid://shopify/ProductVariant/45939774456030": {
-    "product_title": "AD Ruby Green Lakshmi Necklace with Earrings",
-    "variant_title": "Default Title",
-    "sku": "723",
-    "price": 1599.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/ad-ruby-green-lakshmi-necklace-with-earrings?variant=gid://shopify/ProductVariant/45939774456030",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/67556D0D-3FB7-4B15-B3F2-F6C4C370B9BE.jpg?v=1728246059"
-  },
   "gid://shopify/ProductVariant/45941953593566": {
     "product_title": "AD Ruby Green Long Haram with Jhumkas",
     "variant_title": "Default Title",
@@ -9598,7 +9589,7 @@
     "variant_title": "Default Title",
     "sku": "812",
     "price": 1899.0,
-    "stock": 21,
+    "stock": 20,
     "url": "https://www.daivik.in/products/multi-color-ad-pattern-necklace-with-earrings?variant=gid://shopify/ProductVariant/46211734667486",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/54D5EEC3-F4EE-4ED4-9208-69B25E51DBDC.jpg?v=1736713873"
   },
@@ -15727,7 +15718,7 @@
     "variant_title": "Default Title",
     "sku": "282",
     "price": 1199.0,
-    "stock": 10,
+    "stock": 9,
     "url": "https://www.daivik.in/products/carved-moissanite-necklace-with-earrings?variant=gid://shopify/ProductVariant/47758182514910",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8481.heic?v=1765891457"
   },
@@ -23134,7 +23125,7 @@
     "variant_title": "Default Title",
     "sku": "703",
     "price": 599.0,
-    "stock": 49,
+    "stock": 48,
     "url": "https://www.daivik.in/products/ad-floral-necklace-with-earrings?variant=gid://shopify/ProductVariant/49518887633118",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8978.jpg?v=1795888252"
   },
@@ -28438,6 +28429,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/heavy-bridal-ad-stone-necklace-with-earrings-and-teeka?variant=gid://shopify/ProductVariant/45937488396510",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9571.heic?v=1728143729"
+  },
+  "gid://shopify/ProductVariant/45939774456030": {
+    "product_title": "AD Ruby Green Lakshmi Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "723",
+    "price": 1599.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/ad-ruby-green-lakshmi-necklace-with-earrings?variant=gid://shopify/ProductVariant/45939774456030",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/67556D0D-3FB7-4B15-B3F2-F6C4C370B9BE.jpg?v=1728246059"
   },
   "gid://shopify/ProductVariant/45953797980382": {
     "product_title": "Diwali Sale Necklace D24177",
