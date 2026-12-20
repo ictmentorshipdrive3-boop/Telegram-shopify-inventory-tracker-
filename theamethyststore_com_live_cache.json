@@ -2699,15 +2699,6 @@
     "url": "https://www.theamethyststore.com/products/heera-nagas-long-necklace?variant=gid://shopify/ProductVariant/43611231060195",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-102-3704-_2.jpg?v=1671533840"
   },
-  "gid://shopify/ProductVariant/43616595280099": {
-    "product_title": "Aarina Stone Earrings",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-3798",
-    "price": 19478.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/aarina-stone-earrings?variant=gid://shopify/ProductVariant/43616595280099",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-106-3798.jpg?v=1671780348"
-  },
   "gid://shopify/ProductVariant/49695939264739": {
     "product_title": "Laddu Krishna 3D Solid Idol",
     "variant_title": "1.75\"",
@@ -14871,7 +14862,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 27400.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -33685,15 +33676,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/yariga-stone-maangtikka?variant=gid://shopify/ProductVariant/47372533563619",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1906.jpg?v=1761118365"
-  },
-  "gid://shopify/ProductVariant/47372804063459": {
-    "product_title": "Zarikha Chandubaali Earrings",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-10733",
-    "price": 14893.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/zarikha-chandubaali-earrings?variant=gid://shopify/ProductVariant/47372804063459",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-10733.jpg?v=1761124661"
   },
   "gid://shopify/ProductVariant/47373203996899": {
     "product_title": "Green Classic Kundan Studs",
@@ -97775,15 +97757,6 @@
     "url": "https://www.theamethyststore.com/products/glistening-bloom-avikam-pendant?variant=gid://shopify/ProductVariant/68518610895075",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5759.jpg?v=1794397240"
   },
-  "gid://shopify/ProductVariant/68518636716259": {
-    "product_title": "Beautifully Shines Avikam Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-5760",
-    "price": 12700.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/beautifully-shines-avikam-pendant?variant=gid://shopify/ProductVariant/68518636716259",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5760.jpg?v=1794398980"
-  },
   "gid://shopify/ProductVariant/68518644285667": {
     "product_title": "Ayanthikha Avikam Studs",
     "variant_title": "Default Title",
@@ -103720,7 +103693,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-105-2492",
     "price": 26432.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/honourable-plain-chain?variant=gid://shopify/ProductVariant/68899768664291",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2492.jpg?v=1795431375"
   },
@@ -115946,6 +115919,24 @@
     "url": "https://www.theamethyststore.com/products/treasured-avikam-oddiyanam?variant=gid://shopify/ProductVariant/69464208605411",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-2030.jpg?v=1797764715"
   },
+  "gid://shopify/ProductVariant/69464238325987": {
+    "product_title": "Stylish Diamond Design Pendant Set",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6106",
+    "price": 9900.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/stylish-diamond-design-pendant-set?variant=gid://shopify/ProductVariant/69464238325987",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6106.jpg?v=1797765293"
+  },
+  "gid://shopify/ProductVariant/43616595280099": {
+    "product_title": "Aarina Stone Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-3798",
+    "price": 19478.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/aarina-stone-earrings?variant=gid://shopify/ProductVariant/43616595280099",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-106-3798.jpg?v=1671780348"
+  },
   "gid://shopify/ProductVariant/45281358971107": {
     "product_title": "Olivia Diamond Design Tikka",
     "variant_title": "Default Title",
@@ -115990,6 +115981,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/dazzling-stone-pendant?variant=gid://shopify/ProductVariant/47328449757411",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-3439.jpg?v=1760526394"
+  },
+  "gid://shopify/ProductVariant/47372804063459": {
+    "product_title": "Zarikha Chandubaali Earrings",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-10733",
+    "price": 14893.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/zarikha-chandubaali-earrings?variant=gid://shopify/ProductVariant/47372804063459",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-10733.jpg?v=1761124661"
   },
   "gid://shopify/ProductVariant/47487889604835": {
     "product_title": "Elite Ring",
@@ -116242,6 +116242,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/trending-kundan-koppu?variant=gid://shopify/ProductVariant/67893390409955",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16935.jpg?v=1793615372"
+  },
+  "gid://shopify/ProductVariant/68518636716259": {
+    "product_title": "Beautifully Shines Avikam Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-5760",
+    "price": 12700.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/beautifully-shines-avikam-pendant?variant=gid://shopify/ProductVariant/68518636716259",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5760.jpg?v=1794398980"
   },
   "gid://shopify/ProductVariant/68918169272547": {
     "product_title": "Celadon Charm Stone Short Necklace",
