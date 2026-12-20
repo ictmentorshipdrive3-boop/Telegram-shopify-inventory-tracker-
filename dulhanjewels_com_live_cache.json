@@ -2164,7 +2164,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 1450.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.dulhanjewels.com/products/designer-gold-finish-jadau-jhumki-with-emerald-beads?variant=gid://shopify/ProductVariant/51045081350450",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/6120625123665580081.jpg?v=1780393058"
   },
@@ -4175,15 +4175,6 @@
     "url": "https://www.dulhanjewels.com/products/radiant-jadau-kundan-locket-with-strawberry-beads?variant=gid://shopify/ProductVariant/67973826314546",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/FullSizeRender_3aeda4fe-6545-41d4-b368-da3b6fa4237c.jpg?v=1792062847"
   },
-  "gid://shopify/ProductVariant/67984647618866": {
-    "product_title": "Designer 2-in-1 Jadau Kundan Necklace With Emerald Drops",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 5000.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/designer-2-in-1-jadau-kundan-necklace-with-emerald-drops?variant=gid://shopify/ProductVariant/67984647618866",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/859C9C0B-DEAE-4C9E-94BD-D56B9C713305.jpg?v=1792227343"
-  },
   "gid://shopify/ProductVariant/67984651419954": {
     "product_title": "Mango Design Jadau Kundan Multicolour Necklace",
     "variant_title": "Default Title",
@@ -4777,15 +4768,6 @@
     "stock": 1,
     "url": "https://www.dulhanjewels.com/products/designer-polki-jhumki-earrings?variant=gid://shopify/ProductVariant/68909378634034",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5705.jpg?v=1796900022"
-  },
-  "gid://shopify/ProductVariant/68909391479090": {
-    "product_title": "Floral Design Jadau Kundan Chandbali Earrings With Emerald Drops",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1600.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/floral-design-jadau-kundan-chandbali-earrings-with-emerald-drops?variant=gid://shopify/ProductVariant/68909391479090",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5548.jpg?v=1796816546"
   },
   "gid://shopify/ProductVariant/68909403046194": {
     "product_title": "Jadau Kundan Earrings With Green Drops",
@@ -5390,15 +5372,6 @@
     "url": "https://www.dulhanjewels.com/products/elegant-jadau-kundan-kasulu-haram-with-peacock-locket?variant=gid://shopify/ProductVariant/68943013052722",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5870.jpg?v=1797077913"
   },
-  "gid://shopify/ProductVariant/68943013380402": {
-    "product_title": "Classy Jadau Kundan Kasulu Haram With Unique Pendant",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 3850.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/classy-jadau-kundan-kasulu-haram-with-unique-pendant?variant=gid://shopify/ProductVariant/68943013380402",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5882.jpg?v=1797078023"
-  },
   "gid://shopify/ProductVariant/68943015379250": {
     "product_title": "Dazzling Jadau Kundan Kasulu Haram",
     "variant_title": "Default Title",
@@ -5588,15 +5561,6 @@
     "url": "https://www.dulhanjewels.com/products/resplendent-jadau-kundan-necklace-with-green-drops?variant=gid://shopify/ProductVariant/69018366771506",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6076.jpg?v=1797416309"
   },
-  "gid://shopify/ProductVariant/69018374373682": {
-    "product_title": "Green Beads Kundan Necklace With Pink Floral Pendant",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1000.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/green-beads-kundan-necklace-with-pink-floral-pendant?variant=gid://shopify/ProductVariant/69018374373682",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6078.jpg?v=1797416541"
-  },
   "gid://shopify/ProductVariant/69018394951986": {
     "product_title": "Reversible 2-in-1 Jadau Kundan Leaf Drop Necklace",
     "variant_title": "Default Title",
@@ -5759,6 +5723,15 @@
     "url": "https://www.dulhanjewels.com/products/elegant-moissanite-polki-bangles?variant=gid://shopify/ProductVariant/67903002280242",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/BCF26D40-D8EA-4D16-8C16-A841043738E5.jpg?v=1791035570"
   },
+  "gid://shopify/ProductVariant/67984647618866": {
+    "product_title": "Designer 2-in-1 Jadau Kundan Necklace With Emerald Drops",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 5000.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/designer-2-in-1-jadau-kundan-necklace-with-emerald-drops?variant=gid://shopify/ProductVariant/67984647618866",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/859C9C0B-DEAE-4C9E-94BD-D56B9C713305.jpg?v=1792227343"
+  },
   "gid://shopify/ProductVariant/68673975288114": {
     "product_title": "Minimal Jadau Kundan Stud Earrings With Pearl Bordering",
     "variant_title": "Default Title",
@@ -5794,6 +5767,15 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/mango-design-jadau-kundan-kundan-thread-necklace?variant=gid://shopify/ProductVariant/68909227442482",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5521.jpg?v=1796812788"
+  },
+  "gid://shopify/ProductVariant/68909391479090": {
+    "product_title": "Floral Design Jadau Kundan Chandbali Earrings With Emerald Drops",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1600.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/floral-design-jadau-kundan-chandbali-earrings-with-emerald-drops?variant=gid://shopify/ProductVariant/68909391479090",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5548.jpg?v=1796816546"
   },
   "gid://shopify/ProductVariant/68909551616306": {
     "product_title": "Floral Studded Jadau Kundan With Strawberry Beads",
@@ -5885,6 +5867,15 @@
     "url": "https://www.dulhanjewels.com/products/floral-studded-jadau-kundan-chandbali-earrings-5?variant=gid://shopify/ProductVariant/68942858551602",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5826.jpg?v=1797075425"
   },
+  "gid://shopify/ProductVariant/68943013380402": {
+    "product_title": "Classy Jadau Kundan Kasulu Haram With Unique Pendant",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 3850.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/classy-jadau-kundan-kasulu-haram-with-unique-pendant?variant=gid://shopify/ProductVariant/68943013380402",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5882.jpg?v=1797078023"
+  },
   "gid://shopify/ProductVariant/68976743809330": {
     "product_title": "Traditional Jadau Kundan Choker With Pearl Drops",
     "variant_title": "Default Title",
@@ -5902,5 +5893,14 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/ruby-jadau-kundan-champasaralu-with-pearl-hangings?variant=gid://shopify/ProductVariant/69018229440818",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6096.jpg?v=1797415025"
+  },
+  "gid://shopify/ProductVariant/69018374373682": {
+    "product_title": "Green Beads Kundan Necklace With Pink Floral Pendant",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1000.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/green-beads-kundan-necklace-with-pink-floral-pendant?variant=gid://shopify/ProductVariant/69018374373682",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6078.jpg?v=1797416541"
   }
 }
