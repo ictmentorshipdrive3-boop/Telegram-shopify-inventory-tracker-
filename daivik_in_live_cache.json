@@ -17081,15 +17081,6 @@
     "url": "https://www.daivik.in/products/ad-hanging-beads-jhumkas?variant=gid://shopify/ProductVariant/48019394625758",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG-5904.jpg?v=1774369067"
   },
-  "gid://shopify/ProductVariant/48022270148830": {
-    "product_title": "Rashmika Mandanna Inspired Antique Bridal Short and Long layered Necklace with Jhumkas",
-    "variant_title": "Default Title",
-    "sku": "550",
-    "price": 3999.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/rashmika-mandanna-inspired-antique-bridal-jewellery?variant=gid://shopify/ProductVariant/48022270148830",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3E051AAE-E0C6-42D0-981A-FF39F43F99FA.jpg?v=1774428452"
-  },
   "gid://shopify/ProductVariant/48036280369374": {
     "product_title": "Antique Bridal Temple Handcrafted Necklace with Jhumkas",
     "variant_title": "Default Title",
@@ -33047,6 +33038,15 @@
     "url": "https://www.daivik.in/products/simple-ad-ruby-green-nose-pin-nath-screw-type?variant=gid://shopify/ProductVariant/48017605394654",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8636.jpg?v=1774274426"
   },
+  "gid://shopify/ProductVariant/48022270148830": {
+    "product_title": "Rashmika Mandanna Inspired Antique Bridal Short and Long layered Necklace with Jhumkas",
+    "variant_title": "Default Title",
+    "sku": "550",
+    "price": 3999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/rashmika-mandanna-inspired-antique-bridal-jewellery?variant=gid://shopify/ProductVariant/48022270148830",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3E051AAE-E0C6-42D0-981A-FF39F43F99FA.jpg?v=1774428452"
+  },
   "gid://shopify/ProductVariant/48029690036446": {
     "product_title": "Premium Pearl AD Flower Kada",
     "variant_title": "Default Title",
@@ -36835,5 +36835,23 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/simple-pearl-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/49508955554014",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-5DD03094-E8B4-429B-9449-F750771B2A77-L0-001.jpg?v=1795780230"
+  },
+  "gid://shopify/ProductVariant/49807741419742": {
+    "product_title": "Lakshmi AD Ring",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 0.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/lakshmi-ad-ring?variant=gid://shopify/ProductVariant/49807741419742",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-EF462347-0757-4A03-BD30-7B5A104CEAE7-L0-001.jpg?v=1797783133"
+  },
+  "gid://shopify/ProductVariant/49807745876190": {
+    "product_title": "Triple Finger Ring in Two Colors",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 0.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/triple-finger-ring-in-two-colors?variant=gid://shopify/ProductVariant/49807745876190",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-4A152F02-2A9D-4A14-A984-DE7634D0457E-L0-001.jpg?v=1797783248"
   }
 }
