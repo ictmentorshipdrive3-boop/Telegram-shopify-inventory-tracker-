@@ -166,7 +166,7 @@
     "variant_title": "Default Title",
     "sku": "ER498",
     "price": 451.5,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.kanshijewels.com/products/jadau-kundan-stud-earrings-2?variant=gid://shopify/ProductVariant/45425832624428",
     "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/IMG_0100.jpg?v=1686913361"
   },
@@ -4786,15 +4786,6 @@
     "stock": 5,
     "url": "https://www.kanshijewels.com/products/jadau-kundan-necklace-171?variant=gid://shopify/ProductVariant/48243166282028",
     "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/12_600_201c6244-92fa-440a-b9be-26b0fe8c5b74.jpg?v=1710931263"
-  },
-  "gid://shopify/ProductVariant/48243327435052": {
-    "product_title": "Jadau Kundan Earrings",
-    "variant_title": "Default Title",
-    "sku": "ER310",
-    "price": 892.5,
-    "stock": 1,
-    "url": "https://www.kanshijewels.com/products/jadau-kundan-earrings-135?variant=gid://shopify/ProductVariant/48243327435052",
-    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/850.jpg?v=1710935917"
   },
   "gid://shopify/ProductVariant/48243328516396": {
     "product_title": "Jadau Kundan Earrings",
@@ -14956,6 +14947,15 @@
     "stock": 0,
     "url": "https://www.kanshijewels.com/products/jadau-kundan-necklace-169?variant=gid://shopify/ProductVariant/48243146883372",
     "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/13_900.jpg?v=1710930754"
+  },
+  "gid://shopify/ProductVariant/48243327435052": {
+    "product_title": "Jadau Kundan Earrings",
+    "variant_title": "Default Title",
+    "sku": "ER310",
+    "price": 892.5,
+    "stock": 0,
+    "url": "https://www.kanshijewels.com/products/jadau-kundan-earrings-135?variant=gid://shopify/ProductVariant/48243327435052",
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/0592/8236/files/850.jpg?v=1710935917"
   },
   "gid://shopify/ProductVariant/48243334971692": {
     "product_title": "Jadau Kundan Earrings",
