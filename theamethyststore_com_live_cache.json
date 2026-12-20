@@ -14862,7 +14862,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -19276,15 +19276,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/saanvika-victorian-ring?variant=gid://shopify/ProductVariant/46767840297187",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-1171.jpg?v=1751366246"
-  },
-  "gid://shopify/ProductVariant/46767904162019": {
-    "product_title": "Hirthika Victorian Ring",
-    "variant_title": "Default Title",
-    "sku": "AMS-101-1176",
-    "price": 9900.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/hirthika-victorian-ring?variant=gid://shopify/ProductVariant/46767904162019",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-1176.jpg?v=1751367811"
   },
   "gid://shopify/ProductVariant/46768189833443": {
     "product_title": "Fallen floral Victorian Ring",
@@ -37564,15 +37555,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/srinika-nagas-ring?variant=gid://shopify/ProductVariant/47696908157155",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-1836.jpg?v=1764758946"
-  },
-  "gid://shopify/ProductVariant/47696909631715": {
-    "product_title": "Greenish Stone Drops",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-11379",
-    "price": 5312.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/greenish-stone-drops?variant=gid://shopify/ProductVariant/47696909631715",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-11379.jpg?v=1764759075"
   },
   "gid://shopify/ProductVariant/47696910483683": {
     "product_title": "Tanvi Nagas Ring",
@@ -115964,6 +115946,15 @@
     "url": "https://www.theamethyststore.com/products/yashvin-bracelet?variant=gid://shopify/ProductVariant/45455739977955",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-0491.jpg?v=1724846053"
   },
+  "gid://shopify/ProductVariant/46767904162019": {
+    "product_title": "Hirthika Victorian Ring",
+    "variant_title": "Default Title",
+    "sku": "AMS-101-1176",
+    "price": 9900.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/hirthika-victorian-ring?variant=gid://shopify/ProductVariant/46767904162019",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-1176.jpg?v=1751367811"
+  },
   "gid://shopify/ProductVariant/47208909275363": {
     "product_title": "Crown Glow Toe Ring",
     "variant_title": "Default Title",
@@ -116008,6 +115999,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/akalya-nagas-short-necklace-set?variant=gid://shopify/ProductVariant/47691857035491",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-13123.jpg?v=1764673181"
+  },
+  "gid://shopify/ProductVariant/47696909631715": {
+    "product_title": "Greenish Stone Drops",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-11379",
+    "price": 5312.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/greenish-stone-drops?variant=gid://shopify/ProductVariant/47696909631715",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-11379.jpg?v=1764759075"
   },
   "gid://shopify/ProductVariant/47734735864035": {
     "product_title": "Little Charm Stone Maangtikka",
