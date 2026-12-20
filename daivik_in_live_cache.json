@@ -12343,7 +12343,7 @@
     "variant_title": "Green",
     "sku": "1663",
     "price": 599.0,
-    "stock": 34,
+    "stock": 33,
     "url": "https://www.daivik.in/products/ad-flower-layer-jhumkas?variant=gid://shopify/ProductVariant/47471681732830",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3227D9E3-A3F4-463A-AF86-3E59E3A480DF.jpg?v=1756278736"
   },
@@ -23710,9 +23710,36 @@
     "variant_title": "Default Title",
     "sku": "2033",
     "price": 1699.0,
-    "stock": 1,
+    "stock": 4,
     "url": "https://www.daivik.in/products/premium-ad-green-stone-earcuff?variant=gid://shopify/ProductVariant/49784112349406",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-30E14E92-F87F-447F-B6F6-A40D0606E43D-L0-001.jpg?v=1797611648"
+  },
+  "gid://shopify/ProductVariant/49807741419742": {
+    "product_title": "Lakshmi AD Finger Ring",
+    "variant_title": "Default Title",
+    "sku": "2034",
+    "price": 499.0,
+    "stock": 18,
+    "url": "https://www.daivik.in/products/lakshmi-ad-ring?variant=gid://shopify/ProductVariant/49807741419742",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-EF462347-0757-4A03-BD30-7B5A104CEAE7-L0-001.jpg?v=1797783133"
+  },
+  "gid://shopify/ProductVariant/49807831859422": {
+    "product_title": "Kundan Triple Finger Ring in Two Colors",
+    "variant_title": "Ruby",
+    "sku": "2035",
+    "price": 699.0,
+    "stock": 10,
+    "url": "https://www.daivik.in/products/triple-finger-ring-in-two-colors?variant=gid://shopify/ProductVariant/49807831859422",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-4A152F02-2A9D-4A14-A984-DE7634D0457E-L0-001.jpg?v=1797783248"
+  },
+  "gid://shopify/ProductVariant/49807831892190": {
+    "product_title": "Kundan Triple Finger Ring in Two Colors",
+    "variant_title": "White",
+    "sku": "2035",
+    "price": 699.0,
+    "stock": 1,
+    "url": "https://www.daivik.in/products/triple-finger-ring-in-two-colors?variant=gid://shopify/ProductVariant/49807831892190",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-4A152F02-2A9D-4A14-A984-DE7634D0457E-L0-001.jpg?v=1797783248"
   },
   "gid://shopify/ProductVariant/44177048076510": {
     "product_title": "Tribal Kemp Dangles",
@@ -36835,23 +36862,5 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/simple-pearl-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/49508955554014",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-5DD03094-E8B4-429B-9449-F750771B2A77-L0-001.jpg?v=1795780230"
-  },
-  "gid://shopify/ProductVariant/49807741419742": {
-    "product_title": "Lakshmi AD Ring",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 0.0,
-    "stock": 0,
-    "url": "https://www.daivik.in/products/lakshmi-ad-ring?variant=gid://shopify/ProductVariant/49807741419742",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-EF462347-0757-4A03-BD30-7B5A104CEAE7-L0-001.jpg?v=1797783133"
-  },
-  "gid://shopify/ProductVariant/49807745876190": {
-    "product_title": "Triple Finger Ring in Two Colors",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 0.0,
-    "stock": 0,
-    "url": "https://www.daivik.in/products/triple-finger-ring-in-two-colors?variant=gid://shopify/ProductVariant/49807745876190",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-4A152F02-2A9D-4A14-A984-DE7634D0457E-L0-001.jpg?v=1797783248"
   }
 }
