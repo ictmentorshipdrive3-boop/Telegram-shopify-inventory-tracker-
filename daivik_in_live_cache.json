@@ -11290,7 +11290,7 @@
     "variant_title": "Combo",
     "sku": "687",
     "price": 1799.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/mango-lakshmi-short-and-long-coin-necklace-with-earrings?variant=gid://shopify/ProductVariant/47005411377374",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/A61A0EA3-3605-4B14-8EE8-675549E8D3CD.jpg?v=1749569639"
   },
@@ -15754,7 +15754,7 @@
     "variant_title": "Default Title",
     "sku": "1763",
     "price": 1499.0,
-    "stock": 33,
+    "stock": 32,
     "url": "https://www.daivik.in/products/pure-kemp-lotus-jhumka-with-mattals?variant=gid://shopify/ProductVariant/47777295696094",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/E6598837-509B-44AF-9493-4863FC5D5D59.jpg?v=1766485850"
   },
@@ -16620,15 +16620,6 @@
     "price": 9999.0,
     "stock": 3,
     "url": "https://www.daivik.in/products/heavy-bridal-bangles-combo-price-for-1-set?variant=gid://shopify/ProductVariant/47936253460702",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8315.jpg?v=1772115885"
-  },
-  "gid://shopify/ProductVariant/47936253493470": {
-    "product_title": "Heavy Bridal Bangles Combo (Price for 1 Set)",
-    "variant_title": "2.6",
-    "sku": "1824",
-    "price": 9999.0,
-    "stock": 2,
-    "url": "https://www.daivik.in/products/heavy-bridal-bangles-combo-price-for-1-set?variant=gid://shopify/ProductVariant/47936253493470",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8315.jpg?v=1772115885"
   },
   "gid://shopify/ProductVariant/47936253526238": {
@@ -20272,7 +20263,7 @@
     "variant_title": "Default Title",
     "sku": "D26053",
     "price": 1299.0,
-    "stock": 31,
+    "stock": 30,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26053?variant=gid://shopify/ProductVariant/49149626089694",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6361.jpg?v=1791223042"
   },
@@ -23341,7 +23332,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 2099.0,
-    "stock": 31,
+    "stock": 30,
     "url": "https://www.daivik.in/products/free-gift-diwali-sale-necklace-d26053?variant=gid://shopify/ProductVariant/49573842616542",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6361_6cb01725-4ea9-4da8-a303-d07390c7e37b.jpg?v=1796235275"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": "2024",
     "price": 2599.0,
-    "stock": 4,
+    "stock": 1,
     "url": "https://www.daivik.in/products/kids-pure-kemp-jadau-hair-bun-hair-accessory?variant=gid://shopify/ProductVariant/49609191260382",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6190_e66e8b85-bebc-44e0-bac9-0be2c3033b99.png?v=1796400577"
   },
@@ -32911,6 +32902,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/antique-ruby-green-hipchain-in-3-styles?variant=gid://shopify/ProductVariant/47916989284574",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/B28A6F8E-E2F3-4CDB-9D2C-1DCF704B0C86.jpg?v=1771742866"
+  },
+  "gid://shopify/ProductVariant/47936253493470": {
+    "product_title": "Heavy Bridal Bangles Combo (Price for 1 Set)",
+    "variant_title": "2.6",
+    "sku": "1824",
+    "price": 9999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/heavy-bridal-bangles-combo-price-for-1-set?variant=gid://shopify/ProductVariant/47936253493470",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8315.jpg?v=1772115885"
   },
   "gid://shopify/ProductVariant/47940892164318": {
     "product_title": "Ganesha Kum Kum Box in 4 Colors (Price for Each)",
