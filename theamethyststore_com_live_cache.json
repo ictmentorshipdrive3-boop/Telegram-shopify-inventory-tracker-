@@ -7046,15 +7046,6 @@
     "url": "https://www.theamethyststore.com/products/disha-maangtikka?variant=gid://shopify/ProductVariant/45117698310371",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1092.jpg?v=1718085829"
   },
-  "gid://shopify/ProductVariant/45118347772131": {
-    "product_title": "Siyani Nagas Tikka",
-    "variant_title": "Default Title",
-    "sku": "AMS-109-1098",
-    "price": 5221.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/siyani-nagas-tikka?variant=gid://shopify/ProductVariant/45118347772131",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1098.jpg?v=1718098913"
-  },
   "gid://shopify/ProductVariant/45135577612515": {
     "product_title": "Sarahi Pendant",
     "variant_title": "Default Title",
@@ -14862,7 +14853,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -17980,15 +17971,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/kundan-ring-2?variant=gid://shopify/ProductVariant/46727326466275",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-0965.jpg?v=1750163742"
-  },
-  "gid://shopify/ProductVariant/46727352549603": {
-    "product_title": "Bridal Look Stone Vanki",
-    "variant_title": "Default Title",
-    "sku": "AMS-112-0484",
-    "price": 27062.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/bridal-look-stone-vanki?variant=gid://shopify/ProductVariant/46727352549603",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-0484.jpg?v=1750164569"
   },
   "gid://shopify/ProductVariant/46730092151011": {
     "product_title": "Vithara Nagas Jada",
@@ -27373,7 +27355,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-112-0550",
     "price": 5353.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/kiara-stone-jada-billa?variant=gid://shopify/ProductVariant/47102419828963",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-0550.jpg?v=1756972984"
   },
@@ -99845,15 +99827,6 @@
     "url": "https://www.theamethyststore.com/products/trinikha-nagas-long-necklace?variant=gid://shopify/ProductVariant/68600593023203",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19573.jpg?v=1794749999"
   },
-  "gid://shopify/ProductVariant/68600611012835": {
-    "product_title": "Commendable Nagas Oddiyanam",
-    "variant_title": "Default Title",
-    "sku": "AMS-110-1004",
-    "price": 30867.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/commendable-nagas-oddiyanam?variant=gid://shopify/ProductVariant/68600611012835",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-1004_5a2b27f2-746b-45e0-b705-a0695918aa6c.jpg?v=1794804476"
-  },
   "gid://shopify/ProductVariant/68600868536547": {
     "product_title": "Beautiful Avikam Long Earrings",
     "variant_title": "Default Title",
@@ -116054,6 +116027,15 @@
     "url": "https://www.theamethyststore.com/products/aarina-stone-earrings?variant=gid://shopify/ProductVariant/43616595280099",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-106-3798.jpg?v=1671780348"
   },
+  "gid://shopify/ProductVariant/45118347772131": {
+    "product_title": "Siyani Nagas Tikka",
+    "variant_title": "Default Title",
+    "sku": "AMS-109-1098",
+    "price": 5221.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/siyani-nagas-tikka?variant=gid://shopify/ProductVariant/45118347772131",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1098.jpg?v=1718098913"
+  },
   "gid://shopify/ProductVariant/45281358971107": {
     "product_title": "Olivia Diamond Design Tikka",
     "variant_title": "Default Title",
@@ -116080,6 +116062,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/yashvin-bracelet?variant=gid://shopify/ProductVariant/45455739977955",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-0491.jpg?v=1724846053"
+  },
+  "gid://shopify/ProductVariant/46727352549603": {
+    "product_title": "Bridal Look Stone Vanki",
+    "variant_title": "Default Title",
+    "sku": "AMS-112-0484",
+    "price": 27062.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/bridal-look-stone-vanki?variant=gid://shopify/ProductVariant/46727352549603",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-0484.jpg?v=1750164569"
   },
   "gid://shopify/ProductVariant/46767904162019": {
     "product_title": "Hirthika Victorian Ring",
@@ -116395,6 +116386,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/beautifully-shines-avikam-pendant?variant=gid://shopify/ProductVariant/68518636716259",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5760.jpg?v=1794398980"
+  },
+  "gid://shopify/ProductVariant/68600611012835": {
+    "product_title": "Commendable Nagas Oddiyanam",
+    "variant_title": "Default Title",
+    "sku": "AMS-110-1004",
+    "price": 30867.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/commendable-nagas-oddiyanam?variant=gid://shopify/ProductVariant/68600611012835",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-1004_5a2b27f2-746b-45e0-b705-a0695918aa6c.jpg?v=1794804476"
   },
   "gid://shopify/ProductVariant/68918169272547": {
     "product_title": "Celadon Charm Stone Short Necklace",
