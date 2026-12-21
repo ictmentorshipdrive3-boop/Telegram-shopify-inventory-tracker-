@@ -67,7 +67,7 @@
     "variant_title": "Default Title",
     "sku": "58",
     "price": 1799.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/58?variant=gid://shopify/ProductVariant/32600841584699",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/IMG-20191220-213907-605.jpg?v=1583699464"
   },
@@ -2191,7 +2191,7 @@
     "variant_title": "Default Title",
     "sku": "670",
     "price": 1099.0,
-    "stock": 50,
+    "stock": 49,
     "url": "https://www.daivik.in/products/1-4?variant=gid://shopify/ProductVariant/42679325982942",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/IMG_0755.heic?v=1649768309"
   },
@@ -19952,15 +19952,6 @@
     "url": "https://www.daivik.in/products/diamond-look-alike-ad-three-line-flower-necklace-with-earrings?variant=gid://shopify/ProductVariant/49139680346334",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_2316.jpg?v=1790862880"
   },
-  "gid://shopify/ProductVariant/49143560929502": {
-    "product_title": "Pure kemp Jadau Short & long Haram",
-    "variant_title": "Default Title",
-    "sku": "1405",
-    "price": 6999.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/pure-kemp-jadau-short-long-haram?variant=gid://shopify/ProductVariant/49143560929502",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/CA82D750-81D8-4ABB-A050-785FDE0C2AF1.jpg?v=1790941715"
-  },
   "gid://shopify/ProductVariant/49144011391198": {
     "product_title": "Diamond look alike Classic Bangle Combo (Price for Both Hands)",
     "variant_title": "2.4",
@@ -20146,7 +20137,7 @@
     "variant_title": "Default Title",
     "sku": "D26034",
     "price": 399.0,
-    "stock": 17,
+    "stock": 16,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26034?variant=gid://shopify/ProductVariant/49149625434334",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6106.jpg?v=1791221790"
   },
@@ -22594,7 +22585,7 @@
     "variant_title": "Default Title",
     "sku": "1032",
     "price": 2999.0,
-    "stock": 9,
+    "stock": 8,
     "url": "https://www.daivik.in/products/3-in-1-pure-kemp-jadau-choker-interchangeable?variant=gid://shopify/ProductVariant/49272020959454",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/C901BDE8-EC59-4D3D-BB1C-5F412AE5A63C.jpg?v=1792775204"
   },
@@ -22864,7 +22855,7 @@
     "variant_title": "Default Title",
     "sku": "2017",
     "price": 699.0,
-    "stock": 37,
+    "stock": 36,
     "url": "https://www.daivik.in/products/golden-beads-ruby-green-kemp-studs?variant=gid://shopify/ProductVariant/49460951580894",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8640.jpg?v=1794932490"
   },
@@ -23206,7 +23197,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 799.0,
-    "stock": 17,
+    "stock": 16,
     "url": "https://www.daivik.in/products/free-gift-diwali-sale-necklace-d26034?variant=gid://shopify/ProductVariant/49573842059486",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6106_47a5e156-a92d-4c44-87a2-2932952eeaa5.jpg?v=1796235264"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": "287",
     "price": 6499.0,
-    "stock": 3,
+    "stock": 1,
     "url": "https://www.daivik.in/products/pure-kemp-jadau-manga-evergreen-short-haram-with-jhumkas?variant=gid://shopify/ProductVariant/49628589687006",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-D9FB97BA-F478-4057-BAB8-5FDFB649A7AC-L0-001.jpg?v=1796643668"
   },
@@ -34072,6 +34063,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/diamond-look-alike-ad-two-line-floral-necklace-with-earrings?variant=gid://shopify/ProductVariant/49139682083038",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5802.jpg?v=1790874436"
+  },
+  "gid://shopify/ProductVariant/49143560929502": {
+    "product_title": "Pure kemp Jadau Short & long Haram",
+    "variant_title": "Default Title",
+    "sku": "1405",
+    "price": 6999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/pure-kemp-jadau-short-long-haram?variant=gid://shopify/ProductVariant/49143560929502",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/CA82D750-81D8-4ABB-A050-785FDE0C2AF1.jpg?v=1790941715"
   },
   "gid://shopify/ProductVariant/49143563256030": {
     "product_title": "Pure kemp Brass Jadau Kasumala",
