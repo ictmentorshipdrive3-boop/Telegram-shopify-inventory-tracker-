@@ -1876,7 +1876,7 @@
     "variant_title": "2.6",
     "sku": "297",
     "price": 1899.0,
-    "stock": 41,
+    "stock": 40,
     "url": "https://www.daivik.in/products/set-of-6-golden-pearl-bangles?variant=gid://shopify/ProductVariant/42401516486878",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_de21c8da-8f58-45ec-bfdd-cbbc22c6f912.jpg?v=1643295985"
   },
@@ -5989,7 +5989,7 @@
     "variant_title": "3",
     "sku": "556",
     "price": 899.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.daivik.in/products/antique-chain-in-4-designs-price-for-each?variant=gid://shopify/ProductVariant/45002141073630",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D2E8F11B-E9E0-4230-868F-6C674C44AC94.jpg?v=1711724761"
   },
@@ -23615,6 +23615,15 @@
     "url": "https://www.daivik.in/products/bridal-layered-green-beads-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690508361950",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9287.jpg?v=1797092002"
   },
+  "gid://shopify/ProductVariant/49690774765790": {
+    "product_title": "AD Pendant Hasli Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "303",
+    "price": 499.0,
+    "stock": 50,
+    "url": "https://www.daivik.in/products/ad-pendant-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690774765790",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9284.jpg?v=1797094779"
+  },
   "gid://shopify/ProductVariant/49697104232670": {
     "product_title": "Kids Antique Lakshmi Vanki (Armlet) (price for 1 pc)",
     "variant_title": "Default Title",
@@ -36853,14 +36862,5 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/simple-pearl-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/49508955554014",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-5DD03094-E8B4-429B-9449-F750771B2A77-L0-001.jpg?v=1795780230"
-  },
-  "gid://shopify/ProductVariant/49690774765790": {
-    "product_title": "AD Pendant Hasli Necklace with Earrings",
-    "variant_title": "Default Title",
-    "sku": "303",
-    "price": 499.0,
-    "stock": 0,
-    "url": "https://www.daivik.in/products/ad-pendant-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690774765790",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9284.jpg?v=1797094779"
   }
 }
