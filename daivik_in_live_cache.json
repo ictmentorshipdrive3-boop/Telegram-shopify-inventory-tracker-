@@ -6484,7 +6484,7 @@
     "variant_title": "Default Title",
     "sku": "414",
     "price": 2299.0,
-    "stock": 9,
+    "stock": 8,
     "url": "https://www.daivik.in/products/peacock-jhumkas-with-golden-beads-mattal?variant=gid://shopify/ProductVariant/45443238002910",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/FullSizeRender_c712c9a2-dc3c-496b-ba2b-f7ac46fd5c16.jpg?v=1716906755"
   },
@@ -6583,7 +6583,7 @@
     "variant_title": "Default Title",
     "sku": "730",
     "price": 1999.0,
-    "stock": 24,
+    "stock": 23,
     "url": "https://www.daivik.in/products/matte-finish-golden-pearl-long-haram-with-earrings?variant=gid://shopify/ProductVariant/45506109898974",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/1A339602-DE52-4A7C-A004-FA4FE02DFACC.jpg?v=1717770025"
   },
@@ -12265,15 +12265,6 @@
     "stock": 26,
     "url": "https://www.daivik.in/products/lakshmi-antique-choker-with-studs?variant=gid://shopify/ProductVariant/47461641388254",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/B43A7E7A-40CB-42C6-8659-D64017434DA7.jpg?v=1755770949"
-  },
-  "gid://shopify/ProductVariant/47465039823070": {
-    "product_title": "Temple Lakshmi Bridal Bangles Combo (Price for Both Hands)",
-    "variant_title": "2.4",
-    "sku": "1659",
-    "price": 5499.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/temple-lakshmi-bangles?variant=gid://shopify/ProductVariant/47465039823070",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/AB87B401-1A93-44BC-93E8-8B3E0CA0325B.jpg?v=1755941048"
   },
   "gid://shopify/ProductVariant/47465236988126": {
     "product_title": "Kemp Manga Lakshmi Golden Beads Necklace with Balis",
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 1499.0,
-    "stock": 1,
+    "stock": 49,
     "url": "https://www.daivik.in/products/daivik-free-gift-416?variant=gid://shopify/ProductVariant/49594176405726",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_f80102ed-0e01-4607-a8ee-f2379f38ce2b.jpg?v=1796290642"
   },
@@ -31066,6 +31057,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/antique-3d-hair-clip-in-3-styles?variant=gid://shopify/ProductVariant/47463005913310",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/125A11E0-266B-47B5-A76D-429264B8D148.jpg?v=1755775914"
+  },
+  "gid://shopify/ProductVariant/47465039823070": {
+    "product_title": "Temple Lakshmi Bridal Bangles Combo (Price for Both Hands)",
+    "variant_title": "2.4",
+    "sku": "1659",
+    "price": 5499.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/temple-lakshmi-bangles?variant=gid://shopify/ProductVariant/47465039823070",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/AB87B401-1A93-44BC-93E8-8B3E0CA0325B.jpg?v=1755941048"
   },
   "gid://shopify/ProductVariant/47465039855838": {
     "product_title": "Temple Lakshmi Bridal Bangles Combo (Price for Both Hands)",
