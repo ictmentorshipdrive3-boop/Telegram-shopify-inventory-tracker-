@@ -11285,15 +11285,6 @@
     "url": "https://www.daivik.in/products/mango-lakshmi-short-and-long-coin-necklace-with-earrings?variant=gid://shopify/ProductVariant/47005411344606",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/A61A0EA3-3605-4B14-8EE8-675549E8D3CD.jpg?v=1749569639"
   },
-  "gid://shopify/ProductVariant/47005411377374": {
-    "product_title": "Mango Lakshmi Short and Long Coin Necklace with Earrings (Separate Prices for Short, Long and Combo)",
-    "variant_title": "Combo",
-    "sku": "687",
-    "price": 1799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/mango-lakshmi-short-and-long-coin-necklace-with-earrings?variant=gid://shopify/ProductVariant/47005411377374",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/A61A0EA3-3605-4B14-8EE8-675549E8D3CD.jpg?v=1749569639"
-  },
   "gid://shopify/ProductVariant/47010401845470": {
     "product_title": "Three Sided Teeka in Two Variants (Price for Each)",
     "variant_title": "White",
@@ -23476,7 +23467,7 @@
     "variant_title": "Default Title",
     "sku": "2025",
     "price": 1499.0,
-    "stock": 1,
+    "stock": 24,
     "url": "https://www.daivik.in/products/ad-pink-cluster-pearl-moissanite-earrings?variant=gid://shopify/ProductVariant/49615230664926",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6247.jpg?v=1796487316"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": "267",
     "price": 599.0,
-    "stock": 4,
+    "stock": 1,
     "url": "https://www.daivik.in/products/simple-gold-finish-hasli-necklace-with-studds?variant=gid://shopify/ProductVariant/49631312806110",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3010.jpg?v=1796661979"
   },
@@ -30436,6 +30427,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/premium-flower-chain-with-earrings-in-3-colors?variant=gid://shopify/ProductVariant/46991130820830",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/CD2F62D2-F07F-4745-A025-9E2F3790D563.jpg?v=1749043952"
+  },
+  "gid://shopify/ProductVariant/47005411377374": {
+    "product_title": "Mango Lakshmi Short and Long Coin Necklace with Earrings (Separate Prices for Short, Long and Combo)",
+    "variant_title": "Combo",
+    "sku": "687",
+    "price": 1799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/mango-lakshmi-short-and-long-coin-necklace-with-earrings?variant=gid://shopify/ProductVariant/47005411377374",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/A61A0EA3-3605-4B14-8EE8-675549E8D3CD.jpg?v=1749569639"
   },
   "gid://shopify/ProductVariant/47010401878238": {
     "product_title": "Three Sided Teeka in Two Variants (Price for Each)",
