@@ -2600,15 +2600,6 @@
     "url": "https://www.dulhanjewels.com/products/divine-lakshmi-devi-peacock-design-jadau-kundan-necklace-with-emerald-beads-and-rice-pearls?variant=gid://shopify/ProductVariant/51254837084466",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG-7224.jpg?v=1780490168"
   },
-  "gid://shopify/ProductVariant/51269582782770": {
-    "product_title": "Designer Victorian Necklace With Elegant Matching Earrings",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 3750.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/designer-victorian-necklace-with-elegant-matching-earrings?variant=gid://shopify/ProductVariant/51269582782770",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/CF984BB8-20D9-452A-8412-DB3F0D438592.jpg?v=1781010983"
-  },
   "gid://shopify/ProductVariant/51272101953842": {
     "product_title": "South Indian Mossanite Mango Necklace Set with Green Drops",
     "variant_title": "Default Title",
@@ -5075,15 +5066,6 @@
     "url": "https://www.dulhanjewels.com/products/victorian-polki-pendant-set-with-emerald-centerpiece?variant=gid://shopify/ProductVariant/68917453095218",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5637.jpg?v=1796885362"
   },
-  "gid://shopify/ProductVariant/68917471084850": {
-    "product_title": "Unique Multicolour Single Kada With Emerald Centerpiece",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1750.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/unique-multicolour-single-kada-with-emerald-centerpiece?variant=gid://shopify/ProductVariant/68917471084850",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5643.jpg?v=1796885539"
-  },
   "gid://shopify/ProductVariant/68917471805746": {
     "product_title": "Delicate Victorian Necklace With Matching Earrings",
     "variant_title": "Default Title",
@@ -6002,6 +5984,15 @@
     "url": "https://www.dulhanjewels.com/products/jadau-kundan-jalebi-necklace-with-pearls-and-green-bead-hangings?variant=gid://shopify/ProductVariant/51016377205042",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/2F5F7120-C634-433B-8EA7-A412792C17D1.jpg?v=1788614328"
   },
+  "gid://shopify/ProductVariant/51269582782770": {
+    "product_title": "Designer Victorian Necklace With Elegant Matching Earrings",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 3750.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/designer-victorian-necklace-with-elegant-matching-earrings?variant=gid://shopify/ProductVariant/51269582782770",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/CF984BB8-20D9-452A-8412-DB3F0D438592.jpg?v=1781010983"
+  },
   "gid://shopify/ProductVariant/51518138482994": {
     "product_title": "Elegant Multi Layer Bead Kundan Pearl Necklace",
     "variant_title": "White",
@@ -6019,5 +6010,14 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/swarovski-pearl-triple-layer-jadau-kundan-long-necklace?variant=gid://shopify/ProductVariant/68909821886770",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5601.jpg?v=1796822049"
+  },
+  "gid://shopify/ProductVariant/68917471084850": {
+    "product_title": "Unique Multicolour Single Kada With Emerald Centerpiece",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1750.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/unique-multicolour-single-kada-with-emerald-centerpiece?variant=gid://shopify/ProductVariant/68917471084850",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5643.jpg?v=1796885539"
   }
 }
