@@ -472,7 +472,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 11500.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.dulhanjewels.com/products/traditional-reversible-2-in-1-jadau-kundan-mango-mala?variant=gid://shopify/ProductVariant/49740395970866",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/8CC293B6-0BAB-41EE-B162-DFD53D02F112.jpg?v=1771673433"
   },
@@ -3284,15 +3284,6 @@
     "url": "https://www.dulhanjewels.com/products/floral-long-necklace-with-strawberry-hangings?variant=gid://shopify/ProductVariant/51564591776050",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/FullSizeRender_f37102a8-186d-40d9-a8f9-d649ce3da1f8.jpg?v=1786538143"
   },
-  "gid://shopify/ProductVariant/51564598886706": {
-    "product_title": "Designer Jadau Kundan Jhumka Earrings With Green Drops",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 2450.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/designer-jadau-kundan-jhumka-earrings-with-green-drops-1?variant=gid://shopify/ProductVariant/51564598886706",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/F7E59350-916A-4A80-8CF5-AC00E73D1880.jpg?v=1786539138"
-  },
   "gid://shopify/ProductVariant/51564605014322": {
     "product_title": "Floral Studded Jadau Kundan Chandbali Earrings With Emerald Beads",
     "variant_title": "Default Title",
@@ -3625,15 +3616,6 @@
     "stock": 1,
     "url": "https://www.dulhanjewels.com/products/delicate-jadau-kundan-maang-tikka-with-emerald-drops?variant=gid://shopify/ProductVariant/51744487342386",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/138B4AAB-D1FA-439B-9674-6FF4293E1403.jpg?v=1788940904"
-  },
-  "gid://shopify/ProductVariant/51822914896178": {
-    "product_title": "Luxury Victorian Polki Necklace Set With Peacock Motifs And Matching Earrings",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 7100.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/luxury-victorian-polki-necklace-set-with-peacock-motifs-and-matching-earrings?variant=gid://shopify/ProductVariant/51822914896178",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/7C65B54C-43FF-4EFA-B204-36AEC8D8ED34.jpg?v=1789555987"
   },
   "gid://shopify/ProductVariant/51823038562610": {
     "product_title": "Floral Design Jadau Kundan Stud Earrings",
@@ -3994,15 +3976,6 @@
     "stock": 1,
     "url": "https://www.dulhanjewels.com/products/gold-look-jadau-kundan-multi-colour-choker?variant=gid://shopify/ProductVariant/67934671536434",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG-1895.jpg?v=1791453523"
-  },
-  "gid://shopify/ProductVariant/67945832120626": {
-    "product_title": "Unique Moissanite Polki Jhumki Earrings With Strawberry Beads",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 2300.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/unique-moissanite-polki-jhumki-earrings-with-strawberry-beads?variant=gid://shopify/ProductVariant/67945832120626",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/A489A8E6-696E-4AF4-B6B9-BD3132AD801F.jpg?v=1791621548"
   },
   "gid://shopify/ProductVariant/67945855189298": {
     "product_title": "Radiant Moissanite Polki Jhumki Earrings With Strawberry Beads",
@@ -5759,6 +5732,24 @@
     "url": "https://www.dulhanjewels.com/products/elegant-multi-layer-bead-kundan-pearl-necklace?variant=gid://shopify/ProductVariant/51518138482994",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/DA0523B6-4DCD-451A-B217-0284C36412E7.jpg?v=1785760561"
   },
+  "gid://shopify/ProductVariant/51564598886706": {
+    "product_title": "Designer Jadau Kundan Jhumka Earrings With Green Drops",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 2450.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/designer-jadau-kundan-jhumka-earrings-with-green-drops-1?variant=gid://shopify/ProductVariant/51564598886706",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/F7E59350-916A-4A80-8CF5-AC00E73D1880.jpg?v=1786539138"
+  },
+  "gid://shopify/ProductVariant/51822914896178": {
+    "product_title": "Luxury Victorian Polki Necklace Set With Peacock Motifs And Matching Earrings",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 7100.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/luxury-victorian-polki-necklace-set-with-peacock-motifs-and-matching-earrings?variant=gid://shopify/ProductVariant/51822914896178",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/7C65B54C-43FF-4EFA-B204-36AEC8D8ED34.jpg?v=1789555987"
+  },
   "gid://shopify/ProductVariant/67903002280242": {
     "product_title": "Elegant Moissanite Polki Bangles",
     "variant_title": "2.4",
@@ -5776,6 +5767,15 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/elegant-moissanite-polki-bangles?variant=gid://shopify/ProductVariant/67903002313010",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/BCF26D40-D8EA-4D16-8C16-A841043738E5.jpg?v=1791035570"
+  },
+  "gid://shopify/ProductVariant/67945832120626": {
+    "product_title": "Unique Moissanite Polki Jhumki Earrings With Strawberry Beads",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 2300.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/unique-moissanite-polki-jhumki-earrings-with-strawberry-beads?variant=gid://shopify/ProductVariant/67945832120626",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/A489A8E6-696E-4AF4-B6B9-BD3132AD801F.jpg?v=1791621548"
   },
   "gid://shopify/ProductVariant/67946031350066": {
     "product_title": "Elegant Emerald Maang Tikka With Ruby And Polki Accents",
