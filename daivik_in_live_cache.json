@@ -5692,7 +5692,7 @@
     "variant_title": "Default Title",
     "sku": "573",
     "price": 1999.0,
-    "stock": 45,
+    "stock": 44,
     "url": "https://www.daivik.in/products/navarathna-droplet-necklace-with-earrings?variant=gid://shopify/ProductVariant/44769327874270",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/2D5FDA71-494E-4D32-B3C4-43AE01F04EA4.jpg?v=1707321822"
   },
@@ -5818,7 +5818,7 @@
     "variant_title": "Default Title",
     "sku": "848",
     "price": 1999.0,
-    "stock": 15,
+    "stock": 14,
     "url": "https://www.daivik.in/products/ad-rubygreen-necklace-with-earrings?variant=gid://shopify/ProductVariant/44878478213342",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG-3942.heic?v=1710088520"
   },
@@ -16717,7 +16717,7 @@
     "variant_title": "Default Title",
     "sku": "1296",
     "price": 3299.0,
-    "stock": 11,
+    "stock": 10,
     "url": "https://www.daivik.in/products/hydrodoublet-premium-pastel-necklace-with-earrings?variant=gid://shopify/ProductVariant/47960892178654",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/1F04A49C-7EF4-4B4B-A411-9EFBAB18B9E7.jpg?v=1772902093"
   },
@@ -20123,15 +20123,6 @@
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26038?variant=gid://shopify/ProductVariant/49149625565406",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6116_f9e4b4d0-72eb-4561-b719-997fe1336937.jpg?v=1791221814"
   },
-  "gid://shopify/ProductVariant/49149625598174": {
-    "product_title": "Diwali Sale Necklace D26039",
-    "variant_title": "Default Title",
-    "sku": "D26039",
-    "price": 3499.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/diwali-sale-necklace-d26039?variant=gid://shopify/ProductVariant/49149625598174",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6119_40bd9cd6-9134-48a1-9e85-c40906fc3670.jpg?v=1791221823"
-  },
   "gid://shopify/ProductVariant/49149625630942": {
     "product_title": "Diwali Sale Necklace D26040",
     "variant_title": "Default Title",
@@ -23476,7 +23467,7 @@
     "variant_title": "2.8",
     "sku": "2027",
     "price": 1499.0,
-    "stock": 1,
+    "stock": 14,
     "url": "https://www.daivik.in/products/diamond-look-alike-classic-openable-bangle?variant=gid://shopify/ProductVariant/49640330625246",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_2287.jpg?v=1796744849"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": "2028",
     "price": 499.0,
-    "stock": 56,
+    "stock": 1,
     "url": "https://www.daivik.in/products/real-look-alike-reusable-waterproof-simple-flower-hanging-droplet-hair-accessory?variant=gid://shopify/ProductVariant/49654157541598",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9193.jpg?v=1796828070"
   },
@@ -34450,6 +34441,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/diwali-sale-necklace-d26037?variant=gid://shopify/ProductVariant/49149625532638",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6113_2267d398-3135-41c6-83b2-2c93469c9870.jpg?v=1791221808"
+  },
+  "gid://shopify/ProductVariant/49149625598174": {
+    "product_title": "Diwali Sale Necklace D26039",
+    "variant_title": "Default Title",
+    "sku": "D26039",
+    "price": 3499.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/diwali-sale-necklace-d26039?variant=gid://shopify/ProductVariant/49149625598174",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6119_40bd9cd6-9134-48a1-9e85-c40906fc3670.jpg?v=1791221823"
   },
   "gid://shopify/ProductVariant/49152663650526": {
     "product_title": "Diwali Sale Necklace D26041",
