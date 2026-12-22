@@ -332,15 +332,6 @@
     "url": "https://www.rasasilver.com/products/dewdrop-ring?variant=gid://shopify/ProductVariant/49968363274537",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/1-7_c76bc913-14d0-4e04-acd6-57b8b5cb585e.jpg?v=1741178041"
   },
-  "gid://shopify/ProductVariant/50002717770025": {
-    "product_title": "Twin Flame Bracelet",
-    "variant_title": "Default Title",
-    "sku": "R1610",
-    "price": 9860.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/twin-flame-bracelet?variant=gid://shopify/ProductVariant/50002717770025",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/1-11_241b7015-7d20-48e7-8911-d7367798e4f9.jpg?v=1741344507"
-  },
   "gid://shopify/ProductVariant/50023829045545": {
     "product_title": "GlowHeart Necklace Set",
     "variant_title": "Default Title",
@@ -13076,15 +13067,6 @@
     "url": "https://www.rasasilver.com/products/floreza-cz-kada?variant=gid://shopify/ProductVariant/53150337958185",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Sliver_195_Pics_7May11856_resized.jpg?v=1780835985"
   },
-  "gid://shopify/ProductVariant/53158326632745": {
-    "product_title": "Cubic Kada",
-    "variant_title": "Default Title",
-    "sku": "R27519",
-    "price": 9520.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/cubic-cz-kada?variant=gid://shopify/ProductVariant/53158326632745",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Sliver_195_Pics_7May11867_resized.jpg?v=1780836359"
-  },
   "gid://shopify/ProductVariant/53158380208425": {
     "product_title": "Sparkiva Kada",
     "variant_title": "Default Title",
@@ -19726,6 +19708,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/rajatara-haaram?variant=gid://shopify/ProductVariant/49966985281833",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/1-6_9e8d664e-3ac6-447e-a6eb-71907d5ccb30.jpg?v=1741158633"
+  },
+  "gid://shopify/ProductVariant/50002717770025": {
+    "product_title": "Twin Flame Bracelet",
+    "variant_title": "Default Title",
+    "sku": "R1610",
+    "price": 9860.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/twin-flame-bracelet?variant=gid://shopify/ProductVariant/50002717770025",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/1-11_241b7015-7d20-48e7-8911-d7367798e4f9.jpg?v=1741344507"
   },
   "gid://shopify/ProductVariant/50028694110505": {
     "product_title": "SitaRam Kutumb Short Necklace",
@@ -43396,6 +43387,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/aarunya-shine-cz-pendant?variant=gid://shopify/ProductVariant/53158304481577",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Sliver_195_Pics_7May11443_resized.jpg?v=1780904857"
+  },
+  "gid://shopify/ProductVariant/53158326632745": {
+    "product_title": "Cubic Kada",
+    "variant_title": "Default Title",
+    "sku": "R27519",
+    "price": 9520.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/cubic-cz-kada?variant=gid://shopify/ProductVariant/53158326632745",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Sliver_195_Pics_7May11867_resized.jpg?v=1780836359"
   },
   "gid://shopify/ProductVariant/53158405931305": {
     "product_title": "Bliss Band CZ Ring",
