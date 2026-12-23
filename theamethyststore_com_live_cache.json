@@ -6092,15 +6092,6 @@
     "url": "https://www.theamethyststore.com/products/glitz-stone-drops?variant=gid://shopify/ProductVariant/44404822016227",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-5468.jpg?v=1708076986"
   },
-  "gid://shopify/ProductVariant/44404924874979": {
-    "product_title": "Dhiya Studs",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-5474",
-    "price": 16300.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/dhiya-kundan-studs?variant=gid://shopify/ProductVariant/44404924874979",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-5474.jpg?v=1708080229"
-  },
   "gid://shopify/ProductVariant/44405175288035": {
     "product_title": "Nagas Mayuric Victorian Necklace Set",
     "variant_title": "Default Title",
@@ -14781,7 +14772,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 27400.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -32179,7 +32170,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-120-0136",
     "price": 9900.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/icon-link-cufflinks?variant=gid://shopify/ProductVariant/47262228512995",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-120-0136.jpg?v=1759930711"
   },
@@ -117953,6 +117944,33 @@
     "url": "https://www.theamethyststore.com/products/ancestral-nagas-chain?variant=gid://shopify/ProductVariant/69514371858659",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2662.jpg?v=1798013490"
   },
+  "gid://shopify/ProductVariant/69514502045923": {
+    "product_title": "Traditional Nagas Chain",
+    "variant_title": "Default Title",
+    "sku": "AMS-105-2661",
+    "price": 33009.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/traditional-nagas-chain-2?variant=gid://shopify/ProductVariant/69514502045923",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2661.jpg?v=1798013730"
+  },
+  "gid://shopify/ProductVariant/69514658742499": {
+    "product_title": "Timeless Wear Nagas Chain",
+    "variant_title": "Default Title",
+    "sku": "AMS-105-2660",
+    "price": 33052.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/timeless-wear-nagas-chain?variant=gid://shopify/ProductVariant/69514658742499",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2660.jpg?v=1798014029"
+  },
+  "gid://shopify/ProductVariant/69514731290851": {
+    "product_title": "Classical Craft Nagas Chain",
+    "variant_title": "Default Title",
+    "sku": "AMS-105-2658",
+    "price": 25062.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/classical-craft-nagas-chain?variant=gid://shopify/ProductVariant/69514731290851",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2658.jpg?v=1798014282"
+  },
   "gid://shopify/ProductVariant/43616595280099": {
     "product_title": "Aarina Stone Earrings",
     "variant_title": "Default Title",
@@ -117988,6 +118006,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/fish-hook-back-chain?variant=gid://shopify/ProductVariant/49681965383907",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/1_21dbdd2e-d30a-4019-816f-52833d641d9a.jpg?v=1693456844"
+  },
+  "gid://shopify/ProductVariant/44404924874979": {
+    "product_title": "Dhiya Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-5474",
+    "price": 16300.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/dhiya-kundan-studs?variant=gid://shopify/ProductVariant/44404924874979",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-5474.jpg?v=1708080229"
   },
   "gid://shopify/ProductVariant/44985306185955": {
     "product_title": "Jivika Bracelet",
