@@ -4198,7 +4198,7 @@
     "variant_title": "Ruby",
     "sku": "364",
     "price": 999.0,
-    "stock": 21,
+    "stock": 20,
     "url": "https://www.daivik.in/products/untitled-aug24_21-15?variant=gid://shopify/ProductVariant/44403892420830",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D1221F9B-4B46-4FCA-A426-121C0CBF2979.jpg?v=1697109021"
   },
@@ -4378,7 +4378,7 @@
     "variant_title": "2.6",
     "sku": "73",
     "price": 699.0,
-    "stock": 16,
+    "stock": 15,
     "url": "https://www.daivik.in/products/antique-lakshmi-white-stone-bangles?variant=gid://shopify/ProductVariant/44369095000286",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/77947BBF-DB6F-4632-B632-B2DBC4C85B6D.jpg?v=1696002712"
   },
@@ -7387,15 +7387,6 @@
     "stock": 34,
     "url": "https://www.daivik.in/products/kids-adult-kemp-pearl-choker?variant=gid://shopify/ProductVariant/45885074571486",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3906CCD9-E87A-4AFC-B898-C5D7FA1F8414.jpg?v=1726241478"
-  },
-  "gid://shopify/ProductVariant/45889343553758": {
-    "product_title": "Mossanite Kundan Balis in 2 colours",
-    "variant_title": "Green",
-    "sku": "1503",
-    "price": 1299.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/mossanite-kundan-balis-in-2-colours?variant=gid://shopify/ProductVariant/45889343553758",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4D32A516-1DA2-4CD3-AA62-C24EB5B9B866.jpg?v=1726379854"
   },
   "gid://shopify/ProductVariant/45889343586526": {
     "product_title": "Mossanite Kundan Balis in 2 colours",
@@ -23476,7 +23467,7 @@
     "variant_title": "Default Title",
     "sku": "2029",
     "price": 799.0,
-    "stock": 1,
+    "stock": 22,
     "url": "https://www.daivik.in/products/lakshmi-antique-waterfall-jhumkas?variant=gid://shopify/ProductVariant/49679957819614",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9127_eac763c9-aa4f-46d0-a39b-fc211b0f1c19.jpg?v=1797010684"
   },
@@ -23485,7 +23476,7 @@
     "variant_title": "Default Title",
     "sku": "209",
     "price": 8499.0,
-    "stock": 1,
+    "stock": 2,
     "url": "https://www.daivik.in/products/bridal-layered-green-beads-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690508361950",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9287.jpg?v=1797092002"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": "303",
     "price": 499.0,
-    "stock": 41,
+    "stock": 1,
     "url": "https://www.daivik.in/products/ad-pendant-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690774765790",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9284.jpg?v=1797094779"
   },
@@ -28159,6 +28150,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/round-ad-mesh-jhumkas-in-3-colours?variant=gid://shopify/ProductVariant/45881569771742",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/20ADF7E1-F7E4-4BFC-8E6E-95E426E16C61.jpg?v=1726146337"
+  },
+  "gid://shopify/ProductVariant/45889343553758": {
+    "product_title": "Mossanite Kundan Balis in 2 colours",
+    "variant_title": "Green",
+    "sku": "1503",
+    "price": 1299.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/mossanite-kundan-balis-in-2-colours?variant=gid://shopify/ProductVariant/45889343553758",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4D32A516-1DA2-4CD3-AA62-C24EB5B9B866.jpg?v=1726379854"
   },
   "gid://shopify/ProductVariant/45890065236190": {
     "product_title": "AD RubyGreen Bridal Combo",
