@@ -3397,7 +3397,7 @@
     "variant_title": "Default Title",
     "sku": "R12933",
     "price": 7480.0,
-    "stock": 1,
+    "stock": 2,
     "url": "https://www.rasasilver.com/products/s3?variant=gid://shopify/ProductVariant/51226557907241",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/COMPRESS274.jpg?v=1759993371"
   },
@@ -14047,6 +14047,15 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/silver-sky-studs?variant=gid://shopify/ProductVariant/53289018425641",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_17Jun5528_resized.jpg?v=1782384274"
+  },
+  "gid://shopify/ProductVariant/53289018687785": {
+    "product_title": "Cupid's Spark Studs",
+    "variant_title": "Default Title",
+    "sku": "R31749",
+    "price": 6715.0,
+    "stock": 1,
+    "url": "https://www.rasasilver.com/products/cupids-spark-studs?variant=gid://shopify/ProductVariant/53289018687785",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_17Jun5567_resized.jpg?v=1782384685"
   },
   "gid://shopify/ProductVariant/53289042739497": {
     "product_title": "Pear Blossom Studs",
@@ -45304,15 +45313,6 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/butterfly-glow-studs?variant=gid://shopify/ProductVariant/53288962851113",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_17Jun5537_resized.jpg?v=1782382051"
-  },
-  "gid://shopify/ProductVariant/53289018687785": {
-    "product_title": "Cupid's Spark Studs",
-    "variant_title": "Default Title",
-    "sku": "R31749",
-    "price": 6715.0,
-    "stock": 0,
-    "url": "https://www.rasasilver.com/products/cupids-spark-studs?variant=gid://shopify/ProductVariant/53289018687785",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_17Jun5567_resized.jpg?v=1782384685"
   },
   "gid://shopify/ProductVariant/53289090285865": {
     "product_title": "Half-Twist Toe Ring",
