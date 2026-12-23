@@ -1259,15 +1259,6 @@
     "url": "https://www.daivik.in/products/simple-kemp-studs?variant=gid://shopify/ProductVariant/40886406709401",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_3ebe8443-966c-4121-bcb5-cd89fb43b9d8.jpg?v=1629555695"
   },
-  "gid://shopify/ProductVariant/40886454059161": {
-    "product_title": "Kemp Statement Balis",
-    "variant_title": "Default Title",
-    "sku": "826",
-    "price": 1799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/kemp-statement-balis?variant=gid://shopify/ProductVariant/40886454059161",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_9a145929-3ebd-481d-ad2a-26932ef7f69b.jpg?v=1629556026"
-  },
   "gid://shopify/ProductVariant/40908663914649": {
     "product_title": "Simple Rose gold Box Necklace with earrings",
     "variant_title": "Default Title",
@@ -3928,7 +3919,7 @@
     "variant_title": "Default Title",
     "sku": "179",
     "price": 1699.0,
-    "stock": 46,
+    "stock": 45,
     "url": "https://www.daivik.in/products/ad-diamond-finish-changeable-necklace-with-changeable-earrings?variant=gid://shopify/ProductVariant/44256207110366",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_8e759e4f-1015-4fae-b41c-827d2360d8ff.heic?v=1688455550"
   },
@@ -5350,7 +5341,7 @@
     "variant_title": "Default Title",
     "sku": "456",
     "price": 2199.0,
-    "stock": 21,
+    "stock": 20,
     "url": "https://www.daivik.in/products/antique-gold-green-stone-necklace-with-earrings?variant=gid://shopify/ProductVariant/44639703204062",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D0F6DCAA-B255-49C4-9863-A600A31FA66C.heic?v=1704034629"
   },
@@ -5818,7 +5809,7 @@
     "variant_title": "Default Title",
     "sku": "848",
     "price": 1999.0,
-    "stock": 14,
+    "stock": 13,
     "url": "https://www.daivik.in/products/ad-rubygreen-necklace-with-earrings?variant=gid://shopify/ProductVariant/44878478213342",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG-3942.heic?v=1710088520"
   },
@@ -20416,7 +20407,7 @@
     "variant_title": "Default Title",
     "sku": "D26308",
     "price": 1799.0,
-    "stock": 9,
+    "stock": 8,
     "url": "https://www.daivik.in/products/diwali-sale-earrings-d26308?variant=gid://shopify/ProductVariant/49155189735646",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6549.jpg?v=1791377524"
   },
@@ -21901,7 +21892,7 @@
     "variant_title": "Green",
     "sku": "D26624",
     "price": 399.0,
-    "stock": 25,
+    "stock": 24,
     "url": "https://www.daivik.in/products/diwali-sale-other-essentials-d26624?variant=gid://shopify/ProductVariant/49178382991582",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_7209.jpg?v=1791537410"
   },
@@ -23071,7 +23062,7 @@
     "variant_title": "Default Title",
     "sku": null,
     "price": 899.0,
-    "stock": 25,
+    "stock": 24,
     "url": "https://www.daivik.in/products/free-gift-diwali-sale-other-essentials-d26624?variant=gid://shopify/ProductVariant/49573842092254",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_7209_f7d84467-cd32-487e-8595-20f0c9fde8cd.jpg?v=1796235262"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": "2033",
     "price": 1699.0,
-    "stock": 4,
+    "stock": 1,
     "url": "https://www.daivik.in/products/premium-ad-green-stone-earcuff?variant=gid://shopify/ProductVariant/49784112349406",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-30E14E92-F87F-447F-B6F6-A40D0606E43D-L0-001.jpg?v=1797611648"
   },
@@ -23857,6 +23848,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/peacock-kemp-earcuffs?variant=gid://shopify/ProductVariant/40886249291929",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_1eecba09-fcd4-4213-8e6f-4fc0be7b593a.jpg?v=1629554787"
+  },
+  "gid://shopify/ProductVariant/40886454059161": {
+    "product_title": "Kemp Statement Balis",
+    "variant_title": "Default Title",
+    "sku": "826",
+    "price": 1799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/kemp-statement-balis?variant=gid://shopify/ProductVariant/40886454059161",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_9a145929-3ebd-481d-ad2a-26932ef7f69b.jpg?v=1629556026"
   },
   "gid://shopify/ProductVariant/40904754888857": {
     "product_title": "Uncut kemp Bangles",
