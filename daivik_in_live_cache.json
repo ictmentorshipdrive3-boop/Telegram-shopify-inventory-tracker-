@@ -242,15 +242,6 @@
     "url": "https://www.daivik.in/products/peacock-necklace-with-jhumkas?variant=gid://shopify/ProductVariant/34474361782425",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image.jpg?v=1591983690"
   },
-  "gid://shopify/ProductVariant/34489888637081": {
-    "product_title": "Regular Use Kemp Stone Bangles",
-    "variant_title": "2.4",
-    "sku": "262",
-    "price": 899.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/regular-use-kemp-stone-bangles?variant=gid://shopify/ProductVariant/34489888637081",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/IMG_4187.jpg?v=1590674028"
-  },
   "gid://shopify/ProductVariant/34489888669849": {
     "product_title": "Regular Use Kemp Stone Bangles",
     "variant_title": "2.6",
@@ -3919,7 +3910,7 @@
     "variant_title": "Default Title",
     "sku": "179",
     "price": 1699.0,
-    "stock": 45,
+    "stock": 44,
     "url": "https://www.daivik.in/products/ad-diamond-finish-changeable-necklace-with-changeable-earrings?variant=gid://shopify/ProductVariant/44256207110366",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_8e759e4f-1015-4fae-b41c-827d2360d8ff.heic?v=1688455550"
   },
@@ -10943,15 +10934,6 @@
     "url": "https://www.daivik.in/products/v?variant=gid://shopify/ProductVariant/46684016247006",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/B09C89B1-CD44-4D32-94AD-219004D25060.jpg?v=1746886611"
   },
-  "gid://shopify/ProductVariant/46685345841374": {
-    "product_title": "Invisible Kemp Ruby Chain with Earrings",
-    "variant_title": "Default Title",
-    "sku": "1262",
-    "price": 799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/invisible-kemp-ruby-chain-with-earrings?variant=gid://shopify/ProductVariant/46685345841374",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4EB246FF-FAA7-43D0-9CBC-1B0E0DB80847.jpg?v=1746978159"
-  },
   "gid://shopify/ProductVariant/46698157998302": {
     "product_title": "Antique Ruby green Non idol Jhumkas",
     "variant_title": "Default Title",
@@ -11623,7 +11605,7 @@
     "variant_title": "Default Title",
     "sku": "1297",
     "price": 699.0,
-    "stock": 54,
+    "stock": 53,
     "url": "https://www.daivik.in/products/floral-kemp-simple-neckalce-with-earrings?variant=gid://shopify/ProductVariant/47073163149534",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/24D0E86F-232C-4F2D-9EAA-3C2BB7A1BC4D.jpg?v=1752299638"
   },
@@ -17824,7 +17806,7 @@
     "variant_title": "Default Title",
     "sku": "1383",
     "price": 2399.0,
-    "stock": 25,
+    "stock": 24,
     "url": "https://www.daivik.in/products/classic-guttapusalu-cluster-pearl-choker-with-balis?variant=gid://shopify/ProductVariant/48161484210398",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/5EC564A7-6A67-484A-80CD-1301E50EEF41.jpg?v=1777201549"
   },
@@ -23476,7 +23458,7 @@
     "variant_title": "Default Title",
     "sku": "2032",
     "price": 1199.0,
-    "stock": 1,
+    "stock": 25,
     "url": "https://www.daivik.in/products/antique-lakshmi-openable-kada?variant=gid://shopify/ProductVariant/49710044283102",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9294.jpg?v=1797264907"
   },
@@ -23485,7 +23467,7 @@
     "variant_title": "Default Title",
     "sku": "2033",
     "price": 1699.0,
-    "stock": 1,
+    "stock": 4,
     "url": "https://www.daivik.in/products/premium-ad-green-stone-earcuff?variant=gid://shopify/ProductVariant/49784112349406",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-30E14E92-F87F-447F-B6F6-A40D0606E43D-L0-001.jpg?v=1797611648"
   },
@@ -23503,7 +23485,7 @@
     "variant_title": "Ruby",
     "sku": "2035",
     "price": 699.0,
-    "stock": 10,
+    "stock": 1,
     "url": "https://www.daivik.in/products/triple-finger-ring-in-two-colors?variant=gid://shopify/ProductVariant/49807831859422",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-4A152F02-2A9D-4A14-A984-DE7634D0457E-L0-001.jpg?v=1797783248"
   },
@@ -23587,6 +23569,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/238?variant=gid://shopify/ProductVariant/43956896530654",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/IMG_3720.jpg?v=1590312208"
+  },
+  "gid://shopify/ProductVariant/34489888637081": {
+    "product_title": "Regular Use Kemp Stone Bangles",
+    "variant_title": "2.4",
+    "sku": "262",
+    "price": 899.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/regular-use-kemp-stone-bangles?variant=gid://shopify/ProductVariant/34489888637081",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/IMG_4187.jpg?v=1590674028"
   },
   "gid://shopify/ProductVariant/35741100966041": {
     "product_title": "Lakshmi Coin Haram With Jhumkas",
@@ -30112,6 +30103,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/v?variant=gid://shopify/ProductVariant/46684016214238",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/B09C89B1-CD44-4D32-94AD-219004D25060.jpg?v=1746886611"
+  },
+  "gid://shopify/ProductVariant/46685345841374": {
+    "product_title": "Invisible Kemp Ruby Chain with Earrings",
+    "variant_title": "Default Title",
+    "sku": "1262",
+    "price": 799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/invisible-kemp-ruby-chain-with-earrings?variant=gid://shopify/ProductVariant/46685345841374",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4EB246FF-FAA7-43D0-9CBC-1B0E0DB80847.jpg?v=1746978159"
   },
   "gid://shopify/ProductVariant/46686857953502": {
     "product_title": "Simple Hipchains in 4 Style (Price for Each)",
