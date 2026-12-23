@@ -6160,7 +6160,7 @@
     "variant_title": "Default Title",
     "sku": "152",
     "price": 3499.0,
-    "stock": 8,
+    "stock": 7,
     "url": "https://www.daivik.in/products/ad-diamond-look-alike-star-necklace-with-earrings?variant=gid://shopify/ProductVariant/45217496006878",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/F5407FFE-D745-4C43-905C-150921AA87CD.jpg?v=1713450972"
   },
@@ -23444,15 +23444,6 @@
     "url": "https://www.daivik.in/products/diamond-look-alike-classic-openable-bangle?variant=gid://shopify/ProductVariant/49640330625246",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_2287.jpg?v=1796744849"
   },
-  "gid://shopify/ProductVariant/49652694352094": {
-    "product_title": "Isha Ambani Inspired Moissanite Diamond look Layered Necklace with Earrings",
-    "variant_title": "Default Title",
-    "sku": "827",
-    "price": 4299.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/isha-ambani-inspired-moissanite-diamond-look-layered-necklace-with-earrings?variant=gid://shopify/ProductVariant/49652694352094",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9172.jpg?v=1796815886"
-  },
   "gid://shopify/ProductVariant/49654157541598": {
     "product_title": "Real Look Alike Reusable Waterproof Simple Flower Hanging Droplet ( Hair Accessory)",
     "variant_title": "Default Title",
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": "209",
     "price": 8499.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/bridal-layered-green-beads-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690508361950",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9287.jpg?v=1797092002"
   },
@@ -36880,5 +36871,14 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/simple-gold-finish-hasli-necklace-with-studds?variant=gid://shopify/ProductVariant/49631312806110",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3010.jpg?v=1796661979"
+  },
+  "gid://shopify/ProductVariant/49652694352094": {
+    "product_title": "Isha Ambani Inspired Moissanite Diamond look Layered Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "827",
+    "price": 4299.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/isha-ambani-inspired-moissanite-diamond-look-layered-necklace-with-earrings?variant=gid://shopify/ProductVariant/49652694352094",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9172.jpg?v=1796815886"
   }
 }
