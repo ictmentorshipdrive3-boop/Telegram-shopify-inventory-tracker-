@@ -1952,15 +1952,6 @@
     "url": "https://www.dulhanjewels.com/products/luxury-royal-victorian-bridal-choker-and-earring-set?variant=gid://shopify/ProductVariant/50988344967474",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/172517A2-5E79-41E9-9610-90FFAA1EB5D7.jpg?v=1773824648"
   },
-  "gid://shopify/ProductVariant/50988587778354": {
-    "product_title": "Gold Inspired Reversible 2 in 1 Jadau Kundan Necklace",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 2800.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/gold-inspired-reversible-2-in-1-jadau-kundan-necklace?variant=gid://shopify/ProductVariant/50988587778354",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/F1EA6F63-1858-430D-87D5-DCFEB26C62C7.jpg?v=1788439955"
-  },
   "gid://shopify/ProductVariant/50992808034610": {
     "product_title": "Guttapusalu Ricepearl Champasaralu Ear Chain",
     "variant_title": "Default Title",
@@ -4706,15 +4697,6 @@
     "url": "https://www.dulhanjewels.com/products/elegant-jadau-kundan-beads-choker-with-earrings?variant=gid://shopify/ProductVariant/68910072463666",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5584.jpg?v=1796823745"
   },
-  "gid://shopify/ProductVariant/68910078624050": {
-    "product_title": "Ruby Jhumki Earrings With Emerald Drops",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 2500.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/ruby-jhumki-earrings-with-emerald-drops?variant=gid://shopify/ProductVariant/68910078624050",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5708.jpg?v=1796899854"
-  },
   "gid://shopify/ProductVariant/68917101461810": {
     "product_title": "Bridal Jadau Kundan Jhumki Earrings With Strawberry Beads",
     "variant_title": "Default Title",
@@ -4741,15 +4723,6 @@
     "stock": 1,
     "url": "https://www.dulhanjewels.com/products/designer-jadau-kundan-locket-with-green-drops?variant=gid://shopify/ProductVariant/68917170340146",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5674.jpg?v=1796888004"
-  },
-  "gid://shopify/ProductVariant/68917191672114": {
-    "product_title": "Elegant Jadau Kundan Jali Necklace",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 2050.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/elegant-jadau-kundan-jali-necklace?variant=gid://shopify/ProductVariant/68917191672114",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5574.jpg?v=1796882786"
   },
   "gid://shopify/ProductVariant/68917200978226": {
     "product_title": "Simple Polki Short Necklace With Green Drops",
@@ -5858,6 +5831,15 @@
     "url": "https://www.dulhanjewels.com/products/stunning-beads-mala-with-cz-side-lockets?variant=gid://shopify/ProductVariant/50909584097586",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/C53767EE-A58F-4AF7-8959-1BD031710A30.jpg?v=1771078119"
   },
+  "gid://shopify/ProductVariant/50988587778354": {
+    "product_title": "Gold Inspired Reversible 2 in 1 Jadau Kundan Necklace",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 2800.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/gold-inspired-reversible-2-in-1-jadau-kundan-necklace?variant=gid://shopify/ProductVariant/50988587778354",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/F1EA6F63-1858-430D-87D5-DCFEB26C62C7.jpg?v=1788439955"
+  },
   "gid://shopify/ProductVariant/51016377205042": {
     "product_title": "Jadau kundan Jalebi Necklace With Pearls And Green Bead Hangings",
     "variant_title": "White",
@@ -5920,5 +5902,23 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/swarovski-pearl-triple-layer-jadau-kundan-long-necklace?variant=gid://shopify/ProductVariant/68909821886770",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5601.jpg?v=1796822049"
+  },
+  "gid://shopify/ProductVariant/68910078624050": {
+    "product_title": "Ruby Jhumki Earrings With Emerald Drops",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 2500.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/ruby-jhumki-earrings-with-emerald-drops?variant=gid://shopify/ProductVariant/68910078624050",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5708.jpg?v=1796899854"
+  },
+  "gid://shopify/ProductVariant/68917191672114": {
+    "product_title": "Elegant Jadau Kundan Jali Necklace",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 2050.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/elegant-jadau-kundan-jali-necklace?variant=gid://shopify/ProductVariant/68917191672114",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5574.jpg?v=1796882786"
   }
 }
