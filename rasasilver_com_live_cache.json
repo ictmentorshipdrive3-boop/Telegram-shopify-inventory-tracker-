@@ -184,7 +184,7 @@
     "variant_title": "Default Title",
     "sku": "R1526",
     "price": 2890.0,
-    "stock": 7,
+    "stock": 6,
     "url": "https://www.rasasilver.com/products/kundan-nath?variant=gid://shopify/ProductVariant/49855900451113",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/1-34_d498d6ad-5c3a-4fdf-b147-520b19be8a5a.jpg?v=1739427458"
   },
@@ -3112,15 +3112,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/moissence-vilasa-short-necklace?variant=gid://shopify/ProductVariant/50976199934249",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_15_Sept2151_resized.jpg?v=1758609130"
-  },
-  "gid://shopify/ProductVariant/50980331356457": {
-    "product_title": "Arunodaya Stud Earrings",
-    "variant_title": "Default Title",
-    "sku": "R6107",
-    "price": 9690.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/arunodaya-stud?variant=gid://shopify/ProductVariant/50980331356457",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_15_Sept2102.jpg?v=1759213337"
   },
   "gid://shopify/ProductVariant/51072148341033": {
     "product_title": "Florette Hearts Bracelet",
@@ -14575,7 +14566,7 @@
     "variant_title": "Default Title",
     "sku": "R31497",
     "price": 4250.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.rasasilver.com/products/panna-moti-stone-danglers?variant=gid://shopify/ProductVariant/53296661889321",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_25Jun2365_resized.jpg?v=1784354782"
   },
@@ -22480,6 +22471,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/shahi-tota-choker?variant=gid://shopify/ProductVariant/50978444247337",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_15_Sept2185_resized.jpg?v=1758608892"
+  },
+  "gid://shopify/ProductVariant/50980331356457": {
+    "product_title": "Arunodaya Stud Earrings",
+    "variant_title": "Default Title",
+    "sku": "R6107",
+    "price": 9690.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/arunodaya-stud?variant=gid://shopify/ProductVariant/50980331356457",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_15_Sept2102.jpg?v=1759213337"
   },
   "gid://shopify/ProductVariant/51056018784553": {
     "product_title": "Manohara Stud Earrings",
