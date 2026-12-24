@@ -2915,15 +2915,6 @@
     "url": "https://www.theamethyststore.com/products/shimmer-victorian-studs?variant=gid://shopify/ProductVariant/43661771571427",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-106-4031.jpg?v=1674040500"
   },
-  "gid://shopify/ProductVariant/43666817843427": {
-    "product_title": "Blaze Stone Drops",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-4049",
-    "price": 7536.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/blaze-stone-drops?variant=gid://shopify/ProductVariant/43666817843427",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-106-4049.jpg?v=1674202346"
-  },
   "gid://shopify/ProductVariant/43670594519267": {
     "product_title": "Ashritha Nagas Choker",
     "variant_title": "Default Title",
@@ -14745,7 +14736,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -78808,7 +78799,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-17765",
     "price": 22844.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/hasli-reversible-necklace-3?variant=gid://shopify/ProductVariant/49674911711459",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17765.jpg?v=1788615322"
   },
@@ -98221,7 +98212,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-19417",
     "price": 10900.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.theamethyststore.com/products/sacred-majesty-hasli-short-necklace?variant=gid://shopify/ProductVariant/68566476226787",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19417.jpg?v=1794566949"
   },
@@ -118916,6 +118907,33 @@
     "url": "https://www.theamethyststore.com/products/patrimony-moissanite-maangtikka?variant=gid://shopify/ProductVariant/69535409111267",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-2721.jpg?v=1798110666"
   },
+  "gid://shopify/ProductVariant/69535414812899": {
+    "product_title": "Luxurious Nagas Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20546",
+    "price": 13787.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/luxurious-nagas-short-necklace-4?variant=gid://shopify/ProductVariant/69535414812899",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20546.jpg?v=1798110829"
+  },
+  "gid://shopify/ProductVariant/69535426740451": {
+    "product_title": "Perennial Moissanite Brooch Pin",
+    "variant_title": "Default Title",
+    "sku": "AMS-121-0242",
+    "price": 20300.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/perennial-moissanite-brooch-pin?variant=gid://shopify/ProductVariant/69535426740451",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-121-0242.jpg?v=1798111170"
+  },
+  "gid://shopify/ProductVariant/69535440339171": {
+    "product_title": "Graceful Nagas Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20547",
+    "price": 13202.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/graceful-nagas-short-necklace-2?variant=gid://shopify/ProductVariant/69535440339171",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20547.jpg?v=1798111373"
+  },
   "gid://shopify/ProductVariant/43321327845603": {
     "product_title": "Vivian Jada Billa",
     "variant_title": "Default Title",
@@ -118933,6 +118951,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/aarina-stone-earrings?variant=gid://shopify/ProductVariant/43616595280099",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-106-3798.jpg?v=1671780348"
+  },
+  "gid://shopify/ProductVariant/43666817843427": {
+    "product_title": "Blaze Stone Drops",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-4049",
+    "price": 7536.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/blaze-stone-drops?variant=gid://shopify/ProductVariant/43666817843427",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-106-4049.jpg?v=1674202346"
   },
   "gid://shopify/ProductVariant/43691523211491": {
     "product_title": "Kiyara Nose Pin",
