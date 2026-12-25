@@ -23377,7 +23377,7 @@
     "variant_title": "Default Title",
     "sku": "303",
     "price": 499.0,
-    "stock": 34,
+    "stock": 33,
     "url": "https://www.daivik.in/products/ad-pendant-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690774765790",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9284.jpg?v=1797094779"
   },
@@ -23449,7 +23449,7 @@
     "variant_title": "Default Title",
     "sku": "2037",
     "price": 499.0,
-    "stock": 38,
+    "stock": 37,
     "url": "https://www.daivik.in/products/kids-adult-2-in-1-antique-jhumkas?variant=gid://shopify/ProductVariant/49832022278366",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9785.jpg?v=1797956751"
   },
@@ -23467,9 +23467,18 @@
     "variant_title": "Default Title",
     "sku": "2038",
     "price": 2399.0,
-    "stock": 1,
+    "stock": 10,
     "url": "https://www.daivik.in/products/kids-lakshmi-antique-hipbelt?variant=gid://shopify/ProductVariant/49861971378398",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9869.jpg?v=1798128740"
+  },
+  "gid://shopify/ProductVariant/49869316522206": {
+    "product_title": "Simple Pearl Choker / Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 499.0,
+    "stock": 1,
+    "url": "https://www.daivik.in/products/simple-pearl-choker-necklace-with-earrings?variant=gid://shopify/ProductVariant/49869316522206",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0019.jpg?v=1798217059"
   },
   "gid://shopify/ProductVariant/44177048076510": {
     "product_title": "Tribal Kemp Dangles",
