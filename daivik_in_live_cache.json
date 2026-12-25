@@ -1444,7 +1444,7 @@
     "variant_title": "Default Title",
     "sku": "909",
     "price": 1099.0,
-    "stock": 37,
+    "stock": 36,
     "url": "https://www.daivik.in/products/simple-kemp-studs-in-2-variants?variant=gid://shopify/ProductVariant/41359794864281",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_858e6c74-1aac-4152-b929-262cb3e584d2.jpg?v=1634309760"
   },
@@ -10093,7 +10093,7 @@
     "variant_title": "Default Title",
     "sku": "1571",
     "price": 1899.0,
-    "stock": 40,
+    "stock": 39,
     "url": "https://www.daivik.in/products/diamond-look-alike-hipchain?variant=gid://shopify/ProductVariant/46352106225886",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/652A82F5-2F82-426D-BD67-D13793D5597F.jpg?v=1741621131"
   },
@@ -19354,7 +19354,7 @@
     "variant_title": "3",
     "sku": "1952",
     "price": 599.0,
-    "stock": 56,
+    "stock": 55,
     "url": "https://www.daivik.in/products/simple-thin-hipchain-in-3-variants-price-for-each?variant=gid://shopify/ProductVariant/48632739102942",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_1564_23be5796-b199-4b04-937d-77f96fe88e88.jpg?v=1787586721"
   },
@@ -22598,21 +22598,12 @@
     "url": "https://www.daivik.in/products/guttapusalu-balaji-long-haram-and-choker-with-earrings-copy?variant=gid://shopify/ProductVariant/49387603165406",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8497.jpg?v=1794242919"
   },
-  "gid://shopify/ProductVariant/49396528611550": {
-    "product_title": "Ghungroo beads Flexible Kada (Freesize)",
-    "variant_title": "Default Title",
-    "sku": "2014",
-    "price": 1399.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/ghungroo-beads-flexible-kada-freesize?variant=gid://shopify/ProductVariant/49396528611550",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5683.jpg?v=1794326331"
-  },
   "gid://shopify/ProductVariant/49428003848414": {
     "product_title": "AD Droplet Earrings",
     "variant_title": "Default Title",
     "sku": "2015",
     "price": 499.0,
-    "stock": 28,
+    "stock": 26,
     "url": "https://www.daivik.in/products/ad-droplet-earrings?variant=gid://shopify/ProductVariant/49428003848414",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-BC294F45-13B3-4C08-8361-0016035795E5-L0-001.jpg?v=1794500826"
   },
@@ -23422,7 +23413,7 @@
     "variant_title": "Ruby",
     "sku": "2035",
     "price": 699.0,
-    "stock": 9,
+    "stock": 8,
     "url": "https://www.daivik.in/products/triple-finger-ring-in-two-colors?variant=gid://shopify/ProductVariant/49807831859422",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-4A152F02-2A9D-4A14-A984-DE7634D0457E-L0-001.jpg?v=1797783248"
   },
@@ -36844,6 +36835,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/jathi-x-green-kundan-lotus-artificial-flower-hair-accessory?variant=gid://shopify/ProductVariant/49374930075870",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_83492.jpg?v=1793300707"
+  },
+  "gid://shopify/ProductVariant/49396528611550": {
+    "product_title": "Ghungroo beads Flexible Kada (Freesize)",
+    "variant_title": "Default Title",
+    "sku": "2014",
+    "price": 1399.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/ghungroo-beads-flexible-kada-freesize?variant=gid://shopify/ProductVariant/49396528611550",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_5683.jpg?v=1794326331"
   },
   "gid://shopify/ProductVariant/49477109383390": {
     "product_title": "Asthapelu Ghungroo Beads Pearl Choker with Earrings",
