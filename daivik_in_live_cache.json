@@ -391,7 +391,7 @@
     "variant_title": "2.6",
     "sku": "313",
     "price": 999.0,
-    "stock": 24,
+    "stock": 23,
     "url": "https://www.daivik.in/products/navarathna-ad-bangles-set-of-2?variant=gid://shopify/ProductVariant/35100284190873",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/navarathna-ad-bangles-set-of-2-725.jpg?v=1594804131"
   },
@@ -760,7 +760,7 @@
     "variant_title": "Default Title",
     "sku": "604",
     "price": 1399.0,
-    "stock": 21,
+    "stock": 19,
     "url": "https://www.daivik.in/products/ad-peacock-jhumkas-1?variant=gid://shopify/ProductVariant/38058936402073",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/ad-peacock-jhumkas-earrings-269.jpg?v=1613143353"
   },
@@ -1177,15 +1177,6 @@
     "stock": 56,
     "url": "https://www.daivik.in/products/kundan-kemp-choker-with-earrings?variant=gid://shopify/ProductVariant/40639641518233",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_082aedf5-768b-4631-9e85-d89d0432504d.jpg?v=1627053373"
-  },
-  "gid://shopify/ProductVariant/40650199662745": {
-    "product_title": "AD choker with Balis",
-    "variant_title": "Default Title",
-    "sku": "789",
-    "price": 1999.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/ad-choker-with-balis?variant=gid://shopify/ProductVariant/40650199662745",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_271591e0-874e-40de-88c6-fc35c4b0f7d5.jpg?v=1627207084"
   },
   "gid://shopify/ProductVariant/40668971073689": {
     "product_title": "Big and Long Cluster pearl Jhumkas",
@@ -3577,7 +3568,7 @@
     "variant_title": "Default Title",
     "sku": "106",
     "price": 799.0,
-    "stock": 12,
+    "stock": 11,
     "url": "https://www.daivik.in/products/ad-changeable-studs?variant=gid://shopify/ProductVariant/44192837632222",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_08e4ed6b-ba61-47e9-b771-865e36387862.heic?v=1684327210"
   },
@@ -20317,7 +20308,7 @@
     "variant_title": "Default Title",
     "sku": "D26306",
     "price": 1099.0,
-    "stock": 11,
+    "stock": 10,
     "url": "https://www.daivik.in/products/diwali-sale-earrings-d26306?variant=gid://shopify/ProductVariant/49155189244126",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_65432.jpg?v=1791377523"
   },
@@ -23386,7 +23377,7 @@
     "variant_title": "Default Title",
     "sku": "303",
     "price": 499.0,
-    "stock": 39,
+    "stock": 37,
     "url": "https://www.daivik.in/products/ad-pendant-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690774765790",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9284.jpg?v=1797094779"
   },
@@ -23776,6 +23767,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/ad-flower-anklets?variant=gid://shopify/ProductVariant/40371317997721",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_cd07e6f1-9e8f-4c5b-9ca2-d9d18620bb09.jpg?v=1624115583"
+  },
+  "gid://shopify/ProductVariant/40650199662745": {
+    "product_title": "AD choker with Balis",
+    "variant_title": "Default Title",
+    "sku": "789",
+    "price": 1999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/ad-choker-with-balis?variant=gid://shopify/ProductVariant/40650199662745",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_271591e0-874e-40de-88c6-fc35c4b0f7d5.jpg?v=1627207084"
   },
   "gid://shopify/ProductVariant/40705655144601": {
     "product_title": "Uncut kemp long haram with earrings",
