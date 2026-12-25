@@ -3370,7 +3370,7 @@
     "variant_title": "Default Title",
     "sku": "51",
     "price": 1299.0,
-    "stock": 14,
+    "stock": 13,
     "url": "https://www.daivik.in/products/a-18?variant=gid://shopify/ProductVariant/44091056062686",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_58993e3f-e76b-448c-99e2-c5f169092d53.heic?v=1679324285"
   },
@@ -9859,7 +9859,7 @@
     "variant_title": "Green",
     "sku": "1229",
     "price": 1399.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.daivik.in/products/hasli-ad-necklace-with-earrings-in-2-colors?variant=gid://shopify/ProductVariant/46308331061470",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/4C9C4178-0BAA-48EE-8287-B254E8847B5B.jpg?v=1740238481"
   },
@@ -21940,15 +21940,6 @@
     "stock": 19,
     "url": "https://www.daivik.in/products/diwali-sale-anklets-d26701?variant=gid://shopify/ProductVariant/49178383778014",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_7250.jpg?v=1791538002"
-  },
-  "gid://shopify/ProductVariant/49178383909086": {
-    "product_title": "Diwali Sale Anklets D26704",
-    "variant_title": "Default Title",
-    "sku": "D26704",
-    "price": 399.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/diwali-sale-anklets-d26704?variant=gid://shopify/ProductVariant/49178383909086",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_72562.jpg?v=1791538010"
   },
   "gid://shopify/ProductVariant/49178384171230": {
     "product_title": "Diwali Sale Hipbelt D26801",
@@ -36385,6 +36376,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/diwali-sale-anklets-reversible-d26703?variant=gid://shopify/ProductVariant/49178383843550",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_72542.jpg?v=1791538009"
+  },
+  "gid://shopify/ProductVariant/49178383909086": {
+    "product_title": "Diwali Sale Anklets D26704",
+    "variant_title": "Default Title",
+    "sku": "D26704",
+    "price": 399.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/diwali-sale-anklets-d26704?variant=gid://shopify/ProductVariant/49178383909086",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_72562.jpg?v=1791538010"
   },
   "gid://shopify/ProductVariant/49178383941854": {
     "product_title": "Diwali Sale Anklets D26705",
