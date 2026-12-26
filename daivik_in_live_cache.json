@@ -4162,7 +4162,7 @@
     "variant_title": "Ruby",
     "sku": "364",
     "price": 999.0,
-    "stock": 20,
+    "stock": 19,
     "url": "https://www.daivik.in/products/untitled-aug24_21-15?variant=gid://shopify/ProductVariant/44403892420830",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D1221F9B-4B46-4FCA-A426-121C0CBF2979.jpg?v=1697109021"
   },
@@ -17702,15 +17702,6 @@
     "url": "https://www.daivik.in/products/kemp-jhumkas-with-kemp-mattal?variant=gid://shopify/ProductVariant/48143141667038",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/2049B20A-0E46-4E07-B91C-71BFC1D59A54.jpg?v=1776858167"
   },
-  "gid://shopify/ProductVariant/48161483948254": {
-    "product_title": "Pure kemp Jadau Half Moon Necklace with Balis",
-    "variant_title": "Default Title",
-    "sku": "1381",
-    "price": 3799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/pure-kemp-jadau-half-moon-necklace-with-balis?variant=gid://shopify/ProductVariant/48161483948254",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/E5500EFA-0A3D-456D-A453-D99AA25EEDAA.jpg?v=1777201462"
-  },
   "gid://shopify/ProductVariant/48161484013790": {
     "product_title": "Classic Victorian Green Beads Peacock choker with Balis",
     "variant_title": "Default Title",
@@ -18841,7 +18832,7 @@
     "variant_title": "Default Title",
     "sku": "1928",
     "price": 1299.0,
-    "stock": 49,
+    "stock": 48,
     "url": "https://www.daivik.in/products/pure-kemp-brass-peacock-earrings?variant=gid://shopify/ProductVariant/48437113323742",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/033A8BB0-263B-4247-A31C-E547D26FA86C.jpg?v=1784111034"
   },
@@ -22585,7 +22576,7 @@
     "variant_title": "Default Title",
     "sku": "2015",
     "price": 499.0,
-    "stock": 23,
+    "stock": 22,
     "url": "https://www.daivik.in/products/ad-droplet-earrings?variant=gid://shopify/ProductVariant/49428003848414",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-BC294F45-13B3-4C08-8361-0016035795E5-L0-001.jpg?v=1794500826"
   },
@@ -23485,7 +23476,7 @@
     "variant_title": "2.6",
     "sku": "2039",
     "price": 1699.0,
-    "stock": 1,
+    "stock": 10,
     "url": "https://www.daivik.in/products/white?variant=gid://shopify/ProductVariant/49881388744926",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9838.jpg?v=1798301851"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "2.8",
     "sku": "2039",
     "price": 1699.0,
-    "stock": 10,
+    "stock": 1,
     "url": "https://www.daivik.in/products/white?variant=gid://shopify/ProductVariant/49881388777694",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9838.jpg?v=1798301851"
   },
@@ -33406,6 +33397,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/pure-kemp-jadau-hair-accessories-jadabillai-mattal?variant=gid://shopify/ProductVariant/48156921692382",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/38C93767-2505-41BA-9D79-70416296C8E3.jpg?v=1777045436"
+  },
+  "gid://shopify/ProductVariant/48161483948254": {
+    "product_title": "Pure kemp Jadau Half Moon Necklace with Balis",
+    "variant_title": "Default Title",
+    "sku": "1381",
+    "price": 3799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/pure-kemp-jadau-half-moon-necklace-with-balis?variant=gid://shopify/ProductVariant/48161483948254",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/E5500EFA-0A3D-456D-A453-D99AA25EEDAA.jpg?v=1777201462"
   },
   "gid://shopify/ProductVariant/48161484308702": {
     "product_title": "Antique kemp Flower Mesh Bracelet/Kada",
