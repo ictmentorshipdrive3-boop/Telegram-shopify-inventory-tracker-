@@ -6961,7 +6961,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-105-0477",
     "price": 5200.0,
-    "stock": 36,
+    "stock": 35,
     "url": "https://www.theamethyststore.com/products/single-layer-mangalsutra-chain?variant=gid://shopify/ProductVariant/45108464386275",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-0477_jpg.jpg?v=1775542621"
   },
@@ -14736,7 +14736,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 27400.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -101843,15 +101843,6 @@
     "url": "https://www.theamethyststore.com/products/vamikaa-kundan-studs?variant=gid://shopify/ProductVariant/68879613231331",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16721.jpg?v=1795173116"
   },
-  "gid://shopify/ProductVariant/68879614247139": {
-    "product_title": "Tejas Radiance Nagas Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-5588",
-    "price": 7302.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/tejas-radiance-nagas-pendant?variant=gid://shopify/ProductVariant/68879614247139",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5588.jpg?v=1795173194"
-  },
   "gid://shopify/ProductVariant/68879658516707": {
     "product_title": "Brindha Kundan Jadabilla",
     "variant_title": "Suriyan",
@@ -102145,7 +102136,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-105-2485",
     "price": 20700.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/heavenly-bliss-avikam-chain?variant=gid://shopify/ProductVariant/68884945076451",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-2485.jpg?v=1795253126"
   },
@@ -104692,7 +104683,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-104-6166",
     "price": 7474.0,
-    "stock": 6,
+    "stock": 5,
     "url": "https://www.theamethyststore.com/products/majestic-aura-nagas-pendant?variant=gid://shopify/ProductVariant/68983083958499",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6166.jpg?v=1795933079"
   },
@@ -119420,15 +119411,6 @@
     "url": "https://www.theamethyststore.com/products/majestic-hasli-necklace?variant=gid://shopify/ProductVariant/69575979532515",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-21415.jpg?v=1798270962"
   },
-  "gid://shopify/ProductVariant/69576071971043": {
-    "product_title": "Elite  Hasli Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-21416",
-    "price": 10900.0,
-    "stock": 2,
-    "url": "https://www.theamethyststore.com/products/elite-hasli-necklace?variant=gid://shopify/ProductVariant/69576071971043",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-21416.jpg?v=1798271410"
-  },
   "gid://shopify/ProductVariant/69576075542755": {
     "product_title": "Eccentric Nagas Short Necklace Set",
     "variant_title": "Default Title",
@@ -119545,6 +119527,15 @@
     "stock": 3,
     "url": "https://www.theamethyststore.com/products/divine-ornament-nagas-short-necklace-set?variant=gid://shopify/ProductVariant/69576426815715",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20375.jpg?v=1798273803"
+  },
+  "gid://shopify/ProductVariant/69576444346595": {
+    "product_title": "Ethereal  Nagas Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6411",
+    "price": 16186.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/ethereal-nagas-pendant?variant=gid://shopify/ProductVariant/69576444346595",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6411.jpg?v=1798277942"
   },
   "gid://shopify/ProductVariant/43321327845603": {
     "product_title": "Vivian Jada Billa",
@@ -120661,6 +120652,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/captivating-nagas-studs-1?variant=gid://shopify/ProductVariant/68856812273891",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16749.jpg?v=1795007710"
+  },
+  "gid://shopify/ProductVariant/68879614247139": {
+    "product_title": "Tejas Radiance Nagas Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-5588",
+    "price": 7302.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/tejas-radiance-nagas-pendant?variant=gid://shopify/ProductVariant/68879614247139",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5588.jpg?v=1795173194"
   },
   "gid://shopify/ProductVariant/68899805593827": {
     "product_title": "Meritorious Stone Mugappu Chain",
