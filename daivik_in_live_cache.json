@@ -2875,7 +2875,7 @@
     "variant_title": "2.8",
     "sku": "322",
     "price": 999.0,
-    "stock": 12,
+    "stock": 11,
     "url": "https://www.daivik.in/products/lakshmi-brass-bangles?variant=gid://shopify/ProductVariant/43531411128542",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_1d0b38d2-e247-4c9e-bd17-4ada9d3aa425.heic?v=1665809545"
   },
@@ -3973,7 +3973,7 @@
     "variant_title": "Default Title",
     "sku": "212",
     "price": 1999.0,
-    "stock": 20,
+    "stock": 19,
     "url": "https://www.daivik.in/products/ad-peacock-pearl-long-haram-with-earrings?variant=gid://shopify/ProductVariant/44274500862174",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_5dbce46e-8e3e-457f-ad75-d280adfff07e.heic?v=1689774331"
   },
@@ -4252,7 +4252,7 @@
     "variant_title": "2.8",
     "sku": "689",
     "price": 699.0,
-    "stock": 16,
+    "stock": 15,
     "url": "https://www.daivik.in/products/ad-white-stone-bangles-price-for-a-pair?variant=gid://shopify/ProductVariant/44353752858846",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/64F79EF9-7649-46DF-8E6B-0A53C1F7DF7C.jpg?v=1695138280"
   },
@@ -10961,15 +10961,6 @@
     "url": "https://www.daivik.in/products/ad-lakshmi-mesh-necklace-with-earrings?variant=gid://shopify/ProductVariant/46814082760926",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/D0AB7BA8-7F53-4FEE-A85B-C17BD0205AC3.jpg?v=1747925195"
   },
-  "gid://shopify/ProductVariant/46814149083358": {
-    "product_title": "Ruby Green Pendant Mesh Necklace with Earrings",
-    "variant_title": "Default Title",
-    "sku": "1268",
-    "price": 999.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/ruby-green-pendant-mesh-necklace-with-earrings?variant=gid://shopify/ProductVariant/46814149083358",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/2A4A53B2-26B7-4F04-B7FD-48840E897910.jpg?v=1747925195"
-  },
   "gid://shopify/ProductVariant/46836469399774": {
     "product_title": "Kundan AD Necklace with Earrings in 4 Colors (Price for Each)",
     "variant_title": "Purple",
@@ -11920,7 +11911,7 @@
     "variant_title": "Golden",
     "sku": "1645",
     "price": 1699.0,
-    "stock": 9,
+    "stock": 8,
     "url": "https://www.daivik.in/products/three-line-jhumki-mattals-in-two-colors-price-for-each-pair?variant=gid://shopify/ProductVariant/47401490055390",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/5030E263-2EF4-4542-BB04-1C102740B5AD.jpg?v=1754565016"
   },
@@ -21379,7 +21370,7 @@
     "variant_title": "2.8",
     "sku": "D26511",
     "price": 649.0,
-    "stock": 24,
+    "stock": 23,
     "url": "https://www.daivik.in/products/diwali-sale-bangles-d26511?variant=gid://shopify/ProductVariant/49178380632286",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_70632.jpg?v=1791535674"
   },
@@ -30220,6 +30211,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/designer-jada-billa-in-4-variants-price-for-each?variant=gid://shopify/ProductVariant/46718109548766",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/5591B1A7-B8DE-43F9-827E-46405C664F04.jpg?v=1747581595"
+  },
+  "gid://shopify/ProductVariant/46814149083358": {
+    "product_title": "Ruby Green Pendant Mesh Necklace with Earrings",
+    "variant_title": "Default Title",
+    "sku": "1268",
+    "price": 999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/ruby-green-pendant-mesh-necklace-with-earrings?variant=gid://shopify/ProductVariant/46814149083358",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/2A4A53B2-26B7-4F04-B7FD-48840E897910.jpg?v=1747925195"
   },
   "gid://shopify/ProductVariant/46836469432542": {
     "product_title": "Kundan AD Necklace with Earrings in 4 Colors (Price for Each)",
