@@ -4634,15 +4634,6 @@
     "url": "https://www.theamethyststore.com/products/shrinika-earring?variant=gid://shopify/ProductVariant/44009603596515",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-4953.jpg?v=1695723793"
   },
-  "gid://shopify/ProductVariant/44009620111587": {
-    "product_title": "Vishwana Victorian Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-4932",
-    "price": 99800.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/vishwana-victorian-necklace?variant=gid://shopify/ProductVariant/44009620111587",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-4932.jpg?v=1695724373"
-  },
   "gid://shopify/ProductVariant/44009650553059": {
     "product_title": "Priciana Kundan Jhumkas",
     "variant_title": "Default Title",
@@ -14727,7 +14718,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -119644,6 +119635,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/fish-hook-back-chain?variant=gid://shopify/ProductVariant/49681965383907",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/1_21dbdd2e-d30a-4019-816f-52833d641d9a.jpg?v=1693456844"
+  },
+  "gid://shopify/ProductVariant/44009620111587": {
+    "product_title": "Vishwana Victorian Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-4932",
+    "price": 99800.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/vishwana-victorian-necklace?variant=gid://shopify/ProductVariant/44009620111587",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-4932.jpg?v=1695724373"
   },
   "gid://shopify/ProductVariant/44404924874979": {
     "product_title": "Dhiya Studs",
