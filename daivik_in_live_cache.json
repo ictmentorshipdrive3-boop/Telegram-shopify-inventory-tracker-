@@ -10795,7 +10795,7 @@
     "variant_title": "Default Title",
     "sku": "1258",
     "price": 799.0,
-    "stock": 18,
+    "stock": 17,
     "url": "https://www.daivik.in/products/half-moon-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/46675256312030",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/F4136161-FB12-4394-8EDD-72E3FE92901F.jpg?v=1746545689"
   },
@@ -19745,15 +19745,6 @@
     "url": "https://www.daivik.in/products/pure-kemp-brass-jadau-kasumala?variant=gid://shopify/ProductVariant/49143563256030",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/91F1ED0D-73B9-4842-A2B4-A2DE2B57548B.jpg?v=1790941865"
   },
-  "gid://shopify/ProductVariant/49143567089886": {
-    "product_title": "Pure kemp Brass Jadau Necklace",
-    "variant_title": "Default Title",
-    "sku": "1404",
-    "price": 4999.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/pure-kemp-brass-jadau-necklace?variant=gid://shopify/ProductVariant/49143567089886",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/6A0C5C71-7406-434C-83B0-315121AE8E88.jpg?v=1790942003"
-  },
   "gid://shopify/ProductVariant/49144011391198": {
     "product_title": "Diamond look alike Classic Bangle Combo (Price for Both Hands)",
     "variant_title": "2.4",
@@ -23485,7 +23476,7 @@
     "variant_title": "2.4",
     "sku": "2040",
     "price": 1699.0,
-    "stock": 1,
+    "stock": 10,
     "url": "https://www.daivik.in/products/ad-green-bangles-price-for-4-pcs?variant=gid://shopify/ProductVariant/49881392644318",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9834.jpg?v=1798301986"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "2.6",
     "sku": "2040",
     "price": 1699.0,
-    "stock": 10,
+    "stock": 1,
     "url": "https://www.daivik.in/products/ad-green-bangles-price-for-4-pcs?variant=gid://shopify/ProductVariant/49881392677086",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9834.jpg?v=1798301986"
   },
@@ -34162,6 +34153,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/pure-kemp-jadau-short-long-haram?variant=gid://shopify/ProductVariant/49143560929502",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/CA82D750-81D8-4ABB-A050-785FDE0C2AF1.jpg?v=1790941715"
+  },
+  "gid://shopify/ProductVariant/49143567089886": {
+    "product_title": "Pure kemp Brass Jadau Necklace",
+    "variant_title": "Default Title",
+    "sku": "1404",
+    "price": 4999.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/pure-kemp-brass-jadau-necklace?variant=gid://shopify/ProductVariant/49143567089886",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/6A0C5C71-7406-434C-83B0-315121AE8E88.jpg?v=1790942003"
   },
   "gid://shopify/ProductVariant/49144011423966": {
     "product_title": "Diamond look alike Classic Bangle Combo (Price for Both Hands)",
