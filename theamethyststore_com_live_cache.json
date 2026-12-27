@@ -14736,7 +14736,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -68093,15 +68093,6 @@
     "url": "https://www.theamethyststore.com/products/stone-ring-48?variant=gid://shopify/ProductVariant/49504316850403",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2199.jpg?v=1785996971"
   },
-  "gid://shopify/ProductVariant/49504332218595": {
-    "product_title": "Jashvika Stone Ring",
-    "variant_title": "Default Title",
-    "sku": "AMS-101-2210",
-    "price": 2787.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/stone-ring-54?variant=gid://shopify/ProductVariant/49504332218595",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2210.jpg?v=1785997841"
-  },
   "gid://shopify/ProductVariant/49504333234403": {
     "product_title": "Shrisha Stone Ring",
     "variant_title": "Default Title",
@@ -119537,6 +119528,15 @@
     "url": "https://www.theamethyststore.com/products/celestial-bliss-stone-pendant?variant=gid://shopify/ProductVariant/69586641944803",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6406.jpg?v=1798351469"
   },
+  "gid://shopify/ProductVariant/69586694144227": {
+    "product_title": "Avian Allure Stone Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6420",
+    "price": 5498.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/avian-allure-stone-pendant?variant=gid://shopify/ProductVariant/69586694144227",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6420.jpg?v=1798352037"
+  },
   "gid://shopify/ProductVariant/43321327845603": {
     "product_title": "Vivian Jada Billa",
     "variant_title": "Default Title",
@@ -120247,6 +120247,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/gorgeous-pakshi-short-necklace-set-2?variant=gid://shopify/ProductVariant/49502377214179",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17002.jpg?v=1785935300"
+  },
+  "gid://shopify/ProductVariant/49504332218595": {
+    "product_title": "Jashvika Stone Ring",
+    "variant_title": "Default Title",
+    "sku": "AMS-101-2210",
+    "price": 2787.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/stone-ring-54?variant=gid://shopify/ProductVariant/49504332218595",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2210.jpg?v=1785997841"
   },
   "gid://shopify/ProductVariant/49504870334691": {
     "product_title": "Zyvinka Attigai Necklace",
