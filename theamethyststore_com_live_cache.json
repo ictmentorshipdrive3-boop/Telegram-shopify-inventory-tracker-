@@ -2974,7 +2974,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-4107",
     "price": 14777.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/mahika-earrings?variant=gid://shopify/ProductVariant/43676862841059",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-4107_2226eecc-735c-4f2b-95f2-3f7abf60b0db.jpg?v=1759639781"
   },
@@ -15124,7 +15124,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-8930",
     "price": 41954.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/zara-kundan-choker?variant=gid://shopify/ProductVariant/46271850184931",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-8930.jpg?v=1744891280"
   },
@@ -25906,7 +25906,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-10106",
     "price": 12600.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.theamethyststore.com/products/shrisha-kundan-studs?variant=gid://shopify/ProductVariant/47079393296611",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-10106.jpg?v=1756636470"
   },
@@ -26251,15 +26251,6 @@
     "stock": 2,
     "url": "https://www.theamethyststore.com/products/charming-kundan-short-necklace-set?variant=gid://shopify/ProductVariant/47081624764643",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-11300_2541c6be-e855-4f2a-9336-38f6483ff8f5.jpg?v=1775029828"
-  },
-  "gid://shopify/ProductVariant/47081641902307": {
-    "product_title": "Vikrama Long Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-11306",
-    "price": 29400.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/vikrama-long-necklace?variant=gid://shopify/ProductVariant/47081641902307",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-11306.jpg?v=1756724792"
   },
   "gid://shopify/ProductVariant/47081665757411": {
     "product_title": "Sparkle Charm Necklace Set",
@@ -49963,7 +49954,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-15190",
     "price": 9600.0,
-    "stock": 5,
+    "stock": 4,
     "url": "https://www.theamethyststore.com/products/elegant-hasli-necklace?variant=gid://shopify/ProductVariant/48763379548387",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-15190.jpg?v=1775825902"
   },
@@ -61870,7 +61861,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-102-16516",
     "price": 5200.0,
-    "stock": 4,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/hasli-necklace-71?variant=gid://shopify/ProductVariant/49396550336739",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16516.jpg?v=1783835761"
   },
@@ -119582,6 +119573,24 @@
     "url": "https://www.theamethyststore.com/products/ancestral-pride-stone-pendant?variant=gid://shopify/ProductVariant/69590637576419",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6498.jpg?v=1798367663"
   },
+  "gid://shopify/ProductVariant/69591039934691": {
+    "product_title": "Timeless Talon Stone Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6499",
+    "price": 14643.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/timeless-talon-stone-pendant?variant=gid://shopify/ProductVariant/69591039934691",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6499.jpg?v=1798368548"
+  },
+  "gid://shopify/ProductVariant/69591229464803": {
+    "product_title": "Tiger Royale Stone Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6500",
+    "price": 7956.0,
+    "stock": 9999,
+    "url": "https://www.theamethyststore.com/products/tiger-royale-stone-pendant?variant=gid://shopify/ProductVariant/69591229464803",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6500_c94b9f21-4acd-4ed4-a7d9-9c3940c72be3.jpg?v=1798369066"
+  },
   "gid://shopify/ProductVariant/43321327845603": {
     "product_title": "Vivian Jada Billa",
     "variant_title": "Default Title",
@@ -119842,6 +119851,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/narasimha-nagas-pendant?variant=gid://shopify/ProductVariant/46976667582691",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-2718.jpg?v=1754302701"
+  },
+  "gid://shopify/ProductVariant/47081641902307": {
+    "product_title": "Vikrama Long Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-11306",
+    "price": 29400.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/vikrama-long-necklace?variant=gid://shopify/ProductVariant/47081641902307",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-11306.jpg?v=1756724792"
   },
   "gid://shopify/ProductVariant/47190858858723": {
     "product_title": "Chic & Trendy Kundan Jhumkas",
