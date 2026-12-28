@@ -14655,7 +14655,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -22408,15 +22408,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/long-necklace-10?variant=gid://shopify/ProductVariant/46998900474083",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-11109.jpg?v=1754719369"
-  },
-  "gid://shopify/ProductVariant/46999050518755": {
-    "product_title": "Neshvitha Anklets",
-    "variant_title": "Default Title",
-    "sku": "AMS-114-0682",
-    "price": 2700.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/neshvitha-anklets?variant=gid://shopify/ProductVariant/46999050518755",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-114-0682_2.jpg?v=1754724048"
   },
   "gid://shopify/ProductVariant/47000650285283": {
     "product_title": "Rishvini Anklets",
@@ -119384,6 +119375,24 @@
     "url": "https://www.theamethyststore.com/products/bridal-jada-billa-3?variant=gid://shopify/ProductVariant/69608942731491",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-0990_4.jpg?v=1798443252"
   },
+  "gid://shopify/ProductVariant/69609472032995": {
+    "product_title": "Vibrant Bridal Jada Billa",
+    "variant_title": "Suriyan",
+    "sku": "AMS-112-0992-SURAJ",
+    "price": 6044.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/vibrant-bridal-jada-billa-1?variant=gid://shopify/ProductVariant/69609472032995",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-0992_4.jpg?v=1798444427"
+  },
+  "gid://shopify/ProductVariant/69609472065763": {
+    "product_title": "Vibrant Bridal Jada Billa",
+    "variant_title": "Chandran",
+    "sku": "AMS-112-0992-CHAAND",
+    "price": 5685.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/vibrant-bridal-jada-billa-1?variant=gid://shopify/ProductVariant/69609472065763",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-112-0992_4.jpg?v=1798444427"
+  },
   "gid://shopify/ProductVariant/43321327845603": {
     "product_title": "Vivian Jada Billa",
     "variant_title": "Default Title",
@@ -119662,6 +119671,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/narasimha-nagas-pendant?variant=gid://shopify/ProductVariant/46976667582691",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-2718.jpg?v=1754302701"
+  },
+  "gid://shopify/ProductVariant/46999050518755": {
+    "product_title": "Neshvitha Anklets",
+    "variant_title": "Default Title",
+    "sku": "AMS-114-0682",
+    "price": 2700.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/neshvitha-anklets?variant=gid://shopify/ProductVariant/46999050518755",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-114-0682_2.jpg?v=1754724048"
   },
   "gid://shopify/ProductVariant/47081641902307": {
     "product_title": "Vikrama Long Necklace",
