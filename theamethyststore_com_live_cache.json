@@ -9229,7 +9229,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-106-6604",
     "price": 7300.0,
-    "stock": 7,
+    "stock": 6,
     "url": "https://www.theamethyststore.com/products/manasa-kundan-drops?variant=gid://shopify/ProductVariant/45479439237347",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-6604.jpg?v=1725458818"
   },
@@ -14655,7 +14655,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -46016,15 +46016,6 @@
     "url": "https://www.theamethyststore.com/products/pretty-kundan-chain?variant=gid://shopify/ProductVariant/48272777248995",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-1683-_2.jpg?v=1770992458"
   },
-  "gid://shopify/ProductVariant/48275138871523": {
-    "product_title": "Chic & Glow Beads Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-14457",
-    "price": 15800.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/chic-glow-beads-necklace?variant=gid://shopify/ProductVariant/48275138871523",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-14457.jpg?v=1771044581"
-  },
   "gid://shopify/ProductVariant/48275169902819": {
     "product_title": "Trendy Beads Long Necklace",
     "variant_title": "Default Title",
@@ -54538,15 +54529,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/lekshya-kundan-short-necklace?variant=gid://shopify/ProductVariant/48993750253795",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-15862.jpg?v=1779272114"
-  },
-  "gid://shopify/ProductVariant/48993758511331": {
-    "product_title": "Sreshta Kundan Short Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-15855",
-    "price": 76291.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/kundan-short-necklace-23?variant=gid://shopify/ProductVariant/48993758511331",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-15855.jpg?v=1779272726"
   },
   "gid://shopify/ProductVariant/48993759428835": {
     "product_title": "Shinning Kundan Jhumkas",
@@ -108026,15 +108008,6 @@
     "url": "https://www.theamethyststore.com/products/blessed-elegance-3d-spl-short-necklace?variant=gid://shopify/ProductVariant/69131711021283",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20240.jpg?v=1796707595"
   },
-  "gid://shopify/ProductVariant/69131865817315": {
-    "product_title": "Devotional Charm 3D SPL Short Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-20239",
-    "price": 16500.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/devotional-charm-3d-spl-short-necklace?variant=gid://shopify/ProductVariant/69131865817315",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20239.jpg?v=1796708032"
-  },
   "gid://shopify/ProductVariant/69132012093667": {
     "product_title": "Deity Grace 3D SPL Short Necklace",
     "variant_title": "Default Title",
@@ -119933,6 +119906,15 @@
     "url": "https://www.theamethyststore.com/products/aadhira-nagas-short-necklace-set?variant=gid://shopify/ProductVariant/48229870207203",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-14731.jpg?v=1770890997"
   },
+  "gid://shopify/ProductVariant/48275138871523": {
+    "product_title": "Chic & Glow Beads Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-14457",
+    "price": 15800.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/chic-glow-beads-necklace?variant=gid://shopify/ProductVariant/48275138871523",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-14457.jpg?v=1771044581"
+  },
   "gid://shopify/ProductVariant/48289166098659": {
     "product_title": "Traditional Kundan Maangtikka",
     "variant_title": "Default Title",
@@ -120022,6 +120004,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/enchanting-nagas-short-necklace?variant=gid://shopify/ProductVariant/48926964154595",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-15677.jpg?v=1778305543"
+  },
+  "gid://shopify/ProductVariant/48993758511331": {
+    "product_title": "Sreshta Kundan Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-15855",
+    "price": 76291.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/kundan-short-necklace-23?variant=gid://shopify/ProductVariant/48993758511331",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-15855.jpg?v=1779272726"
   },
   "gid://shopify/ProductVariant/49252531011811": {
     "product_title": "Virendri Stone Pendant",
@@ -120949,6 +120940,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/noble-radiance-stone-pair-bangles?variant=gid://shopify/ProductVariant/69120546799843",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3976-2.4.jpg?v=1796638931"
+  },
+  "gid://shopify/ProductVariant/69131865817315": {
+    "product_title": "Devotional Charm 3D SPL Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-20239",
+    "price": 16500.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/devotional-charm-3d-spl-short-necklace?variant=gid://shopify/ProductVariant/69131865817315",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20239.jpg?v=1796708032"
   },
   "gid://shopify/ProductVariant/69200129196259": {
     "product_title": "Majestic Heritage 3D SPL Pair Bangles",
