@@ -3712,7 +3712,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-104-1235",
     "price": 2304.0,
-    "stock": 11,
+    "stock": 10,
     "url": "https://www.theamethyststore.com/products/baruna-stone-pendant?variant=gid://shopify/ProductVariant/43855526920419",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-1235.jpg?v=1684565465"
   },
@@ -74051,15 +74051,6 @@
     "url": "https://www.theamethyststore.com/products/nithusha-kundan-drops?variant=gid://shopify/ProductVariant/49570338210019",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15522.jpg?v=1787291400"
   },
-  "gid://shopify/ProductVariant/49570339127523": {
-    "product_title": "Saishaa Kundan Ring",
-    "variant_title": "Default Title",
-    "sku": "AMS-101-2278",
-    "price": 3901.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/kundan-ring-28?variant=gid://shopify/ProductVariant/49570339127523",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2278.jpg?v=1787291442"
-  },
   "gid://shopify/ProductVariant/49570372780259": {
     "product_title": "Deshinikaa Kundan Ring",
     "variant_title": "Default Title",
@@ -81070,15 +81061,6 @@
     "stock": 2,
     "url": "https://www.theamethyststore.com/products/simply-pretty-kundan-studs?variant=gid://shopify/ProductVariant/49769303179491",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16125.jpg?v=1789725791"
-  },
-  "gid://shopify/ProductVariant/49769311895779": {
-    "product_title": "Captivating Kundan Drops",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-16108",
-    "price": 2916.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/captivating-kundan-drops?variant=gid://shopify/ProductVariant/49769311895779",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16108.jpg?v=1789726514"
   },
   "gid://shopify/ProductVariant/49769324609763": {
     "product_title": "Delicate Flow Kundan Drops",
@@ -118286,15 +118268,6 @@
     "url": "https://www.theamethyststore.com/products/iridescent-stone-ring?variant=gid://shopify/ProductVariant/69552257728739",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2433.jpg?v=1798202262"
   },
-  "gid://shopify/ProductVariant/69552279716067": {
-    "product_title": "Enamoured Stone Ring",
-    "variant_title": "Default Title",
-    "sku": "AMS-101-2435",
-    "price": 2794.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/enamoured-stone-ring?variant=gid://shopify/ProductVariant/69552279716067",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2435.jpg?v=1798202451"
-  },
   "gid://shopify/ProductVariant/69552523673827": {
     "product_title": "Lovely Stone Ring",
     "variant_title": "Default Title",
@@ -120329,6 +120302,15 @@
     "url": "https://www.theamethyststore.com/products/attigai-necklace-22?variant=gid://shopify/ProductVariant/49564824568035",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17642.jpg?v=1787232533"
   },
+  "gid://shopify/ProductVariant/49570339127523": {
+    "product_title": "Saishaa Kundan Ring",
+    "variant_title": "Default Title",
+    "sku": "AMS-101-2278",
+    "price": 3901.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/kundan-ring-28?variant=gid://shopify/ProductVariant/49570339127523",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2278.jpg?v=1787291442"
+  },
   "gid://shopify/ProductVariant/49604443570403": {
     "product_title": "Heritage Nagas Short Necklace",
     "variant_title": "Default Title",
@@ -120418,6 +120400,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/3d-spl-bracelet-1?variant=gid://shopify/ProductVariant/49728043679971",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-103-1529.jpg?v=1789303449"
+  },
+  "gid://shopify/ProductVariant/49769311895779": {
+    "product_title": "Captivating Kundan Drops",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-16108",
+    "price": 2916.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/captivating-kundan-drops?variant=gid://shopify/ProductVariant/49769311895779",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-16108.jpg?v=1789726514"
   },
   "gid://shopify/ProductVariant/49773969670371": {
     "product_title": "Opulent Kundan Short Necklace",
@@ -120958,5 +120949,14 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/gloring-stone-short-necklace?variant=gid://shopify/ProductVariant/69471941722339",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-20342.jpg?v=1797832246"
+  },
+  "gid://shopify/ProductVariant/69552279716067": {
+    "product_title": "Enamoured Stone Ring",
+    "variant_title": "Default Title",
+    "sku": "AMS-101-2435",
+    "price": 2794.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/enamoured-stone-ring?variant=gid://shopify/ProductVariant/69552279716067",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-2435.jpg?v=1798202451"
   }
 }
