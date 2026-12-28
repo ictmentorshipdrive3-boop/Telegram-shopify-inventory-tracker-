@@ -3437,15 +3437,6 @@
     "url": "https://www.theamethyststore.com/products/garnet-victorian-maangtikka?variant=gid://shopify/ProductVariant/43794222678243",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-0684-_2_f3bf5d0f-2642-4ee8-8570-1c3de4143e01.jpg?v=1738578615"
   },
-  "gid://shopify/ProductVariant/43797802778851": {
-    "product_title": "Cosmic Stone Studs",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-4341",
-    "price": 2587.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/cosmic-stone-studs?variant=gid://shopify/ProductVariant/43797802778851",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-106-4341.jpg?v=1680960673"
-  },
   "gid://shopify/ProductVariant/43802786726115": {
     "product_title": "Ezraya Kundan Choker",
     "variant_title": "Default Title",
@@ -14655,7 +14646,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 27400.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -111500,15 +111491,6 @@
     "url": "https://www.theamethyststore.com/products/bliss-stone-studs?variant=gid://shopify/ProductVariant/69364449312995",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17487.jpg?v=1797327980"
   },
-  "gid://shopify/ProductVariant/69364488700131": {
-    "product_title": "Bloom  Stone Studs",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-17488",
-    "price": 3347.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/bloom-stone-studs?variant=gid://shopify/ProductVariant/69364488700131",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17488.jpg?v=1797328141"
-  },
   "gid://shopify/ProductVariant/69364502692067": {
     "product_title": "Enchanted Divine 3D SPL Maangtikka",
     "variant_title": "Default Title",
@@ -119330,6 +119312,15 @@
     "url": "https://www.theamethyststore.com/products/kiyara-nose-pin-2?variant=gid://shopify/ProductVariant/43691523211491",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-113-0237.jpg?v=1675163771"
   },
+  "gid://shopify/ProductVariant/43797802778851": {
+    "product_title": "Cosmic Stone Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-4341",
+    "price": 2587.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/cosmic-stone-studs?variant=gid://shopify/ProductVariant/43797802778851",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/products/AMS-106-4341.jpg?v=1680960673"
+  },
   "gid://shopify/ProductVariant/49674885333219": {
     "product_title": "Fish Hook Back Chain",
     "variant_title": "Small",
@@ -120985,6 +120976,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/divine-touch-3d-spl-pendant?variant=gid://shopify/ProductVariant/69344950288611",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6322.jpg?v=1797227067"
+  },
+  "gid://shopify/ProductVariant/69364488700131": {
+    "product_title": "Bloom  Stone Studs",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17488",
+    "price": 3347.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/bloom-stone-studs?variant=gid://shopify/ProductVariant/69364488700131",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17488.jpg?v=1797328141"
   },
   "gid://shopify/ProductVariant/69429696004323": {
     "product_title": "Back belt design based on waist belt screw type.",
