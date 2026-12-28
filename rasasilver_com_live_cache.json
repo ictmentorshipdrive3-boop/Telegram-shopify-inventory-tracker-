@@ -724,7 +724,7 @@
     "variant_title": "Default Title",
     "sku": "R20383",
     "price": 6545.0,
-    "stock": 3,
+    "stock": 4,
     "url": "https://www.rasasilver.com/products/morni-magic-studs?variant=gid://shopify/ProductVariant/50869115650345",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/SSP06233_copy.jpg?v=1744181839"
   },
@@ -12905,6 +12905,15 @@
     "url": "https://www.rasasilver.com/products/pushpa-valli-antique-bangles?variant=gid://shopify/ProductVariant/53149208969513",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Sliver_195_Pics_7May11587_resized.jpg?v=1780919788"
   },
+  "gid://shopify/ProductVariant/53149244817705": {
+    "product_title": "Triple-Phool Oxidized Bangles",
+    "variant_title": "Default Title",
+    "sku": "R16622",
+    "price": 20825.0,
+    "stock": 1,
+    "url": "https://www.rasasilver.com/products/triple-phool-oxidized-bangles?variant=gid://shopify/ProductVariant/53149244817705",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Sliver_195_Pics_7May115971_2.jpg?v=1781502046"
+  },
   "gid://shopify/ProductVariant/53149261201705": {
     "product_title": "Victorian Shine Danglers",
     "variant_title": "Default Title",
@@ -19159,15 +19168,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/inaya-kundan-kaankarela?variant=gid://shopify/ProductVariant/67709250994473",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_53_27Pics_24Oct21673.jpg?v=1793883010"
-  },
-  "gid://shopify/ProductVariant/67717543690537": {
-    "product_title": "Meena Nakshi Kaankarela",
-    "variant_title": "Default Title",
-    "sku": "R38619",
-    "price": 29070.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/meena-nakshi-kaankarela?variant=gid://shopify/ProductVariant/67717543690537",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_53_27Pics_23Oct0498.jpg?v=1793884067"
   },
   "gid://shopify/ProductVariant/67724472779049": {
     "product_title": "Nidhika Temple Necklace",
@@ -42929,15 +42929,6 @@
     "url": "https://www.rasasilver.com/products/ruhani-oxidized-bangles?variant=gid://shopify/ProductVariant/53149232562473",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Sliver_195_Pics_7May11564_resized.jpg?v=1780921987"
   },
-  "gid://shopify/ProductVariant/53149244817705": {
-    "product_title": "Triple-Phool Oxidized Bangles",
-    "variant_title": "Default Title",
-    "sku": "R16622",
-    "price": 20825.0,
-    "stock": 0,
-    "url": "https://www.rasasilver.com/products/triple-phool-oxidized-bangles?variant=gid://shopify/ProductVariant/53149244817705",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Sliver_195_Pics_7May115971_2.jpg?v=1781502046"
-  },
   "gid://shopify/ProductVariant/53149260415273": {
     "product_title": "Sri Kasu Temple Bangles",
     "variant_title": "Default Title",
@@ -50056,6 +50047,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/kiara-nakshi-kaankarela?variant=gid://shopify/ProductVariant/67709917757737",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_53_27Pics_23Oct0508.jpg?v=1793883559"
+  },
+  "gid://shopify/ProductVariant/67717543690537": {
+    "product_title": "Meena Nakshi Kaankarela",
+    "variant_title": "Default Title",
+    "sku": "R38619",
+    "price": 29070.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/meena-nakshi-kaankarela?variant=gid://shopify/ProductVariant/67717543690537",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_53_27Pics_23Oct0498.jpg?v=1793884067"
   },
   "gid://shopify/ProductVariant/67832387305769": {
     "product_title": "Kanakpriya Kundan Necklace Set",
