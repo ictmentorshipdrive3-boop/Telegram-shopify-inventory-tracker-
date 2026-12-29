@@ -4517,15 +4517,6 @@
     "url": "https://www.dulhanjewels.com/products/elegant-stud-earrings-with-floral-design?variant=gid://shopify/ProductVariant/68909474644274",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5684.jpg?v=1796894502"
   },
-  "gid://shopify/ProductVariant/68909476348210": {
-    "product_title": "Classic Mango Design Stud Earrings",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1050.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/classic-mango-design-stud-earrings?variant=gid://shopify/ProductVariant/68909476348210",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5685.jpg?v=1796894196"
-  },
   "gid://shopify/ProductVariant/68909483065650": {
     "product_title": "Minimal Floral Design Jadau Kundan Stud Earrings",
     "variant_title": "Default Title",
@@ -5723,15 +5714,6 @@
     "url": "https://www.dulhanjewels.com/products/ethnic-jadau-kundan-champasaralu-with-green-drops?variant=gid://shopify/ProductVariant/69161804661042",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6315.jpg?v=1798283502"
   },
-  "gid://shopify/ProductVariant/69161819275570": {
-    "product_title": "Reversible 2-in-1 Jadau Kundan Jalebi Necklace",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 2800.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/reversible-2-in-1-jadau-kundan-jalebi-necklace?variant=gid://shopify/ProductVariant/69161819275570",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6318.jpg?v=1798283606"
-  },
   "gid://shopify/ProductVariant/48813700612402": {
     "product_title": "Moissanite Victorian Choker Set with maang tikka & earrings",
     "variant_title": "Light green",
@@ -5831,6 +5813,15 @@
     "url": "https://www.dulhanjewels.com/products/elegant-multi-layer-bead-kundan-pearl-necklace?variant=gid://shopify/ProductVariant/51518138482994",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/DA0523B6-4DCD-451A-B217-0284C36412E7.jpg?v=1785760561"
   },
+  "gid://shopify/ProductVariant/68909476348210": {
+    "product_title": "Classic Mango Design Stud Earrings",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1050.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/classic-mango-design-stud-earrings?variant=gid://shopify/ProductVariant/68909476348210",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5685.jpg?v=1796894196"
+  },
   "gid://shopify/ProductVariant/68909821886770": {
     "product_title": "Swarovski Pearl Triple Layer Jadau Kundan Long Necklace",
     "variant_title": "Default Title",
@@ -5839,5 +5830,14 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/swarovski-pearl-triple-layer-jadau-kundan-long-necklace?variant=gid://shopify/ProductVariant/68909821886770",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5601.jpg?v=1796822049"
+  },
+  "gid://shopify/ProductVariant/69161819275570": {
+    "product_title": "Reversible 2-in-1 Jadau Kundan Jalebi Necklace",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 2800.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/reversible-2-in-1-jadau-kundan-jalebi-necklace?variant=gid://shopify/ProductVariant/69161819275570",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6318.jpg?v=1798283606"
   }
 }
