@@ -5219,15 +5219,6 @@
     "url": "https://www.dulhanjewels.com/products/sparkling-victorian-polki-jhumka-earrings?variant=gid://shopify/ProductVariant/69079308796210",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6151.jpg?v=1797844203"
   },
-  "gid://shopify/ProductVariant/69079313711410": {
-    "product_title": "Designer Chandbali Earrings With White Pearl Dr7",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1450.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/designer-chandbali-earrings-with-white-pearl-dr7?variant=gid://shopify/ProductVariant/69079313711410",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6145.jpg?v=1797844337"
-  },
   "gid://shopify/ProductVariant/69079318987058": {
     "product_title": "Bridal Jadau Kundan Chandbali Earrings",
     "variant_title": "Default Title",
@@ -5452,15 +5443,6 @@
     "stock": 1,
     "url": "https://www.dulhanjewels.com/products/classic-moissanite-polki-bangles?variant=gid://shopify/ProductVariant/69112333631794",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6227_a223bba3-c7b0-4c4e-9b4d-f34d812366fc.jpg?v=1798008900"
-  },
-  "gid://shopify/ProductVariant/69112825381170": {
-    "product_title": "Victorian Bangle With Emerald Green Stones And Polki",
-    "variant_title": "2.8",
-    "sku": null,
-    "price": 4300.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/victorian-bangle-with-emerald-green-stones-and-polki?variant=gid://shopify/ProductVariant/69112825381170",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6230.avif?v=1798010068"
   },
   "gid://shopify/ProductVariant/69112932958514": {
     "product_title": "Majestic Emerald Moissanite Polki Bangles",
@@ -5858,6 +5840,15 @@
     "url": "https://www.dulhanjewels.com/products/green-beads-kundan-necklace-with-pink-floral-pendant?variant=gid://shopify/ProductVariant/69018374373682",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6078.jpg?v=1797416541"
   },
+  "gid://shopify/ProductVariant/69079313711410": {
+    "product_title": "Designer Chandbali Earrings With White Pearl Dr7",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1450.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/designer-chandbali-earrings-with-white-pearl-dr7?variant=gid://shopify/ProductVariant/69079313711410",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6145.jpg?v=1797844337"
+  },
   "gid://shopify/ProductVariant/69079331438898": {
     "product_title": "Simple Jadau Kundan Beads Necklace",
     "variant_title": "Default Title",
@@ -5866,6 +5857,15 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/simple-jadau-kundan-beads-necklace?variant=gid://shopify/ProductVariant/69079331438898",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6182.jpg?v=1797844753"
+  },
+  "gid://shopify/ProductVariant/69112825381170": {
+    "product_title": "Victorian Bangle With Emerald Green Stones And Polki",
+    "variant_title": "2.8",
+    "sku": null,
+    "price": 4300.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/victorian-bangle-with-emerald-green-stones-and-polki?variant=gid://shopify/ProductVariant/69112825381170",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6230.avif?v=1798010068"
   },
   "gid://shopify/ProductVariant/69112872042802": {
     "product_title": "Floral Design Bangle With Polki Stones",
