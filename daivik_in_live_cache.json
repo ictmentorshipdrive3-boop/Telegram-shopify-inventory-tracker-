@@ -10021,7 +10021,7 @@
     "variant_title": "7",
     "sku": "1569",
     "price": 1099.0,
-    "stock": 21,
+    "stock": 20,
     "url": "https://www.daivik.in/products/kemp-bugadi-side-earrings?variant=gid://shopify/ProductVariant/46340555505886",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/rn-image_picker_lib_temp_bd2bc04d-16de-48d7-ba41-3528d83dfa2a.jpg?v=1741185163"
   },
@@ -10705,7 +10705,7 @@
     "variant_title": "White",
     "sku": "1600",
     "price": 1299.0,
-    "stock": 40,
+    "stock": 39,
     "url": "https://www.daivik.in/products/moon-chandiran-kemp-jadau-bugadi?variant=gid://shopify/ProductVariant/47941914231006",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/625EEF49-0960-49F1-BEF1-983F2DD26E61.jpg?v=1745678929"
   },
@@ -15970,7 +15970,7 @@
     "variant_title": "Ruby Green",
     "sku": "1800",
     "price": 499.0,
-    "stock": 38,
+    "stock": 37,
     "url": "https://www.daivik.in/products/simple-flower-antique-bugadi-in-2-colours?variant=gid://shopify/ProductVariant/47858170134750",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/C9C35A47-0565-4907-83D9-83FD0D0A0DC9.jpg?v=1769427956"
   },
@@ -22742,15 +22742,6 @@
     "url": "https://www.daivik.in/products/antique-kemp-kids-adult-jhumkas-in-2-colours?variant=gid://shopify/ProductVariant/49516801720542",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-DD1DCFD7-2634-4429-A7DE-67DA04B73984-L0-001.jpg?v=1795865989"
   },
-  "gid://shopify/ProductVariant/49516801753310": {
-    "product_title": "Antique Kemp Kids / Adult Jhumkas in 2 Colours",
-    "variant_title": "GREEN",
-    "sku": "2022",
-    "price": 799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/antique-kemp-kids-adult-jhumkas-in-2-colours?variant=gid://shopify/ProductVariant/49516801753310",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-DD1DCFD7-2634-4429-A7DE-67DA04B73984-L0-001.jpg?v=1795865989"
-  },
   "gid://shopify/ProductVariant/49518887633118": {
     "product_title": "AD Floral Necklace with Earrings",
     "variant_title": "Default Title",
@@ -23287,7 +23278,7 @@
     "variant_title": "Default Title",
     "sku": "303",
     "price": 499.0,
-    "stock": 10,
+    "stock": 9,
     "url": "https://www.daivik.in/products/ad-pendant-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690774765790",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9284.jpg?v=1797094779"
   },
@@ -23485,7 +23476,7 @@
     "variant_title": "2.8",
     "sku": "2042",
     "price": 2499.0,
-    "stock": 1,
+    "stock": 12,
     "url": "https://www.daivik.in/products/ad-ruby-green-bangles-price-for-4-pcs?variant=gid://shopify/ProductVariant/49881397592286",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-6CCE52C8-341B-42F6-BBCA-902AD1C34E1F-L0-001.jpg?v=1798302206"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": "2044",
     "price": 1799.0,
-    "stock": 6,
+    "stock": 1,
     "url": "https://www.daivik.in/products/peacock-moissanite-hydrodoublet-earrings?variant=gid://shopify/ProductVariant/49888361840862",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9648_7f44e2d9-f2e1-41a4-83d1-4252d519e22b.jpg?v=1798369224"
   },
@@ -36979,6 +36970,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/simple-pearl-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/49508955554014",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-5DD03094-E8B4-429B-9449-F750771B2A77-L0-001.jpg?v=1795780230"
+  },
+  "gid://shopify/ProductVariant/49516801753310": {
+    "product_title": "Antique Kemp Kids / Adult Jhumkas in 2 Colours",
+    "variant_title": "GREEN",
+    "sku": "2022",
+    "price": 799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/antique-kemp-kids-adult-jhumkas-in-2-colours?variant=gid://shopify/ProductVariant/49516801753310",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-DD1DCFD7-2634-4429-A7DE-67DA04B73984-L0-001.jpg?v=1795865989"
   },
   "gid://shopify/ProductVariant/49523228410078": {
     "product_title": "AD Mattals",
