@@ -21109,7 +21109,7 @@
     "variant_title": "Default Title",
     "sku": "836",
     "price": 1199.0,
-    "stock": 40,
+    "stock": 39,
     "url": "https://www.daivik.in/products/kemp-lotus-invisible-chain-with-earrings?variant=gid://shopify/ProductVariant/49172832583902",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_2319.jpg?v=1791475435"
   },
@@ -21568,7 +21568,7 @@
     "variant_title": "Default Title",
     "sku": "D26602",
     "price": 299.0,
-    "stock": 12,
+    "stock": 11,
     "url": "https://www.daivik.in/products/diwali-sale-other-essentials-d26602?variant=gid://shopify/ProductVariant/49178382139614",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_7156.jpg?v=1791537209"
   },
@@ -22306,7 +22306,7 @@
     "variant_title": "Default Title",
     "sku": "1032",
     "price": 2999.0,
-    "stock": 7,
+    "stock": 6,
     "url": "https://www.daivik.in/products/3-in-1-pure-kemp-jadau-choker-interchangeable?variant=gid://shopify/ProductVariant/49272020959454",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/C901BDE8-EC59-4D3D-BB1C-5F412AE5A63C.jpg?v=1792775204"
   },
@@ -22765,7 +22765,7 @@
     "variant_title": "Default Title",
     "sku": "703",
     "price": 599.0,
-    "stock": 41,
+    "stock": 40,
     "url": "https://www.daivik.in/products/ad-floral-necklace-with-earrings?variant=gid://shopify/ProductVariant/49518887633118",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8978.jpg?v=1795888252"
   },
@@ -22777,15 +22777,6 @@
     "stock": 56,
     "url": "https://www.daivik.in/products/extra-back-rope?variant=gid://shopify/ProductVariant/49523225231582",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3034.jpg?v=1797264852"
-  },
-  "gid://shopify/ProductVariant/49523228410078": {
-    "product_title": "AD Mattals",
-    "variant_title": "Default Title",
-    "sku": "2031",
-    "price": 299.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/pearl-mattals-add-on?variant=gid://shopify/ProductVariant/49523228410078",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3028.jpg?v=1797264833"
   },
   "gid://shopify/ProductVariant/49523771801822": {
     "product_title": "Kid's Lakshmi Bangle Combo",
@@ -23485,7 +23476,7 @@
     "variant_title": "2.8",
     "sku": "2041",
     "price": 1699.0,
-    "stock": 1,
+    "stock": 10,
     "url": "https://www.daivik.in/products/ad-ruby-bangles-price-for-4-pcs?variant=gid://shopify/ProductVariant/49881395626206",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9836.jpg?v=1798302112"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "2.4",
     "sku": "2042",
     "price": 2499.0,
-    "stock": 10,
+    "stock": 1,
     "url": "https://www.daivik.in/products/ad-ruby-green-bangles-price-for-4-pcs?variant=gid://shopify/ProductVariant/49881397526750",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-6CCE52C8-341B-42F6-BBCA-902AD1C34E1F-L0-001.jpg?v=1798302206"
   },
@@ -36997,6 +36988,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/simple-pearl-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/49508955554014",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-5DD03094-E8B4-429B-9449-F750771B2A77-L0-001.jpg?v=1795780230"
+  },
+  "gid://shopify/ProductVariant/49523228410078": {
+    "product_title": "AD Mattals",
+    "variant_title": "Default Title",
+    "sku": "2031",
+    "price": 299.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/pearl-mattals-add-on?variant=gid://shopify/ProductVariant/49523228410078",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_3028.jpg?v=1797264833"
   },
   "gid://shopify/ProductVariant/49523771900126": {
     "product_title": "Kid's Lakshmi Bangle Combo",
