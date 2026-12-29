@@ -14610,7 +14610,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -16261,15 +16261,6 @@
     "stock": 2,
     "url": "https://www.theamethyststore.com/products/mango-stone-studs?variant=gid://shopify/ProductVariant/46415384871139",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-8313_08c43894-bcd8-47d2-bbfe-71d1cf61b75e.jpg?v=1757937528"
-  },
-  "gid://shopify/ProductVariant/46415412134115": {
-    "product_title": "Hinamika Stone Drops",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-8389",
-    "price": 7495.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/hinamika-stone-drops?variant=gid://shopify/ProductVariant/46415412134115",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-8389.jpg?v=1748774996"
   },
   "gid://shopify/ProductVariant/46415459156195": {
     "product_title": "Bhavani Kundan Pendant",
@@ -110510,15 +110501,6 @@
     "url": "https://www.theamethyststore.com/products/gentle-jingles-stone-jhumkas?variant=gid://shopify/ProductVariant/69351541473507",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17844_2.jpg?v=1797252733"
   },
-  "gid://shopify/ProductVariant/69351580238051": {
-    "product_title": "Graceful Stone Drops",
-    "variant_title": "Default Title",
-    "sku": "AMS-106-17478",
-    "price": 3800.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/graceful-stone-drops?variant=gid://shopify/ProductVariant/69351580238051",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17478.jpg?v=1797252865"
-  },
   "gid://shopify/ProductVariant/69351621460195": {
     "product_title": "Flowing Allure Stone Jhumkas",
     "variant_title": "Default Title",
@@ -120005,6 +119987,15 @@
     "url": "https://www.theamethyststore.com/products/samyukta-kundan-ring?variant=gid://shopify/ProductVariant/46344444772579",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-101-0831.jpg?v=1746703099"
   },
+  "gid://shopify/ProductVariant/46415412134115": {
+    "product_title": "Hinamika Stone Drops",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-8389",
+    "price": 7495.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/hinamika-stone-drops?variant=gid://shopify/ProductVariant/46415412134115",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-8389.jpg?v=1748774996"
+  },
   "gid://shopify/ProductVariant/46419789611235": {
     "product_title": "Renita Stone Pendant",
     "variant_title": "Default Title",
@@ -121660,6 +121651,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/venkateshwara-lakshmi-nagas-pendant?variant=gid://shopify/ProductVariant/69350158106851",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6315.jpg?v=1797248836"
+  },
+  "gid://shopify/ProductVariant/69351580238051": {
+    "product_title": "Graceful Stone Drops",
+    "variant_title": "Default Title",
+    "sku": "AMS-106-17478",
+    "price": 3800.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/graceful-stone-drops?variant=gid://shopify/ProductVariant/69351580238051",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-17478.jpg?v=1797252865"
   },
   "gid://shopify/ProductVariant/69364488700131": {
     "product_title": "Bloom  Stone Studs",
