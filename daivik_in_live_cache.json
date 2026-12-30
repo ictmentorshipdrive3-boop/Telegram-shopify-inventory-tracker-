@@ -22112,15 +22112,6 @@
     "url": "https://www.daivik.in/products/premium-moissanite-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/49184151470302",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/981EDFAE-B6E8-44CE-A0F4-C8234C9EA9CC.jpg?v=1791653669"
   },
-  "gid://shopify/ProductVariant/49203701383390": {
-    "product_title": "Lakshmi Kids / Adult Jhumkas",
-    "variant_title": "Default Title",
-    "sku": "1986",
-    "price": 399.0,
-    "stock": 56,
-    "url": "https://www.daivik.in/products/lakshmi-kids-adult-jhumkas?variant=gid://shopify/ProductVariant/49203701383390",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/6327C5CA-76E2-45CD-95CB-1B7691AAF00E.jpg?v=1791890534"
-  },
   "gid://shopify/ProductVariant/49211278295262": {
     "product_title": "Kid's AD Floral Bangles (For 4 Pcs)",
     "variant_title": "1/10",
@@ -23395,7 +23386,7 @@
     "variant_title": "Default Title",
     "sku": "303",
     "price": 499.0,
-    "stock": 3,
+    "stock": 1,
     "url": "https://www.daivik.in/products/ad-pendant-hasli-necklace-with-earrings?variant=gid://shopify/ProductVariant/49690774765790",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9284.jpg?v=1797094779"
   },
@@ -23485,7 +23476,7 @@
     "variant_title": "Default Title",
     "sku": "440",
     "price": 499.0,
-    "stock": 1,
+    "stock": 32,
     "url": "https://www.daivik.in/products/simple-pearl-choker-necklace-with-earrings?variant=gid://shopify/ProductVariant/49869316522206",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0019.jpg?v=1798217059"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "2.4",
     "sku": "2039",
     "price": 1699.0,
-    "stock": 8,
+    "stock": 1,
     "url": "https://www.daivik.in/products/white?variant=gid://shopify/ProductVariant/49881388712158",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9838.jpg?v=1798301851"
   },
@@ -36889,6 +36880,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/diwali-sale-earrings-d26395?variant=gid://shopify/ProductVariant/49183624298718",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_7352.jpg?v=1791627002"
+  },
+  "gid://shopify/ProductVariant/49203701383390": {
+    "product_title": "Lakshmi Kids / Adult Jhumkas",
+    "variant_title": "Default Title",
+    "sku": "1986",
+    "price": 399.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/lakshmi-kids-adult-jhumkas?variant=gid://shopify/ProductVariant/49203701383390",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/6327C5CA-76E2-45CD-95CB-1B7691AAF00E.jpg?v=1791890534"
   },
   "gid://shopify/ProductVariant/49219095167198": {
     "product_title": "Victorian Hipchain",
