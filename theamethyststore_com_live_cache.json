@@ -14610,7 +14610,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -50435,15 +50435,6 @@
     "url": "https://www.theamethyststore.com/products/radha-krishna-3d-spl-pendant?variant=gid://shopify/ProductVariant/48871415611619",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-3967.jpg?v=1777103920"
   },
-  "gid://shopify/ProductVariant/48871605469411": {
-    "product_title": "Attractive Mugappu Chain",
-    "variant_title": "Default Title",
-    "sku": "AMS-105-1871",
-    "price": 29690.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/mugappu-chain-7?variant=gid://shopify/ProductVariant/48871605469411",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-1871.jpg?v=1777112504"
-  },
   "gid://shopify/ProductVariant/48871694106851": {
     "product_title": "Stunning Mugappu Chain",
     "variant_title": "Default Title",
@@ -63106,15 +63097,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/lakshmi-3d-spl-long-necklace-1?variant=gid://shopify/ProductVariant/49423725297891",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16747.jpg?v=1784369516"
-  },
-  "gid://shopify/ProductVariant/49423749841123": {
-    "product_title": "Dheeksha Kundan Choker",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-17030",
-    "price": 108800.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/kundan-choker-18?variant=gid://shopify/ProductVariant/49423749841123",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17030.jpg?v=1784370201"
   },
   "gid://shopify/ProductVariant/49423753085155": {
     "product_title": "Gorgeous Kundan Choker",
@@ -120680,6 +120662,15 @@
     "url": "https://www.theamethyststore.com/products/jeshika-nagas-long-necklace-set?variant=gid://shopify/ProductVariant/48842285088995",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-15394.jpg?v=1776676844"
   },
+  "gid://shopify/ProductVariant/48871605469411": {
+    "product_title": "Attractive Mugappu Chain",
+    "variant_title": "Default Title",
+    "sku": "AMS-105-1871",
+    "price": 29690.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/mugappu-chain-7?variant=gid://shopify/ProductVariant/48871605469411",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-105-1871.jpg?v=1777112504"
+  },
   "gid://shopify/ProductVariant/48883276611811": {
     "product_title": "Stylish Men's Chain",
     "variant_title": "Default Title",
@@ -120868,6 +120859,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/hasli-necklace-107?variant=gid://shopify/ProductVariant/49396991885539",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16579.jpg?v=1783859123"
+  },
+  "gid://shopify/ProductVariant/49423749841123": {
+    "product_title": "Dheeksha Kundan Choker",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-17030",
+    "price": 108800.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/kundan-choker-18?variant=gid://shopify/ProductVariant/49423749841123",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-17030.jpg?v=1784370201"
   },
   "gid://shopify/ProductVariant/49426892521699": {
     "product_title": "Finthikaa Victorian Studs",
