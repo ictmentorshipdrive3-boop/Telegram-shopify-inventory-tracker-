@@ -292,7 +292,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-104-0440",
     "price": 9581.0,
-    "stock": 7,
+    "stock": 6,
     "url": "https://www.theamethyststore.com/products/twisted-gold-plated-silver-pendant?variant=gid://shopify/ProductVariant/39609588383894",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-0440.jpg?v=1766491908"
   },
@@ -14583,7 +14583,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -59101,15 +59101,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/anusha-attigai-necklace-1?variant=gid://shopify/ProductVariant/49361331880163",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16428.jpg?v=1783140246"
-  },
-  "gid://shopify/ProductVariant/49361343316195": {
-    "product_title": "Nithisha Attigai Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-16431",
-    "price": 56800.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/nithisha-attigai-necklace?variant=gid://shopify/ProductVariant/49361343316195",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16431.jpg?v=1783141279"
   },
   "gid://shopify/ProductVariant/49361359831267": {
     "product_title": "Lakshitha Mugappu Chain",
@@ -120185,6 +120176,33 @@
     "url": "https://www.theamethyststore.com/products/splendid-avikam-pendant?variant=gid://shopify/ProductVariant/69701090574563",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6616.jpg?v=1798702045"
   },
+  "gid://shopify/ProductVariant/69701194547427": {
+    "product_title": "Ethereal Attigai Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-21076",
+    "price": 22400.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/ethereal-attigai-necklace?variant=gid://shopify/ProductVariant/69701194547427",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-21076.jpg?v=1798702249"
+  },
+  "gid://shopify/ProductVariant/69701303632099": {
+    "product_title": "Radiant  Attigai Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-21077",
+    "price": 24200.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/radiant-attigai-necklace?variant=gid://shopify/ProductVariant/69701303632099",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-21077.jpg?v=1798702459"
+  },
+  "gid://shopify/ProductVariant/69701458952419": {
+    "product_title": "Lovely Attigai Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-21078",
+    "price": 15600.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/lovely-attigai-necklace?variant=gid://shopify/ProductVariant/69701458952419",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-21078.jpg?v=1798702750"
+  },
   "gid://shopify/ProductVariant/40034051489942": {
     "product_title": "Imposing Choker",
     "variant_title": "Default Title",
@@ -121129,6 +121147,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/regina-3d-spl-pendant?variant=gid://shopify/ProductVariant/49340720906467",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-4477.jpg?v=1782902955"
+  },
+  "gid://shopify/ProductVariant/49361343316195": {
+    "product_title": "Nithisha Attigai Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-16431",
+    "price": 56800.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/nithisha-attigai-necklace?variant=gid://shopify/ProductVariant/49361343316195",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-16431.jpg?v=1783141279"
   },
   "gid://shopify/ProductVariant/49361344856291": {
     "product_title": "Avenza Avikam Bracelet",
