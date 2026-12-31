@@ -3851,15 +3851,6 @@
     "url": "https://www.dulhanjewels.com/products/royal-jadau-kundan-necklace-with-green-hangings?variant=gid://shopify/ProductVariant/67984665608498",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/E4E40971-E175-4FF6-A88C-6D17A585175E.jpg?v=1792228738"
   },
-  "gid://shopify/ProductVariant/67995964473650": {
-    "product_title": "Grand Jadau Kundan Swarovski Pearl Necklace With Matching Earrings",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 7000.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/grand-jadau-kundan-swarovski-pearl-necklace-with-matching-earrings?variant=gid://shopify/ProductVariant/67995964473650",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/45C185DD-F702-44FA-AD86-FB9264851240.jpg?v=1792400333"
-  },
   "gid://shopify/ProductVariant/67996010053938": {
     "product_title": "Traditional Jadau Kundan Hairpin With Ruby Stones",
     "variant_title": "Default Title",
@@ -5552,15 +5543,6 @@
     "url": "https://www.dulhanjewels.com/products/splendour-moissanite-polki-mango-haram?variant=gid://shopify/ProductVariant/69161720545586",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6363.jpg?v=1798632714"
   },
-  "gid://shopify/ProductVariant/69161731195186": {
-    "product_title": "Minimal Jadau Kundan Stud Earrings",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1000.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/minimal-jadau-kundan-stud-earrings-2?variant=gid://shopify/ProductVariant/69161731195186",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6305.jpg?v=1798282757"
-  },
   "gid://shopify/ProductVariant/69161740894514": {
     "product_title": "Designer Jadau Kundan Pearl Necklace",
     "variant_title": "Default Title",
@@ -5759,6 +5741,15 @@
     "url": "https://www.dulhanjewels.com/products/elegant-multi-layer-bead-kundan-pearl-necklace?variant=gid://shopify/ProductVariant/51518138482994",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/DA0523B6-4DCD-451A-B217-0284C36412E7.jpg?v=1785760561"
   },
+  "gid://shopify/ProductVariant/67995964473650": {
+    "product_title": "Grand Jadau Kundan Swarovski Pearl Necklace With Matching Earrings",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 7000.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/grand-jadau-kundan-swarovski-pearl-necklace-with-matching-earrings?variant=gid://shopify/ProductVariant/67995964473650",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/45C185DD-F702-44FA-AD86-FB9264851240.jpg?v=1792400333"
+  },
   "gid://shopify/ProductVariant/68909403046194": {
     "product_title": "Jadau Kundan Earrings With Green Drops",
     "variant_title": "Default Title",
@@ -5785,5 +5776,14 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/gold-style-jadau-kundan-necklace-with-emerald-drops?variant=gid://shopify/ProductVariant/68942372241714",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5769.jpg?v=1797069265"
+  },
+  "gid://shopify/ProductVariant/69161731195186": {
+    "product_title": "Minimal Jadau Kundan Stud Earrings",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1000.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/minimal-jadau-kundan-stud-earrings-2?variant=gid://shopify/ProductVariant/69161731195186",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6305.jpg?v=1798282757"
   }
 }
