@@ -7690,7 +7690,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-109-1156",
     "price": 15500.0,
-    "stock": 1,
+    "stock": 3,
     "url": "https://www.theamethyststore.com/products/zuhina-victorian-maangtikka?variant=gid://shopify/ProductVariant/45287169261795",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1156.jpg?v=1721385509"
   },
@@ -14583,7 +14583,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 27400.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -103233,8 +103233,8 @@
     "product_title": "Ethereal Feathers Brooch Pin",
     "variant_title": "Default Title",
     "sku": "AMS-121-0218",
-    "price": 9900.0,
-    "stock": 3,
+    "price": 10300.0,
+    "stock": 6,
     "url": "https://www.theamethyststore.com/products/ethereal-feathers-brooch-pin?variant=gid://shopify/ProductVariant/68978952339683",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-121-0218.jpg?v=1795853252"
   },
@@ -120301,6 +120301,51 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/adorable-attigai-necklace?variant=gid://shopify/ProductVariant/69703115079907",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-21087.jpg?v=1798704762"
+  },
+  "gid://shopify/ProductVariant/69703315226851": {
+    "product_title": "Flawless Attigai Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-21088",
+    "price": 19200.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/flawless-attigai-necklace?variant=gid://shopify/ProductVariant/69703315226851",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-21088.jpg?v=1798705033"
+  },
+  "gid://shopify/ProductVariant/69703319912675": {
+    "product_title": "Scarlet Bloom Avikam Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6642",
+    "price": 12100.0,
+    "stock": 2,
+    "url": "https://www.theamethyststore.com/products/scarlet-bloom-avikam-pendant?variant=gid://shopify/ProductVariant/69703319912675",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6642.jpg?v=1798705023"
+  },
+  "gid://shopify/ProductVariant/69703534379235": {
+    "product_title": "Shimmering Attigai Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-21090",
+    "price": 29200.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/shimmering-attigai-necklace?variant=gid://shopify/ProductVariant/69703534379235",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-21090.jpg?v=1798705301"
+  },
+  "gid://shopify/ProductVariant/69703537295587": {
+    "product_title": "Adorned Art Avikam Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-6651",
+    "price": 17000.0,
+    "stock": 5,
+    "url": "https://www.theamethyststore.com/products/adorned-art-avikam-pendant?variant=gid://shopify/ProductVariant/69703537295587",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-6651.jpg?v=1798705322"
+  },
+  "gid://shopify/ProductVariant/69703811563747": {
+    "product_title": "Feminine Attigai Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-21093",
+    "price": 15900.0,
+    "stock": 1,
+    "url": "https://www.theamethyststore.com/products/feminine-attigai-necklace?variant=gid://shopify/ProductVariant/69703811563747",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-21093f.jpg?v=1798705687"
   },
   "gid://shopify/ProductVariant/40034051489942": {
     "product_title": "Imposing Choker",
