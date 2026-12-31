@@ -14583,7 +14583,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -94436,15 +94436,6 @@
     "url": "https://www.theamethyststore.com/products/gaja-divinity-3d-spl-pendent?variant=gid://shopify/ProductVariant/67935460819171",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5715.jpg?v=1793705916"
   },
-  "gid://shopify/ProductVariant/67936536756451": {
-    "product_title": "Dazzle Perumal 3D SPL Pendant",
-    "variant_title": "Default Title",
-    "sku": "AMS-104-5684",
-    "price": 1700.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/dazzle-perumal-3d-spl-pendant?variant=gid://shopify/ProductVariant/67936536756451",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5684.jpg?v=1793706526"
-  },
   "gid://shopify/ProductVariant/67936793067747": {
     "product_title": "Empyrean 3D SPL Pendant",
     "variant_title": "Default Title",
@@ -96946,15 +96937,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/shakthidhara-hasli-short-necklace?variant=gid://shopify/ProductVariant/68559124889827",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19431.jpg?v=1794556875"
-  },
-  "gid://shopify/ProductVariant/68566447489251": {
-    "product_title": "Shakshi  Hasli Short Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-19432",
-    "price": 6200.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/shakshi-hasli-short-necklace?variant=gid://shopify/ProductVariant/68566447489251",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19432.jpg?v=1794565137"
   },
   "gid://shopify/ProductVariant/68566468002019": {
     "product_title": "Ganisha  Hasli Short Necklace",
@@ -122102,6 +122084,15 @@
     "url": "https://www.theamethyststore.com/products/decorated-bloom-3d-spl-pendant?variant=gid://shopify/ProductVariant/67926339059939",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5731.jpg?v=1793699043"
   },
+  "gid://shopify/ProductVariant/67936536756451": {
+    "product_title": "Dazzle Perumal 3D SPL Pendant",
+    "variant_title": "Default Title",
+    "sku": "AMS-104-5684",
+    "price": 1700.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/dazzle-perumal-3d-spl-pendant?variant=gid://shopify/ProductVariant/67936536756451",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-104-5684.jpg?v=1793706526"
+  },
   "gid://shopify/ProductVariant/68150926344419": {
     "product_title": "Amazing Look Avikam Pendant Set",
     "variant_title": "Default Title",
@@ -122146,6 +122137,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/shakthidhara-3d-spl-short-necklace?variant=gid://shopify/ProductVariant/68557222412515",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19430.jpg?v=1794555392"
+  },
+  "gid://shopify/ProductVariant/68566447489251": {
+    "product_title": "Shakshi  Hasli Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-19432",
+    "price": 6200.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/shakshi-hasli-short-necklace?variant=gid://shopify/ProductVariant/68566447489251",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-19432.jpg?v=1794565137"
   },
   "gid://shopify/ProductVariant/68566480060643": {
     "product_title": "Rashmikaa Hasli Short Necklace",
