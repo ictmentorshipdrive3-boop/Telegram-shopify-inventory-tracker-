@@ -2402,15 +2402,6 @@
     "url": "https://www.daivik.in/products/a-191?variant=gid://shopify/ProductVariant/43057984766174",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_014333bf-5512-4445-8d6f-96beecf8fbe8.heic?v=1656950058"
   },
-  "gid://shopify/ProductVariant/43082516758750": {
-    "product_title": "Antique Gold Lakshmi Necklace",
-    "variant_title": "Default Title",
-    "sku": "593",
-    "price": 4699.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/a-199?variant=gid://shopify/ProductVariant/43082516758750",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_b6ae1744-c136-4e29-ad40-0a2723f2db55.heic?v=1657294604"
-  },
   "gid://shopify/ProductVariant/43086874050782": {
     "product_title": "Box Zirconium Rosegold necklace with earrings",
     "variant_title": "Default Title",
@@ -7321,7 +7312,7 @@
     "variant_title": "Default Title",
     "sku": "1117",
     "price": 799.0,
-    "stock": 16,
+    "stock": 5,
     "url": "https://www.daivik.in/products/ad-pendant-mangalsutra-with-studs?variant=gid://shopify/ProductVariant/45905761435870",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/1BFD7312-DC7F-4913-8069-C828D5725142.jpg?v=1726894974"
   },
@@ -10795,7 +10786,7 @@
     "variant_title": "Default Title",
     "sku": "1258",
     "price": 799.0,
-    "stock": 13,
+    "stock": 12,
     "url": "https://www.daivik.in/products/half-moon-ad-necklace-with-earrings?variant=gid://shopify/ProductVariant/46675256312030",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/F4136161-FB12-4394-8EDD-72E3FE92901F.jpg?v=1746545689"
   },
@@ -19093,7 +19084,7 @@
     "variant_title": "Default Title",
     "sku": "1150",
     "price": 799.0,
-    "stock": 42,
+    "stock": 41,
     "url": "https://www.daivik.in/products/simple-ad-green-pendant-necklace-with-earrings?variant=gid://shopify/ProductVariant/48550497583326",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/652C9996-8E2A-40F9-87B5-3C976003D04F.jpg?v=1785942584"
   },
@@ -22567,7 +22558,7 @@
     "variant_title": "Default Title",
     "sku": "2015",
     "price": 499.0,
-    "stock": 10,
+    "stock": 9,
     "url": "https://www.daivik.in/products/ad-droplet-earrings?variant=gid://shopify/ProductVariant/49428003848414",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-BC294F45-13B3-4C08-8361-0016035795E5-L0-001.jpg?v=1794500826"
   },
@@ -22801,7 +22792,7 @@
     "variant_title": "Default Title",
     "sku": "703",
     "price": 599.0,
-    "stock": 37,
+    "stock": 36,
     "url": "https://www.daivik.in/products/ad-floral-necklace-with-earrings?variant=gid://shopify/ProductVariant/49518887633118",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8978.jpg?v=1795888252"
   },
@@ -23485,7 +23476,7 @@
     "variant_title": "2.6",
     "sku": "2041",
     "price": 1699.0,
-    "stock": 1,
+    "stock": 7,
     "url": "https://www.daivik.in/products/ad-ruby-bangles-price-for-4-pcs?variant=gid://shopify/ProductVariant/49881395593438",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9836.jpg?v=1798302112"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "2.8",
     "sku": "2041",
     "price": 1699.0,
-    "stock": 10,
+    "stock": 1,
     "url": "https://www.daivik.in/products/ad-ruby-bangles-price-for-4-pcs?variant=gid://shopify/ProductVariant/49881395626206",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9836.jpg?v=1798302112"
   },
@@ -25153,6 +25144,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/a-160?variant=gid://shopify/ProductVariant/42970894663902",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_43c466a8-ed91-4a59-8b36-c2438dac61fd.heic?v=1655463556"
+  },
+  "gid://shopify/ProductVariant/43082516758750": {
+    "product_title": "Antique Gold Lakshmi Necklace",
+    "variant_title": "Default Title",
+    "sku": "593",
+    "price": 4699.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/a-199?variant=gid://shopify/ProductVariant/43082516758750",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_b6ae1744-c136-4e29-ad40-0a2723f2db55.heic?v=1657294604"
   },
   "gid://shopify/ProductVariant/43129743048926": {
     "product_title": "Antique Gold Lakshmi Necklace with earrings",
