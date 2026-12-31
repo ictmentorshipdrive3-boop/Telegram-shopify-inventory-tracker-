@@ -283,7 +283,7 @@
     "variant_title": "2.6",
     "sku": "268",
     "price": 1699.0,
-    "stock": 45,
+    "stock": 44,
     "url": "https://www.daivik.in/products/ad-stone-motif-bangles?variant=gid://shopify/ProductVariant/34498045182105",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/IMG_4180.jpg?v=1590765434"
   },
@@ -17671,7 +17671,7 @@
     "variant_title": "Default Title",
     "sku": "1870",
     "price": 699.0,
-    "stock": 42,
+    "stock": 41,
     "url": "https://www.daivik.in/products/kids-adult-antique-jhumkas?variant=gid://shopify/ProductVariant/48129394671838",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/3A9B8E45-FE6F-4859-B896-8C7099DE99DB.jpg?v=1776599140"
   },
@@ -23377,18 +23377,9 @@
     "variant_title": "Default Title",
     "sku": "2034",
     "price": 499.0,
-    "stock": 11,
+    "stock": 10,
     "url": "https://www.daivik.in/products/lakshmi-ad-ring?variant=gid://shopify/ProductVariant/49807741419742",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-EF462347-0757-4A03-BD30-7B5A104CEAE7-L0-001.jpg?v=1797783133"
-  },
-  "gid://shopify/ProductVariant/49807831892190": {
-    "product_title": "Kundan Triple Finger Ring in Two Colors",
-    "variant_title": "White",
-    "sku": "2035",
-    "price": 699.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/triple-finger-ring-in-two-colors?variant=gid://shopify/ProductVariant/49807831892190",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-4A152F02-2A9D-4A14-A984-DE7634D0457E-L0-001.jpg?v=1797783248"
   },
   "gid://shopify/ProductVariant/49820541518046": {
     "product_title": "AD Green Openable Kada",
@@ -23485,7 +23476,7 @@
     "variant_title": "2.8",
     "sku": "2040",
     "price": 1699.0,
-    "stock": 1,
+    "stock": 10,
     "url": "https://www.daivik.in/products/ad-green-bangles-price-for-4-pcs?variant=gid://shopify/ProductVariant/49881392709854",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9834.jpg?v=1798301986"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "2.4",
     "sku": "2041",
     "price": 1699.0,
-    "stock": 8,
+    "stock": 1,
     "url": "https://www.daivik.in/products/ad-ruby-bangles-price-for-4-pcs?variant=gid://shopify/ProductVariant/49881395560670",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9836.jpg?v=1798302112"
   },
@@ -37032,6 +37023,15 @@
     "price": 699.0,
     "stock": 0,
     "url": "https://www.daivik.in/products/triple-finger-ring-in-two-colors?variant=gid://shopify/ProductVariant/49807831859422",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-4A152F02-2A9D-4A14-A984-DE7634D0457E-L0-001.jpg?v=1797783248"
+  },
+  "gid://shopify/ProductVariant/49807831892190": {
+    "product_title": "Kundan Triple Finger Ring in Two Colors",
+    "variant_title": "White",
+    "sku": "2035",
+    "price": 699.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/triple-finger-ring-in-two-colors?variant=gid://shopify/ProductVariant/49807831892190",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-4A152F02-2A9D-4A14-A984-DE7634D0457E-L0-001.jpg?v=1797783248"
   }
 }
