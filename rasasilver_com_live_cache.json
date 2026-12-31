@@ -818,6 +818,15 @@
     "url": "https://www.rasasilver.com/products/twinkle-bindu-nath?variant=gid://shopify/ProductVariant/50203857420585",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/SSP00739copy.jpg?v=1750486458"
   },
+  "gid://shopify/ProductVariant/50225735991593": {
+    "product_title": "Triveni Devi Pendant.",
+    "variant_title": "Default Title",
+    "sku": "R3045",
+    "price": 23900.0,
+    "stock": 1,
+    "url": "https://www.rasasilver.com/products/triveni-devi-pendant?variant=gid://shopify/ProductVariant/50225735991593",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/SSP01815copy_ea49ac6e-ec05-4fd3-a9c1-da5bc9b0b285.jpg?v=1746120576"
+  },
   "gid://shopify/ProductVariant/52485471076649": {
     "product_title": "Vahana Shree Pendant",
     "variant_title": "GREEN",
@@ -19106,15 +19115,6 @@
     "url": "https://www.rasasilver.com/products/aadhya-kundan-kaankarela?variant=gid://shopify/ProductVariant/67708344729897",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_53_27Pics_24Oct21669_1_4c2935c4-c5b9-406e-9135-f860aeaa2aa6.jpg?v=1793882780"
   },
-  "gid://shopify/ProductVariant/67709250994473": {
-    "product_title": "Inaya Kundan KaanKarela",
-    "variant_title": "Default Title",
-    "sku": "R39239",
-    "price": 29240.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/inaya-kundan-kaankarela?variant=gid://shopify/ProductVariant/67709250994473",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_53_27Pics_24Oct21673.jpg?v=1793883010"
-  },
   "gid://shopify/ProductVariant/67724472779049": {
     "product_title": "Nidhika Temple Necklace",
     "variant_title": "Default Title",
@@ -19744,15 +19744,6 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/noble-spark-studs?variant=gid://shopify/ProductVariant/50180839735593",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Screenshot2025-04-21133220.png?v=1745222602"
-  },
-  "gid://shopify/ProductVariant/50225735991593": {
-    "product_title": "Triveni Devi Pendant.",
-    "variant_title": "Default Title",
-    "sku": "R3045",
-    "price": 23900.0,
-    "stock": 0,
-    "url": "https://www.rasasilver.com/products/triveni-devi-pendant?variant=gid://shopify/ProductVariant/50225735991593",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/SSP01815copy_ea49ac6e-ec05-4fd3-a9c1-da5bc9b0b285.jpg?v=1746120576"
   },
   "gid://shopify/ProductVariant/50225815257385": {
     "product_title": "Tejasvi Padma Pendant.",
@@ -49993,6 +49984,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/rani-morni-nakshi-jhumki?variant=gid://shopify/ProductVariant/67708161229097",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/PeacockJhumkasonEmeraldVelvet.png?v=1793343189"
+  },
+  "gid://shopify/ProductVariant/67709250994473": {
+    "product_title": "Inaya Kundan KaanKarela",
+    "variant_title": "Default Title",
+    "sku": "R39239",
+    "price": 29240.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/inaya-kundan-kaankarela?variant=gid://shopify/ProductVariant/67709250994473",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Cat_53_27Pics_24Oct21673.jpg?v=1793883010"
   },
   "gid://shopify/ProductVariant/67709917757737": {
     "product_title": "Kiara Nakshi Kaankarela",
