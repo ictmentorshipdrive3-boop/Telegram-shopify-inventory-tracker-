@@ -10151,15 +10151,6 @@
     "url": "https://www.theamethyststore.com/products/prajwik-victorian-jhumkas?variant=gid://shopify/ProductVariant/45598155342051",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-6775_e76d8d71-8657-4608-9f7e-68d51ed8e87e.jpg?v=1728387634"
   },
-  "gid://shopify/ProductVariant/45598308827363": {
-    "product_title": "Facinate Dual Side Oddiyanam",
-    "variant_title": "Default Title",
-    "sku": "AMS-110-0485",
-    "price": 187465.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/facinate-dual-side-oddiyanam?variant=gid://shopify/ProductVariant/45598308827363",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0485-_2.jpg?v=1728392760"
-  },
   "gid://shopify/ProductVariant/45598331797731": {
     "product_title": "Divani Nagas Nakshi Pendant",
     "variant_title": "Default Title",
@@ -14574,7 +14565,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 27400.0,
+    "price": 25000.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -120463,6 +120454,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/athesha-kundan-pair-bangle?variant=gid://shopify/ProductVariant/45589978022115",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1439.jpg?v=1728208803"
+  },
+  "gid://shopify/ProductVariant/45598308827363": {
+    "product_title": "Facinate Dual Side Oddiyanam",
+    "variant_title": "Default Title",
+    "sku": "AMS-110-0485",
+    "price": 187465.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/facinate-dual-side-oddiyanam?variant=gid://shopify/ProductVariant/45598308827363",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-110-0485-_2.jpg?v=1728392760"
   },
   "gid://shopify/ProductVariant/45699667001571": {
     "product_title": "Lakkesh Stone Choker Set",
