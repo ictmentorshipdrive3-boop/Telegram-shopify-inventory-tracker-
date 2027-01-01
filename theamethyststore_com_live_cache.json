@@ -14583,7 +14583,7 @@
     "product_title": "Sundarika Stone Pair Bangle",
     "variant_title": "2.6\"",
     "sku": "AMS-107-1868-2.6\"",
-    "price": 25000.0,
+    "price": 27400.0,
     "stock": 7,
     "url": "https://www.theamethyststore.com/products/stone-pair-bangle-17?variant=gid://shopify/ProductVariant/46326091972835",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-1868.jpg?v=1743775598"
@@ -24352,15 +24352,6 @@
     "stock": 1,
     "url": "https://www.theamethyststore.com/products/grand-bridal-stone-maatal?variant=gid://shopify/ProductVariant/47048974467299",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1645.jpg?v=1755858190"
-  },
-  "gid://shopify/ProductVariant/47048977449187": {
-    "product_title": "Mahithasri Stone Maatal",
-    "variant_title": "Default Title",
-    "sku": "AMS-109-1644",
-    "price": 15700.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/mahithasri-stone-maatal?variant=gid://shopify/ProductVariant/47048977449187",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1644.jpg?v=1755858294"
   },
   "gid://shopify/ProductVariant/47048987050211": {
     "product_title": "Amazing Stone Jhumkas",
@@ -76850,15 +76841,6 @@
     "url": "https://www.theamethyststore.com/products/flowing-beauty-diamond-design-hair-maatal?variant=gid://shopify/ProductVariant/49659829911779",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-2310.jpg?v=1788351171"
   },
-  "gid://shopify/ProductVariant/49659835351267": {
-    "product_title": "Janani Avikam Pair Bangles",
-    "variant_title": "2.4\"",
-    "sku": "AMS-107-3590-2.4\"",
-    "price": 42000.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/avikam-pair-bangles-32?variant=gid://shopify/ProductVariant/49659835351267",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3590.jpg?v=1788351052"
-  },
   "gid://shopify/ProductVariant/49659896299747": {
     "product_title": "Nivetha Avikam Pair Bangles",
     "variant_title": "2.4\"",
@@ -87128,15 +87110,6 @@
     "url": "https://www.theamethyststore.com/products/magnificent-victorian-short-necklace-set?variant=gid://shopify/ProductVariant/67664518906083",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18728.jpg?v=1791787448"
   },
-  "gid://shopify/ProductVariant/67664642146531": {
-    "product_title": "Serene Diamond Design Mini Short Necklace",
-    "variant_title": "Default Title",
-    "sku": "AMS-102-18713",
-    "price": 21200.0,
-    "stock": 1,
-    "url": "https://www.theamethyststore.com/products/serene-diamond-design-mini-short-necklace?variant=gid://shopify/ProductVariant/67664642146531",
-    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18713.jpg?v=1791788873"
-  },
   "gid://shopify/ProductVariant/67664773415139": {
     "product_title": "Enduring Grace Stone Short Necklace",
     "variant_title": "Default Title",
@@ -89851,7 +89824,7 @@
     "variant_title": "Default Title",
     "sku": "AMS-109-2565",
     "price": 26197.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.theamethyststore.com/products/finely-decorated-hair-maatal?variant=gid://shopify/ProductVariant/67727374614755",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-2565.jpg?v=1792305121"
   },
@@ -120851,6 +120824,15 @@
     "url": "https://www.theamethyststore.com/products/neshvitha-anklets?variant=gid://shopify/ProductVariant/46999050518755",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-114-0682_2.jpg?v=1754724048"
   },
+  "gid://shopify/ProductVariant/47048977449187": {
+    "product_title": "Mahithasri Stone Maatal",
+    "variant_title": "Default Title",
+    "sku": "AMS-109-1644",
+    "price": 15700.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/mahithasri-stone-maatal?variant=gid://shopify/ProductVariant/47048977449187",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-109-1644.jpg?v=1755858294"
+  },
   "gid://shopify/ProductVariant/47061557739747": {
     "product_title": "Shreya Nagas Tikka",
     "variant_title": "Default Title",
@@ -121850,6 +121832,15 @@
     "url": "https://www.theamethyststore.com/products/diamond-design-studs-50?variant=gid://shopify/ProductVariant/49658876035299",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-106-15955.jpg?v=1788328552"
   },
+  "gid://shopify/ProductVariant/49659835351267": {
+    "product_title": "Janani Avikam Pair Bangles",
+    "variant_title": "2.4\"",
+    "sku": "AMS-107-3590-2.4\"",
+    "price": 42000.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/avikam-pair-bangles-32?variant=gid://shopify/ProductVariant/49659835351267",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-107-3590.jpg?v=1788351052"
+  },
   "gid://shopify/ProductVariant/49660147466467": {
     "product_title": "Flows with Elegance Avikam Maangtikka",
     "variant_title": "Default Title",
@@ -122146,6 +122137,15 @@
     "stock": 0,
     "url": "https://www.theamethyststore.com/products/dual-tone-long-necklace?variant=gid://shopify/ProductVariant/67656054898915",
     "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-10164.jpg?v=1791612680"
+  },
+  "gid://shopify/ProductVariant/67664642146531": {
+    "product_title": "Serene Diamond Design Mini Short Necklace",
+    "variant_title": "Default Title",
+    "sku": "AMS-102-18713",
+    "price": 21200.0,
+    "stock": 0,
+    "url": "https://www.theamethyststore.com/products/serene-diamond-design-mini-short-necklace?variant=gid://shopify/ProductVariant/67664642146531",
+    "image_url": "https://cdn.shopify.com/s/files/1/0494/0510/0182/files/AMS-102-18713.jpg?v=1791788873"
   },
   "gid://shopify/ProductVariant/67675898970339": {
     "product_title": "Breath-Taking Beads Chain",
