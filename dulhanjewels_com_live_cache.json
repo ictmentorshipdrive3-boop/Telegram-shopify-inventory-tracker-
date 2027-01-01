@@ -4760,15 +4760,6 @@
     "url": "https://www.dulhanjewels.com/products/gold-design-jadau-kundan-hasli?variant=gid://shopify/ProductVariant/68942428930354",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5771.jpg?v=1797069451"
   },
-  "gid://shopify/ProductVariant/68942457864498": {
-    "product_title": "Stylish Jadau Kundan Nantad Necklace",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 2550.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/stylish-jadau-kundan-nantad-necklace?variant=gid://shopify/ProductVariant/68942457864498",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5773.jpg?v=1797069609"
-  },
   "gid://shopify/ProductVariant/68942484046130": {
     "product_title": "Elegant Jadau Kundan Nantad Necklace",
     "variant_title": "Default Title",
@@ -5579,15 +5570,6 @@
     "url": "https://www.dulhanjewels.com/products/stylish-victorian-emerald-jhumki-earrings-with-drops?variant=gid://shopify/ProductVariant/69203054264626",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6358.jpg?v=1798632956"
   },
-  "gid://shopify/ProductVariant/69203060490546": {
-    "product_title": "Dazzling Victorian Short Necklace With Earrings",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 5050.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/dazzling-victorian-short-necklace-with-earrings?variant=gid://shopify/ProductVariant/69203060490546",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6353.jpg?v=1798633101"
-  },
   "gid://shopify/ProductVariant/69203068158258": {
     "product_title": "Designer Triple Layer Polki Haram With Jhumki Earrings",
     "variant_title": "Default Title",
@@ -5732,6 +5714,15 @@
     "url": "https://www.dulhanjewels.com/products/swarovski-pearl-triple-layer-jadau-kundan-long-necklace?variant=gid://shopify/ProductVariant/68909821886770",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5601.jpg?v=1796822049"
   },
+  "gid://shopify/ProductVariant/68942457864498": {
+    "product_title": "Stylish Jadau Kundan Nantad Necklace",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 2550.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/stylish-jadau-kundan-nantad-necklace?variant=gid://shopify/ProductVariant/68942457864498",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5773.jpg?v=1797069609"
+  },
   "gid://shopify/ProductVariant/69017940787506": {
     "product_title": "Minimal Victorian Necklace With Matching Earrings",
     "variant_title": "Default Title",
@@ -5758,5 +5749,14 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/designer-jadau-kundan-pearl-necklace?variant=gid://shopify/ProductVariant/69161740894514",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6309.jpg?v=1798282854"
+  },
+  "gid://shopify/ProductVariant/69203060490546": {
+    "product_title": "Dazzling Victorian Short Necklace With Earrings",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 5050.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/dazzling-victorian-short-necklace-with-earrings?variant=gid://shopify/ProductVariant/69203060490546",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6353.jpg?v=1798633101"
   }
 }
