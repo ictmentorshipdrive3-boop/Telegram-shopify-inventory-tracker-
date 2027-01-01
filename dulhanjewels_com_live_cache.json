@@ -5012,15 +5012,6 @@
     "url": "https://www.dulhanjewels.com/products/delicate-ruby-necklace-with-mini-mango-drops?variant=gid://shopify/ProductVariant/68976699474226",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5945.jpg?v=1797242423"
   },
-  "gid://shopify/ProductVariant/69017940787506": {
-    "product_title": "Minimal Victorian Necklace With Matching Earrings",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 2100.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/minimal-victorian-necklace-with-matching-earrings?variant=gid://shopify/ProductVariant/69017940787506",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6062.jpg?v=1797413435"
-  },
   "gid://shopify/ProductVariant/69018034307378": {
     "product_title": "Elegant Polki x Kundan Jhumki Earrings With Emerald Drops",
     "variant_title": "Default Title",
@@ -5758,5 +5749,14 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/swarovski-pearl-triple-layer-jadau-kundan-long-necklace?variant=gid://shopify/ProductVariant/68909821886770",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5601.jpg?v=1796822049"
+  },
+  "gid://shopify/ProductVariant/69017940787506": {
+    "product_title": "Minimal Victorian Necklace With Matching Earrings",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 2100.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/minimal-victorian-necklace-with-matching-earrings?variant=gid://shopify/ProductVariant/69017940787506",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_6062.jpg?v=1797413435"
   }
 }
