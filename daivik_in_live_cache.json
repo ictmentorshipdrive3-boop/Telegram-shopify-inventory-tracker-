@@ -2353,7 +2353,7 @@
     "variant_title": "Default Title",
     "sku": "1024",
     "price": 999.0,
-    "stock": 45,
+    "stock": 44,
     "url": "https://www.daivik.in/products/a-172?variant=gid://shopify/ProductVariant/42975285182686",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_28802aa8-fbcd-458b-8878-6e93ebb9935a.heic?v=1663671344"
   },
@@ -8806,7 +8806,7 @@
     "variant_title": "Purple",
     "sku": "1152",
     "price": 1299.0,
-    "stock": 9,
+    "stock": 8,
     "url": "https://www.daivik.in/products/untitled-nov17_19-20?variant=gid://shopify/ProductVariant/46064452108510",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/67F450FC-650E-46A8-A13B-EFC81CFF1BC6.jpg?v=1731851758"
   },
@@ -9688,7 +9688,7 @@
     "variant_title": "Default Title",
     "sku": "1216",
     "price": 699.0,
-    "stock": 11,
+    "stock": 10,
     "url": "https://www.daivik.in/products/ad-hasli-ruby-green-necklace-with-balis?variant=gid://shopify/ProductVariant/46285166837982",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/1BCD5492-A557-4AD2-B765-B7F0B3AF0179.jpg?v=1780728443"
   },
@@ -16532,15 +16532,6 @@
     "url": "https://www.daivik.in/products/affordable-meenakari-lotus-lakshmi-long-beaded-chain-with-earrings?variant=gid://shopify/ProductVariant/47961521783006",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8348.heic?v=1772955930"
   },
-  "gid://shopify/ProductVariant/47961521848542": {
-    "product_title": "Affordable Meenakari Lotus Lakshmi Long Chain with Earrings",
-    "variant_title": "Default Title",
-    "sku": "1364",
-    "price": 799.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/affordable-meenakari-lotus-lakshmi-long-chain-with-earrings?variant=gid://shopify/ProductVariant/47961521848542",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8336.heic?v=1772956027"
-  },
   "gid://shopify/ProductVariant/47961525289182": {
     "product_title": "Affordable Meenakari Temple Lotus Lakshmi Long Chain with Earrings",
     "variant_title": "Default Title",
@@ -16753,7 +16744,7 @@
     "variant_title": "Default Title",
     "sku": "1837",
     "price": 149.0,
-    "stock": 41,
+    "stock": 40,
     "url": "https://www.daivik.in/products/simple-ad-nose-pin-nath-screw-type?variant=gid://shopify/ProductVariant/48017606148318",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8635.jpg?v=1774274523"
   },
@@ -19525,7 +19516,7 @@
     "variant_title": "Default Title",
     "sku": "1967",
     "price": 1699.0,
-    "stock": 13,
+    "stock": 12,
     "url": "https://www.daivik.in/products/antique-lakshmi-vanki-arm-band?variant=gid://shopify/ProductVariant/49079032316126",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/CB51C7C0-EE32-45D2-87EE-C16609C1036B.jpg?v=1789747611"
   },
@@ -23485,7 +23476,7 @@
     "variant_title": "Default Title",
     "sku": "2045",
     "price": 699.0,
-    "stock": 1,
+    "stock": 25,
     "url": "https://www.daivik.in/products/classic-kemp-hook-jhumkas?variant=gid://shopify/ProductVariant/49917687857374",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6726_88d2fec4-0b32-4086-aa8a-069589fbd054.jpg?v=1798560137"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": "2046",
     "price": 1499.0,
-    "stock": 5,
+    "stock": 1,
     "url": "https://www.daivik.in/products/kemp-floral-hairpin-hairclip?variant=gid://shopify/ProductVariant/49934243037406",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9706_daba1ad5-9582-452d-9549-71c2c0d2e4b6.jpg?v=1798649121"
   },
@@ -33028,6 +33019,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/affordable-meenakari-balaji-and-lakshmi-long-beaded-chain-with-earrings?variant=gid://shopify/ProductVariant/47961520111838",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8351.heic?v=1772955734"
+  },
+  "gid://shopify/ProductVariant/47961521848542": {
+    "product_title": "Affordable Meenakari Lotus Lakshmi Long Chain with Earrings",
+    "variant_title": "Default Title",
+    "sku": "1364",
+    "price": 799.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/affordable-meenakari-lotus-lakshmi-long-chain-with-earrings?variant=gid://shopify/ProductVariant/47961521848542",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8336.heic?v=1772956027"
   },
   "gid://shopify/ProductVariant/47962206404830": {
     "product_title": "Antique Kemp Jadau Layered Bridal Necklace with Earrings",
