@@ -148,7 +148,7 @@
     "variant_title": "Default Title",
     "sku": "165",
     "price": 3499.0,
-    "stock": 10,
+    "stock": 9,
     "url": "https://www.daivik.in/products/165?variant=gid://shopify/ProductVariant/32849570136123",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/IMG_0044.jpg?v=1584720148"
   },
@@ -3631,7 +3631,7 @@
     "variant_title": "Default Title",
     "sku": "898",
     "price": 2499.0,
-    "stock": 35,
+    "stock": 34,
     "url": "https://www.daivik.in/products/3-line-multicolour-mala-with-earrings?variant=gid://shopify/ProductVariant/44212089585886",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/image_8b415e5f-a762-4a7e-b286-dcb2b1ac28ec.heic?v=1685632032"
   },
@@ -9400,7 +9400,7 @@
     "variant_title": "Default Title",
     "sku": "1197",
     "price": 17499.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/bridal-brass-kemp-mango-short-and-long-haram-with-jhumkas?variant=gid://shopify/ProductVariant/46207536431326",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/FD0F5933-7DC3-4AE9-8FE4-6741D9E667F7.jpg?v=1736519228"
   },
@@ -15142,7 +15142,7 @@
     "variant_title": "Default Title",
     "sku": "770",
     "price": 6499.0,
-    "stock": 8,
+    "stock": 7,
     "url": "https://www.daivik.in/products/pure-kemp-brass-ad-choker-with-balis?variant=gid://shopify/ProductVariant/47706493944030",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/FE037017-5315-411C-ADAC-129F1669B563.jpg?v=1763997452"
   },
@@ -17836,15 +17836,6 @@
     "stock": 52,
     "url": "https://www.daivik.in/products/lakshmi-ad-chotti-jada-billai?variant=gid://shopify/ProductVariant/48234497802462",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/8BCF9E0C-B649-4250-8344-68B171B0165D.jpg?v=1778604738"
-  },
-  "gid://shopify/ProductVariant/48244285964510": {
-    "product_title": "Pure Kemp Brass Floral Circle Short and Long Necklace with Earrings (Available in Short,Long and Combo)",
-    "variant_title": "Short",
-    "sku": "594",
-    "price": 8499.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/pure-kemp-brass-floral-circle-short-and-long-necklace-with-earrings-available-in-short-long-and-combo?variant=gid://shopify/ProductVariant/48244285964510",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_46492.jpg?v=1778768763"
   },
   "gid://shopify/ProductVariant/48244285997278": {
     "product_title": "Pure Kemp Brass Floral Circle Short and Long Necklace with Earrings (Available in Short,Long and Combo)",
@@ -22711,7 +22702,7 @@
     "variant_title": "Default Title",
     "sku": "762",
     "price": 10999.0,
-    "stock": 3,
+    "stock": 2,
     "url": "https://www.daivik.in/products/lakshmi-kemp-pendant-white-beads-long-mala-with-jhumkas?variant=gid://shopify/ProductVariant/49509623464158",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8793.jpg?v=1795796617"
   },
@@ -23485,7 +23476,7 @@
     "variant_title": "Default Title",
     "sku": "2046",
     "price": 1499.0,
-    "stock": 1,
+    "stock": 5,
     "url": "https://www.daivik.in/products/kemp-floral-hairpin-hairclip?variant=gid://shopify/ProductVariant/49934243037406",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9706_daba1ad5-9582-452d-9549-71c2c0d2e4b6.jpg?v=1798649121"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": "319",
     "price": 799.0,
-    "stock": 30,
+    "stock": 1,
     "url": "https://www.daivik.in/products/three-line-coral-mala-with-earrings?variant=gid://shopify/ProductVariant/49954272280798",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0003.jpg?v=1798821699"
   },
@@ -33424,6 +33415,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/mossanite-ad-droplets?variant=gid://shopify/ProductVariant/48238202912990",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/622E7012-5BCF-4742-9D73-0D232C5403DC.jpg?v=1778673108"
+  },
+  "gid://shopify/ProductVariant/48244285964510": {
+    "product_title": "Pure Kemp Brass Floral Circle Short and Long Necklace with Earrings (Available in Short,Long and Combo)",
+    "variant_title": "Short",
+    "sku": "594",
+    "price": 8499.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/pure-kemp-brass-floral-circle-short-and-long-necklace-with-earrings-available-in-short-long-and-combo?variant=gid://shopify/ProductVariant/48244285964510",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_46492.jpg?v=1778768763"
   },
   "gid://shopify/ProductVariant/48266747019486": {
     "product_title": "Heritage Pearl Watch Bracelet in 2 Colors (Price for Each)",
