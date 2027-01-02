@@ -3608,15 +3608,6 @@
     "url": "https://www.rasasilver.com/products/danglers-15?variant=gid://shopify/ProductVariant/51274753868073",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_1_Oct1068_resized.jpg?v=1759822423"
   },
-  "gid://shopify/ProductVariant/51274759602473": {
-    "product_title": "Rosevine Antique Bells",
-    "variant_title": "Default Title",
-    "sku": "R14579",
-    "price": 10500.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/jhumkis-5?variant=gid://shopify/ProductVariant/51274759602473",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_1_Oct1104_resized.jpg?v=1759822869"
-  },
   "gid://shopify/ProductVariant/52667435319593": {
     "product_title": "Swinging Antique Danglers",
     "variant_title": "Swarovski",
@@ -9313,15 +9304,6 @@
     "stock": 1,
     "url": "https://www.rasasilver.com/products/chand-gul-antique-danglers?variant=gid://shopify/ProductVariant/52622955970857",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0181copy_resized_e2f87bed-87a2-4774-83b5-010f43559720.jpg?v=1770965206"
-  },
-  "gid://shopify/ProductVariant/52622958395689": {
-    "product_title": "Ruhani Antique Danglers",
-    "variant_title": "Default Title",
-    "sku": "R23312",
-    "price": 8300.0,
-    "stock": 1,
-    "url": "https://www.rasasilver.com/products/ruhani-antique-danglers?variant=gid://shopify/ProductVariant/52622958395689",
-    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0156copy_resized_2.jpg?v=1770965083"
   },
   "gid://shopify/ProductVariant/52622994211113": {
     "product_title": "Chand-Pear Antique Danglers",
@@ -19174,7 +19156,7 @@
     "variant_title": "Default Title",
     "sku": "R39756",
     "price": 7300.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.rasasilver.com/products/elarina-gold-necklace?variant=gid://shopify/ProductVariant/67832131649833",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_Silver_Cat_54_34Pics_13Nov219711A.jpg?v=1795426603"
   },
@@ -23344,6 +23326,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/jhumkis-4?variant=gid://shopify/ProductVariant/51274758979881",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_1_Oct1126_resized.jpg?v=1759822762"
+  },
+  "gid://shopify/ProductVariant/51274759602473": {
+    "product_title": "Rosevine Antique Bells",
+    "variant_title": "Default Title",
+    "sku": "R14579",
+    "price": 10500.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/jhumkis-5?variant=gid://shopify/ProductVariant/51274759602473",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/Rasa_1_Oct1104_resized.jpg?v=1759822869"
   },
   "gid://shopify/ProductVariant/51274764845353": {
     "product_title": "Tulip Fall Danglers",
@@ -36214,6 +36205,15 @@
     "stock": 0,
     "url": "https://www.rasasilver.com/products/phool-chand-antique-danglers?variant=gid://shopify/ProductVariant/52622936932649",
     "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0152copy_resized_2.jpg?v=1770965365"
+  },
+  "gid://shopify/ProductVariant/52622958395689": {
+    "product_title": "Ruhani Antique Danglers",
+    "variant_title": "Default Title",
+    "sku": "R23312",
+    "price": 8300.0,
+    "stock": 0,
+    "url": "https://www.rasasilver.com/products/ruhani-antique-danglers?variant=gid://shopify/ProductVariant/52622958395689",
+    "image_url": "https://cdn.shopify.com/s/files/1/0910/9225/5017/files/CKK0156copy_resized_2.jpg?v=1770965083"
   },
   "gid://shopify/ProductVariant/52622992343337": {
     "product_title": "Aarvya Kundan Buggadi",
