@@ -2600,15 +2600,6 @@
     "url": "https://www.dulhanjewels.com/products/traditional-temple-style-peacock-kundan-stud-earrings?variant=gid://shopify/ProductVariant/51443057426738",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG-8517.jpg?v=1783505931"
   },
-  "gid://shopify/ProductVariant/51443057492274": {
-    "product_title": "Traditional Temple Style Peacock Kundan Stud Earrings",
-    "variant_title": "Multi",
-    "sku": null,
-    "price": 1100.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/traditional-temple-style-peacock-kundan-stud-earrings?variant=gid://shopify/ProductVariant/51443057492274",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG-8517.jpg?v=1783505931"
-  },
   "gid://shopify/ProductVariant/51449779388722": {
     "product_title": "Luxury Victorian Green Stone Polki Necklace Set With Earrings",
     "variant_title": "Default Title",
@@ -3896,15 +3887,6 @@
     "url": "https://www.dulhanjewels.com/products/ethnic-jadau-kundan-kasulu-haram-with-strawberry-beads?variant=gid://shopify/ProductVariant/68310027534642",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_4432.jpg?v=1793785177"
   },
-  "gid://shopify/ProductVariant/68310103884082": {
-    "product_title": "Gold Style Jadau Kundan Short Necklace",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 5450.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/gold-style-jadau-kundan-short-necklace?variant=gid://shopify/ProductVariant/68310103884082",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_4436.jpg?v=1793785669"
-  },
   "gid://shopify/ProductVariant/68310187999538": {
     "product_title": "Bridal Victorian Choker With Matching Earrings And Maang Tikka",
     "variant_title": "Default Title",
@@ -4327,15 +4309,6 @@
     "stock": 1,
     "url": "https://www.dulhanjewels.com/products/floral-design-jadau-kundan-chandbali-earrings-with-emerald-drops?variant=gid://shopify/ProductVariant/68909391479090",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5548.jpg?v=1796816546"
-  },
-  "gid://shopify/ProductVariant/68909403046194": {
-    "product_title": "Jadau Kundan Earrings With Green Drops",
-    "variant_title": "Default Title",
-    "sku": null,
-    "price": 1100.0,
-    "stock": 1,
-    "url": "https://www.dulhanjewels.com/products/jadau-kundan-earrings-with-green-drops?variant=gid://shopify/ProductVariant/68909403046194",
-    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5687.jpg?v=1796894591"
   },
   "gid://shopify/ProductVariant/68909451772210": {
     "product_title": "Ethnic Jadau Kundan Stud Earrings",
@@ -5597,6 +5570,15 @@
     "url": "https://www.dulhanjewels.com/products/traditional-jalebi-jadau-kundan-necklace-with-emerald-beads?variant=gid://shopify/ProductVariant/51178694476082",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/2673D6C0-69D1-4A5D-BB3A-C2F05193775F.jpg?v=1788439672"
   },
+  "gid://shopify/ProductVariant/51443057492274": {
+    "product_title": "Traditional Temple Style Peacock Kundan Stud Earrings",
+    "variant_title": "Multi",
+    "sku": null,
+    "price": 1100.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/traditional-temple-style-peacock-kundan-stud-earrings?variant=gid://shopify/ProductVariant/51443057492274",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG-8517.jpg?v=1783505931"
+  },
   "gid://shopify/ProductVariant/51518138482994": {
     "product_title": "Elegant Multi Layer Bead Kundan Pearl Necklace",
     "variant_title": "White",
@@ -5668,6 +5650,24 @@
     "stock": 0,
     "url": "https://www.dulhanjewels.com/products/radiant-jadau-kundan-locket-with-strawberry-beads?variant=gid://shopify/ProductVariant/67973826314546",
     "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/FullSizeRender_3aeda4fe-6545-41d4-b368-da3b6fa4237c.jpg?v=1792062847"
+  },
+  "gid://shopify/ProductVariant/68310103884082": {
+    "product_title": "Gold Style Jadau Kundan Short Necklace",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 5450.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/gold-style-jadau-kundan-short-necklace?variant=gid://shopify/ProductVariant/68310103884082",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_4436.jpg?v=1793785669"
+  },
+  "gid://shopify/ProductVariant/68909403046194": {
+    "product_title": "Jadau Kundan Earrings With Green Drops",
+    "variant_title": "Default Title",
+    "sku": null,
+    "price": 1100.0,
+    "stock": 0,
+    "url": "https://www.dulhanjewels.com/products/jadau-kundan-earrings-with-green-drops?variant=gid://shopify/ProductVariant/68909403046194",
+    "image_url": "https://cdn.shopify.com/s/files/1/0819/2953/5794/files/IMG_5687.jpg?v=1796894591"
   },
   "gid://shopify/ProductVariant/68909474644274": {
     "product_title": "Elegant Stud Earrings With Floral Design",
