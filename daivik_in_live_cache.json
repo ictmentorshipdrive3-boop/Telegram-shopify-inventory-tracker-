@@ -2866,7 +2866,7 @@
     "variant_title": "2.8",
     "sku": "322",
     "price": 999.0,
-    "stock": 10,
+    "stock": 9,
     "url": "https://www.daivik.in/products/lakshmi-brass-bangles?variant=gid://shopify/ProductVariant/43531411128542",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_1d0b38d2-e247-4c9e-bd17-4ada9d3aa425.heic?v=1665809545"
   },
@@ -4333,7 +4333,7 @@
     "variant_title": "2.8",
     "sku": "73",
     "price": 699.0,
-    "stock": 36,
+    "stock": 35,
     "url": "https://www.daivik.in/products/antique-lakshmi-white-stone-bangles?variant=gid://shopify/ProductVariant/44369095033054",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/77947BBF-DB6F-4632-B632-B2DBC4C85B6D.jpg?v=1696002712"
   },
@@ -22774,17 +22774,8 @@
     "variant_title": "1/12",
     "sku": "2023",
     "price": 1199.0,
-    "stock": 2,
-    "url": "https://www.daivik.in/products/kids-lakshmi-bangle-combo?variant=gid://shopify/ProductVariant/49523771834590",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8910.jpg?v=1795968666"
-  },
-  "gid://shopify/ProductVariant/49523771867358": {
-    "product_title": "Kid's Lakshmi Bangle Combo",
-    "variant_title": "1/14",
-    "sku": "2023",
-    "price": 1199.0,
     "stock": 1,
-    "url": "https://www.daivik.in/products/kids-lakshmi-bangle-combo?variant=gid://shopify/ProductVariant/49523771867358",
+    "url": "https://www.daivik.in/products/kids-lakshmi-bangle-combo?variant=gid://shopify/ProductVariant/49523771834590",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8910.jpg?v=1795968666"
   },
   "gid://shopify/ProductVariant/49529796788446": {
@@ -23476,7 +23467,7 @@
     "variant_title": "Default Title",
     "sku": "2044",
     "price": 1799.0,
-    "stock": 1,
+    "stock": 4,
     "url": "https://www.daivik.in/products/peacock-moissanite-hydrodoublet-earrings?variant=gid://shopify/ProductVariant/49888361840862",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_9648_7f44e2d9-f2e1-41a4-83d1-4252d519e22b.jpg?v=1798369224"
   },
@@ -23485,7 +23476,7 @@
     "variant_title": "Default Title",
     "sku": "472",
     "price": 12499.0,
-    "stock": 1,
+    "stock": 2,
     "url": "https://www.daivik.in/products/pure-kemp?variant=gid://shopify/ProductVariant/49904240591070",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6589_8194c1ec-d67f-4d5c-98a5-563c5e7dbefa.jpg?v=1798473094"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": "2045",
     "price": 699.0,
-    "stock": 25,
+    "stock": 1,
     "url": "https://www.daivik.in/products/classic-kemp-hook-jhumkas?variant=gid://shopify/ProductVariant/49917687857374",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6726_88d2fec4-0b32-4086-aa8a-069589fbd054.jpg?v=1798560137"
   },
@@ -36997,6 +36988,15 @@
     "stock": 0,
     "url": "https://www.daivik.in/products/antique-kemp-kids-adult-jhumkas-in-2-colours?variant=gid://shopify/ProductVariant/49516801753310",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-DD1DCFD7-2634-4429-A7DE-67DA04B73984-L0-001.jpg?v=1795865989"
+  },
+  "gid://shopify/ProductVariant/49523771867358": {
+    "product_title": "Kid's Lakshmi Bangle Combo",
+    "variant_title": "1/14",
+    "sku": "2023",
+    "price": 1199.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/kids-lakshmi-bangle-combo?variant=gid://shopify/ProductVariant/49523771867358",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_8910.jpg?v=1795968666"
   },
   "gid://shopify/ProductVariant/49523771900126": {
     "product_title": "Kid's Lakshmi Bangle Combo",
