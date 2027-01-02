@@ -26,15 +26,6 @@
     "url": "https://www.daivik.in/products/42?variant=gid://shopify/ProductVariant/32600742723643",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_ae83b031-205e-453b-8bb4-cd73dcec54c8.jpg?v=1598451549"
   },
-  "gid://shopify/ProductVariant/32600770707515": {
-    "product_title": "Matte  Cluster Lakshmi jhumkas",
-    "variant_title": "Default Title",
-    "sku": "45",
-    "price": 1449.0,
-    "stock": 1,
-    "url": "https://www.daivik.in/products/45?variant=gid://shopify/ProductVariant/32600770707515",
-    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_ec716232-9924-41f1-819a-8bc18601c00b.jpg?v=1599550627"
-  },
   "gid://shopify/ProductVariant/32600788041787": {
     "product_title": "Two(2) Line AD Star Necklace with Earrings",
     "variant_title": "Default Title",
@@ -23260,7 +23251,7 @@
     "variant_title": "White",
     "sku": "702",
     "price": 799.0,
-    "stock": 16,
+    "stock": 15,
     "url": "https://www.daivik.in/products/cluster-rice-pearl-long-haram-with-earrings-in-2-colors?variant=gid://shopify/ProductVariant/49666675474654",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-B5C7BC29-17E0-4056-A96E-2121C1E3A912-L0-001.jpg?v=1796919292"
   },
@@ -23269,7 +23260,7 @@
     "variant_title": "Black",
     "sku": "702",
     "price": 799.0,
-    "stock": 7,
+    "stock": 6,
     "url": "https://www.daivik.in/products/cluster-rice-pearl-long-haram-with-earrings-in-2-colors?variant=gid://shopify/ProductVariant/49666675507422",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-B5C7BC29-17E0-4056-A96E-2121C1E3A912-L0-001.jpg?v=1796919292"
   },
@@ -23476,7 +23467,7 @@
     "variant_title": "2.8",
     "sku": "2042",
     "price": 2499.0,
-    "stock": 1,
+    "stock": 10,
     "url": "https://www.daivik.in/products/ad-ruby-green-bangles-price-for-4-pcs?variant=gid://shopify/ProductVariant/49881397592286",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/library-6CCE52C8-341B-42F6-BBCA-902AD1C34E1F-L0-001.jpg?v=1798302206"
   },
@@ -23494,7 +23485,7 @@
     "variant_title": "Default Title",
     "sku": "472",
     "price": 12499.0,
-    "stock": 2,
+    "stock": 1,
     "url": "https://www.daivik.in/products/pure-kemp?variant=gid://shopify/ProductVariant/49904240591070",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_6589_8194c1ec-d67f-4d5c-98a5-563c5e7dbefa.jpg?v=1798473094"
   },
@@ -23524,6 +23515,15 @@
     "stock": 30,
     "url": "https://www.daivik.in/products/three-line-coral-mala-with-earrings?variant=gid://shopify/ProductVariant/49954272280798",
     "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/files/IMG_0003.jpg?v=1798821699"
+  },
+  "gid://shopify/ProductVariant/32600770707515": {
+    "product_title": "Matte  Cluster Lakshmi jhumkas",
+    "variant_title": "Default Title",
+    "sku": "45",
+    "price": 1449.0,
+    "stock": 0,
+    "url": "https://www.daivik.in/products/45?variant=gid://shopify/ProductVariant/32600770707515",
+    "image_url": "https://cdn.shopify.com/s/files/1/0307/3998/8539/products/image_ec716232-9924-41f1-819a-8bc18601c00b.jpg?v=1599550627"
   },
   "gid://shopify/ProductVariant/44177048076510": {
     "product_title": "Tribal Kemp Dangles",
